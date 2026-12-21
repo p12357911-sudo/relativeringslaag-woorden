@@ -1,5 +1,5 @@
 {
-  "bijgewerkt": "2026-12-21T21:57:23Z",
+  "bijgewerkt": "2026-12-21T21:57:25Z",
   "drempelActief": 3,
   "drempelInactief": -3,
   "items": [
@@ -11,11 +11,12 @@
         "kluns"
       ],
       "soort": "nieuw",
-      "plus": 1,
+      "plus": 2,
       "min": 0,
       "datum": "2026-12-21",
       "stemmers": [
-        "2aa868ccf3"
+        "2aa868ccf3",
+        "782340c3f7"
       ]
     }
   ]
