@@ -1,0 +1,143 @@
+{
+  "taal": "es",
+  "maxActief": 1000,
+  "bijgewerkt": "2026-12-21T22:45:00Z",
+  "woorden": [
+    {
+      "woord": "mierda",
+      "alternatieven": [
+        "lástima",
+        "molesto",
+        "desafortunado"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-21"
+    },
+    {
+      "woord": "gilipollas",
+      "alternatieven": [
+        "persona poco razonable",
+        "alguien imprudente"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-21"
+    },
+    {
+      "woord": "cabrón",
+      "alternatieven": [
+        "persona injusta",
+        "alguien poco amable"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-21"
+    },
+    {
+      "woord": "cabron",
+      "alternatieven": [
+        "persona injusta",
+        "alguien poco amable"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-21"
+    },
+    {
+      "woord": "imbécil",
+      "alternatieven": [
+        "poco reflexivo",
+        "imprudente"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-21"
+    },
+    {
+      "woord": "imbecil",
+      "alternatieven": [
+        "poco reflexivo",
+        "imprudente"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-21"
+    },
+    {
+      "woord": "pendejo",
+      "alternatieven": [
+        "poco reflexivo",
+        "imprudente"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-21"
+    },
+    {
+      "woord": "estúpido",
+      "alternatieven": [
+        "poco razonable",
+        "poco pensado",
+        "desacertado"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-21"
+    },
+    {
+      "woord": "estupido",
+      "alternatieven": [
+        "poco razonable",
+        "poco pensado",
+        "desacertado"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-21"
+    },
+    {
+      "woord": "joder",
+      "alternatieven": [
+        "vaya",
+        "qué pena",
+        "molesto"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-21"
+    },
+    {
+      "woord": "coño",
+      "alternatieven": [
+        "vaya",
+        "qué lástima"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-21"
+    },
+    {
+      "woord": "boludo",
+      "alternatieven": [
+        "poco atento",
+        "imprudente"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-21"
+    }
+  ]
+}

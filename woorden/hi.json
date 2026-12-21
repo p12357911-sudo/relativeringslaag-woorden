@@ -1,0 +1,151 @@
+{
+  "taal": "hi",
+  "maxActief": 1000,
+  "bijgewerkt": "2026-12-21T22:45:00Z",
+  "woorden": [
+    {
+      "woord": "बकवास",
+      "alternatieven": [
+        "अतार्किक",
+        "असंबद्ध",
+        "संदिग्ध"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-21"
+    },
+    {
+      "woord": "मूर्ख",
+      "alternatieven": [
+        "अविवेकी",
+        "बिना सोचे-समझे"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-21"
+    },
+    {
+      "woord": "बेवकूफ",
+      "alternatieven": [
+        "नासमझ",
+        "बिना सोचे-समझे"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-21"
+    },
+    {
+      "woord": "बेवक़ूफ़",
+      "alternatieven": [
+        "नासमझ",
+        "बिना सोचे-समझे"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-21"
+    },
+    {
+      "woord": "कमीना",
+      "alternatieven": [
+        "अनुचित व्यक्ति",
+        "अशिष्ट व्यक्ति"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-21"
+    },
+    {
+      "woord": "हरामी",
+      "alternatieven": [
+        "अनुचित व्यक्ति",
+        "असभ्य व्यक्ति"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-21"
+    },
+    {
+      "woord": "साला",
+      "alternatieven": [
+        "अजीब",
+        "परेशान करने वाला"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-21"
+    },
+    {
+      "woord": "चूतिया",
+      "alternatieven": [
+        "अविवेकी व्यक्ति",
+        "गलत सोच"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-21"
+    },
+    {
+      "woord": "भोसड़ीके",
+      "alternatieven": [
+        "अशिष्ट व्यक्ति",
+        "अनुचित व्यवहार"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-21"
+    },
+    {
+      "woord": "मादरचोद",
+      "alternatieven": [
+        "अत्यंत अनुचित",
+        "अस्वीकार्य व्यवहार"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-21"
+    },
+    {
+      "woord": "बहनचोद",
+      "alternatieven": [
+        "अत्यंत अनुचित",
+        "अस्वीकार्य व्यवहार"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-21"
+    },
+    {
+      "woord": "गधा",
+      "alternatieven": [
+        "लापरवाह",
+        "बिना सोचे-समझे"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-21"
+    },
+    {
+      "woord": "नालायक",
+      "alternatieven": [
+        "अयोग्य",
+        "गैर-जिम्मेदार"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-21"
+    }
+  ]
+}

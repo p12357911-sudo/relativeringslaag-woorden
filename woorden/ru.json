@@ -1,0 +1,156 @@
+{
+  "taal": "ru",
+  "maxActief": 1000,
+  "bijgewerkt": "2026-12-21T22:45:00Z",
+  "woorden": [
+    {
+      "woord": "блять",
+      "alternatieven": [
+        "досадно",
+        "неприятно",
+        "жаль"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-21"
+    },
+    {
+      "woord": "блядь",
+      "alternatieven": [
+        "досадно",
+        "неприятно",
+        "жаль"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-21"
+    },
+    {
+      "woord": "сука",
+      "alternatieven": [
+        "неприятный человек",
+        "невежливо"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-21"
+    },
+    {
+      "woord": "пиздец",
+      "alternatieven": [
+        "очень сложно",
+        "серьёзная проблема",
+        "неприятно"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-21"
+    },
+    {
+      "woord": "хуйня",
+      "alternatieven": [
+        "ерунда",
+        "сомнительно",
+        "неубедительно"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-21"
+    },
+    {
+      "woord": "ебать",
+      "alternatieven": [
+        "удивительно",
+        "сильно",
+        "очень"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-21"
+    },
+    {
+      "woord": "мудак",
+      "alternatieven": [
+        "неразумный человек",
+        "грубый человек"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-21"
+    },
+    {
+      "woord": "дебил",
+      "alternatieven": [
+        "непродуманно",
+        "неудачно"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-21"
+    },
+    {
+      "woord": "идиот",
+      "alternatieven": [
+        "недальновидно",
+        "непродуманно"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-21"
+    },
+    {
+      "woord": "придурок",
+      "alternatieven": [
+        "неосмотрительный человек",
+        "неудачно"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-21"
+    },
+    {
+      "woord": "долбоеб",
+      "alternatieven": [
+        "непродуманный поступок",
+        "неразумный человек"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-21"
+    },
+    {
+      "woord": "долбоёб",
+      "alternatieven": [
+        "непродуманный поступок",
+        "неразумный человек"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-21"
+    },
+    {
+      "woord": "херня",
+      "alternatieven": [
+        "сомнительно",
+        "слабый аргумент",
+        "неубедительно"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-21"
+    }
+  ]
+}

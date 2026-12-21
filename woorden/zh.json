@@ -1,0 +1,153 @@
+{
+  "taal": "zh",
+  "maxActief": 1000,
+  "bijgewerkt": "2026-12-21T22:45:00Z",
+  "woorden": [
+    {
+      "woord": "傻逼",
+      "alternatieven": [
+        "不够理智",
+        "考虑不周",
+        "不太妥当"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-21"
+    },
+    {
+      "woord": "妈的",
+      "alternatieven": [
+        "真遗憾",
+        "真令人无奈",
+        "太糟糕了"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-21"
+    },
+    {
+      "woord": "他妈的",
+      "alternatieven": [
+        "实在",
+        "非常",
+        "真令人无奈"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-21"
+    },
+    {
+      "woord": "操你妈",
+      "alternatieven": [
+        "非常不满",
+        "难以接受"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-21"
+    },
+    {
+      "woord": "草泥马",
+      "alternatieven": [
+        "真令人无奈",
+        "太糟糕了"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-21"
+    },
+    {
+      "woord": "滚蛋",
+      "alternatieven": [
+        "请离开",
+        "到此为止"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-21"
+    },
+    {
+      "woord": "混蛋",
+      "alternatieven": [
+        "不讲理的人",
+        "不够厚道的人"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-21"
+    },
+    {
+      "woord": "王八蛋",
+      "alternatieven": [
+        "不讲理的人",
+        "不负责任的人"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-21"
+    },
+    {
+      "woord": "白痴",
+      "alternatieven": [
+        "考虑不周",
+        "欠缺思考"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-21"
+    },
+    {
+      "woord": "蠢货",
+      "alternatieven": [
+        "欠缺考虑",
+        "不够明智"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-21"
+    },
+    {
+      "woord": "脑残",
+      "alternatieven": [
+        "缺乏思考",
+        "不合逻辑"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-21"
+    },
+    {
+      "woord": "废物",
+      "alternatieven": [
+        "帮不上忙",
+        "作用有限"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-21"
+    },
+    {
+      "woord": "去死",
+      "alternatieven": [
+        "别这样",
+        "无法认同"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-21"
+    }
+  ]
+}

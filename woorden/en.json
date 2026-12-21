@@ -1,0 +1,201 @@
+{
+  "taal": "en",
+  "maxActief": 1000,
+  "bijgewerkt": "2026-12-21T22:45:00Z",
+  "woorden": [
+    {
+      "woord": "fuck",
+      "alternatieven": [
+        "annoying",
+        "too bad",
+        "frustrating"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-21"
+    },
+    {
+      "woord": "fucking",
+      "alternatieven": [
+        "very",
+        "quite",
+        "really"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-21"
+    },
+    {
+      "woord": "fucker",
+      "alternatieven": [
+        "annoying person",
+        "unreasonable person"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-21"
+    },
+    {
+      "woord": "shit",
+      "alternatieven": [
+        "annoying",
+        "too bad",
+        "unfortunate"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-21"
+    },
+    {
+      "woord": "bitch",
+      "alternatieven": [
+        "unfriendly person",
+        "difficult person"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-21"
+    },
+    {
+      "woord": "bastard",
+      "alternatieven": [
+        "unreasonable person",
+        "unfair person"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-21"
+    },
+    {
+      "woord": "asshole",
+      "alternatieven": [
+        "unreasonable person",
+        "rude person"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-21"
+    },
+    {
+      "woord": "dick",
+      "alternatieven": [
+        "rude person",
+        "unreasonable person"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-21"
+    },
+    {
+      "woord": "cunt",
+      "alternatieven": [
+        "annoying person",
+        "unreasonable person"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-21"
+    },
+    {
+      "woord": "idiot",
+      "alternatieven": [
+        "short-sighted",
+        "clumsy",
+        "not well thought out"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-21"
+    },
+    {
+      "woord": "moron",
+      "alternatieven": [
+        "clumsy",
+        "not well thought out"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-21"
+    },
+    {
+      "woord": "retard",
+      "alternatieven": [
+        "clumsy",
+        "not well thought out"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-21"
+    },
+    {
+      "woord": "motherfucker",
+      "alternatieven": [
+        "annoying person",
+        "unreasonable person"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-21"
+    },
+    {
+      "woord": "wanker",
+      "alternatieven": [
+        "unreasonable person",
+        "annoying person"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-21"
+    },
+    {
+      "woord": "dumbass",
+      "alternatieven": [
+        "clumsy",
+        "careless",
+        "not well thought out"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-21"
+    },
+    {
+      "woord": "bullshit",
+      "alternatieven": [
+        "incorrect",
+        "doubtful",
+        "not convincing"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-21"
+    },
+    {
+      "woord": "crap",
+      "alternatieven": [
+        "weak",
+        "poor",
+        "mediocre"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-21"
+    }
+  ]
+}

@@ -1,0 +1,153 @@
+{
+  "taal": "ar",
+  "maxActief": 1000,
+  "bijgewerkt": "2026-12-21T22:45:00Z",
+  "woorden": [
+    {
+      "woord": "غبي",
+      "alternatieven": [
+        "غير مدروس",
+        "متسرع",
+        "غير موفق"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-21"
+    },
+    {
+      "woord": "أحمق",
+      "alternatieven": [
+        "غير حكيم",
+        "متسرع"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-21"
+    },
+    {
+      "woord": "احمق",
+      "alternatieven": [
+        "غير حكيم",
+        "متسرع"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-21"
+    },
+    {
+      "woord": "تافه",
+      "alternatieven": [
+        "غير مهم",
+        "سطحي",
+        "بسيط"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-21"
+    },
+    {
+      "woord": "حمار",
+      "alternatieven": [
+        "غير منتبه",
+        "متسرع"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-21"
+    },
+    {
+      "woord": "كلب",
+      "alternatieven": [
+        "شخص غير منصف",
+        "شخص فظ"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-21"
+    },
+    {
+      "woord": "وقح",
+      "alternatieven": [
+        "غير لائق",
+        "حاد الأسلوب"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-21"
+    },
+    {
+      "woord": "سخيف",
+      "alternatieven": [
+        "غير مقنع",
+        "غير منطقي"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-21"
+    },
+    {
+      "woord": "هراء",
+      "alternatieven": [
+        "كلام غير دقيق",
+        "غير مقنع",
+        "موضع شك"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-21"
+    },
+    {
+      "woord": "اللعنة",
+      "alternatieven": [
+        "للأسف",
+        "أمر مؤسف"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-21"
+    },
+    {
+      "woord": "لعنة",
+      "alternatieven": [
+        "أمر مؤسف",
+        "للأسف"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-21"
+    },
+    {
+      "woord": "حثالة",
+      "alternatieven": [
+        "أشخاص غير منصفين",
+        "سلوك سيئ"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-21"
+    },
+    {
+      "woord": "منحط",
+      "alternatieven": [
+        "غير لائق",
+        "متدني المستوى"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-21"
+    }
+  ]
+}

@@ -1,0 +1,143 @@
+{
+  "taal": "fr",
+  "maxActief": 1000,
+  "bijgewerkt": "2026-12-21T22:45:00Z",
+  "woorden": [
+    {
+      "woord": "merde",
+      "alternatieven": [
+        "dommage",
+        "ennuyeux",
+        "regrettable"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-21"
+    },
+    {
+      "woord": "putain",
+      "alternatieven": [
+        "vraiment",
+        "dommage",
+        "ennuyeux"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-21"
+    },
+    {
+      "woord": "connard",
+      "alternatieven": [
+        "personne peu aimable",
+        "individu injuste"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-21"
+    },
+    {
+      "woord": "connasse",
+      "alternatieven": [
+        "personne peu aimable",
+        "individu injuste"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-21"
+    },
+    {
+      "woord": "salope",
+      "alternatieven": [
+        "personne désagréable",
+        "individu injuste"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-21"
+    },
+    {
+      "woord": "enculé",
+      "alternatieven": [
+        "personne injuste",
+        "individu peu aimable"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-21"
+    },
+    {
+      "woord": "encule",
+      "alternatieven": [
+        "personne injuste",
+        "individu peu aimable"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-21"
+    },
+    {
+      "woord": "bordel",
+      "alternatieven": [
+        "désordre",
+        "confusion",
+        "pagaille"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-21"
+    },
+    {
+      "woord": "abruti",
+      "alternatieven": [
+        "peu réfléchi",
+        "maladroit"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-21"
+    },
+    {
+      "woord": "crétin",
+      "alternatieven": [
+        "peu réfléchi",
+        "maladroit"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-21"
+    },
+    {
+      "woord": "cretin",
+      "alternatieven": [
+        "peu réfléchi",
+        "maladroit"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-21"
+    },
+    {
+      "woord": "connerie",
+      "alternatieven": [
+        "inexactitude",
+        "erreur",
+        "propos discutable"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-21"
+    }
+  ]
+}

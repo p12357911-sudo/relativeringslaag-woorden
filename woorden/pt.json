@@ -1,0 +1,166 @@
+{
+  "taal": "pt",
+  "maxActief": 1000,
+  "bijgewerkt": "2026-12-21T22:45:00Z",
+  "woorden": [
+    {
+      "woord": "porra",
+      "alternatieven": [
+        "que pena",
+        "chato",
+        "complicado"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-21"
+    },
+    {
+      "woord": "caralho",
+      "alternatieven": [
+        "nossa",
+        "que situação",
+        "muito"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-21"
+    },
+    {
+      "woord": "idiota",
+      "alternatieven": [
+        "pouco refletido",
+        "precipitado",
+        "equivocado"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-21"
+    },
+    {
+      "woord": "babaca",
+      "alternatieven": [
+        "pessoa pouco razoável",
+        "alguém indelicado"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-21"
+    },
+    {
+      "woord": "otário",
+      "alternatieven": [
+        "ingênuo",
+        "pouco atento"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-21"
+    },
+    {
+      "woord": "otario",
+      "alternatieven": [
+        "ingênuo",
+        "pouco atento"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-21"
+    },
+    {
+      "woord": "desgraçado",
+      "alternatieven": [
+        "pessoa injusta",
+        "alguém difícil"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-21"
+    },
+    {
+      "woord": "desgracado",
+      "alternatieven": [
+        "pessoa injusta",
+        "alguém difícil"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-21"
+    },
+    {
+      "woord": "trouxa",
+      "alternatieven": [
+        "ingênuo",
+        "desatento"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-21"
+    },
+    {
+      "woord": "besteira",
+      "alternatieven": [
+        "equívoco",
+        "algo discutível",
+        "imprecisão"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-21"
+    },
+    {
+      "woord": "cretino",
+      "alternatieven": [
+        "pessoa injusta",
+        "pouco razoável"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-21"
+    },
+    {
+      "woord": "vagabundo",
+      "alternatieven": [
+        "desinteressado",
+        "pouco comprometido"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-21"
+    },
+    {
+      "woord": "escroto",
+      "alternatieven": [
+        "indelicado",
+        "pouco razoável"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-21"
+    },
+    {
+      "woord": "bosta",
+      "alternatieven": [
+        "fraco",
+        "insatisfatório",
+        "ruim"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-21"
+    }
+  ]
+}

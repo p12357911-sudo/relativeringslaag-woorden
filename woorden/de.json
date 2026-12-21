@@ -1,0 +1,144 @@
+{
+  "taal": "de",
+  "maxActief": 1000,
+  "bijgewerkt": "2026-12-21T22:45:00Z",
+  "woorden": [
+    {
+      "woord": "scheiße",
+      "alternatieven": [
+        "ärgerlich",
+        "unangenehm",
+        "schade"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-21"
+    },
+    {
+      "woord": "scheisse",
+      "alternatieven": [
+        "ärgerlich",
+        "unangenehm",
+        "schade"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-21"
+    },
+    {
+      "woord": "arschloch",
+      "alternatieven": [
+        "unfairer Mensch",
+        "unfreundliche Person"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-21"
+    },
+    {
+      "woord": "wichser",
+      "alternatieven": [
+        "unfreundliche Person",
+        "unfairer Mensch"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-21"
+    },
+    {
+      "woord": "fotze",
+      "alternatieven": [
+        "unangenehme Person",
+        "unfairer Mensch"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-21"
+    },
+    {
+      "woord": "hurensohn",
+      "alternatieven": [
+        "unfairer Mensch",
+        "unfreundliche Person"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-21"
+    },
+    {
+      "woord": "verdammt",
+      "alternatieven": [
+        "ärgerlich",
+        "leider",
+        "sehr"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-21"
+    },
+    {
+      "woord": "blödsinn",
+      "alternatieven": [
+        "unzutreffend",
+        "fragwürdig",
+        "nicht überzeugend"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-21"
+    },
+    {
+      "woord": "schwachsinn",
+      "alternatieven": [
+        "unzutreffend",
+        "nicht überzeugend",
+        "fragwürdig"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-21"
+    },
+    {
+      "woord": "vollidiot",
+      "alternatieven": [
+        "kurzsichtig",
+        "unüberlegt"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-21"
+    },
+    {
+      "woord": "dummkopf",
+      "alternatieven": [
+        "unüberlegt",
+        "ungeschickt"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-21"
+    },
+    {
+      "woord": "mistkerl",
+      "alternatieven": [
+        "unfairer Mensch",
+        "unfreundliche Person"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-21"
+    }
+  ]
+}

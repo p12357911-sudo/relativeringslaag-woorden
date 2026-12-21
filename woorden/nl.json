@@ -1,0 +1,307 @@
+{
+  "taal": "nl",
+  "maxActief": 1000,
+  "bijgewerkt": "2026-12-21T22:45:00Z",
+  "woorden": [
+    {
+      "woord": "kut",
+      "alternatieven": [
+        "vervelend",
+        "balen",
+        "waardeloos"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-21"
+    },
+    {
+      "woord": "klote",
+      "alternatieven": [
+        "vervelend",
+        "balen",
+        "lastig"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-21"
+    },
+    {
+      "woord": "kanker",
+      "alternatieven": [
+        "erg vervelend",
+        "ontzettend lastig",
+        "waardeloos"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-21"
+    },
+    {
+      "woord": "kankerlijer",
+      "alternatieven": [
+        "vervelend persoon",
+        "onredelijk iemand"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-21"
+    },
+    {
+      "woord": "tering",
+      "alternatieven": [
+        "erg vervelend",
+        "fiks",
+        "behoorlijk"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-21"
+    },
+    {
+      "woord": "tyfus",
+      "alternatieven": [
+        "erg vervelend",
+        "behoorlijk",
+        "lastig"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-21"
+    },
+    {
+      "woord": "pleuris",
+      "alternatieven": [
+        "gedoe",
+        "ellende",
+        "lastig"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-21"
+    },
+    {
+      "woord": "godverdomme",
+      "alternatieven": [
+        "verdorie",
+        "balen",
+        "helaas"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-21"
+    },
+    {
+      "woord": "godver",
+      "alternatieven": [
+        "verdorie",
+        "balen",
+        "jammer"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-21"
+    },
+    {
+      "woord": "verdomme",
+      "alternatieven": [
+        "verdorie",
+        "balen",
+        "jammer"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-21"
+    },
+    {
+      "woord": "klootzak",
+      "alternatieven": [
+        "onredelijk persoon",
+        "bot iemand",
+        "niet netjes"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-21"
+    },
+    {
+      "woord": "lul",
+      "alternatieven": [
+        "onhandig persoon",
+        "bot iemand"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-21"
+    },
+    {
+      "woord": "eikel",
+      "alternatieven": [
+        "onredelijk persoon",
+        "niet aardig"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-21"
+    },
+    {
+      "woord": "hoer",
+      "alternatieven": [
+        "iemand",
+        "persoon"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-21"
+    },
+    {
+      "woord": "sukkel",
+      "alternatieven": [
+        "onhandig",
+        "slordig",
+        "niet handig"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-21"
+    },
+    {
+      "woord": "idioot",
+      "alternatieven": [
+        "kortzichtig",
+        "onhandig",
+        "niet doordacht"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-21"
+    },
+    {
+      "woord": "debiel",
+      "alternatieven": [
+        "onhandig",
+        "niet doordacht",
+        "vreemd"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-21"
+    },
+    {
+      "woord": "mongool",
+      "alternatieven": [
+        "onhandig",
+        "niet doordacht"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-21"
+    },
+    {
+      "woord": "kutwijf",
+      "alternatieven": [
+        "vervelend persoon",
+        "onredelijk iemand"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-21"
+    },
+    {
+      "woord": "teringlijer",
+      "alternatieven": [
+        "vervelend persoon",
+        "onredelijk iemand"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-21"
+    },
+    {
+      "woord": "tyfuslijer",
+      "alternatieven": [
+        "vervelend persoon",
+        "onredelijk iemand"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-21"
+    },
+    {
+      "woord": "zak",
+      "alternatieven": [
+        "onredelijk persoon",
+        "niet netjes"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-21"
+    },
+    {
+      "woord": "trut",
+      "alternatieven": [
+        "vervelend persoon",
+        "onvriendelijk iemand"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-21"
+    },
+    {
+      "woord": "mafkees",
+      "alternatieven": [
+        "vreemd persoon",
+        "onhandig iemand"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-21"
+    },
+    {
+      "woord": "oetlul",
+      "alternatieven": [
+        "onhandig persoon",
+        "slordig iemand"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-21"
+    },
+    {
+      "woord": "onzin",
+      "alternatieven": [
+        "onjuist",
+        "twijfelachtig",
+        "niet overtuigend"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-21"
+    }
+  ]
+}
