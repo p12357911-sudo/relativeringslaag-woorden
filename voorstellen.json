@@ -1,6 +1,22 @@
 {
-  "bijgewerkt": "2026-12-21T21:56:41Z",
+  "bijgewerkt": "2026-12-21T21:57:23Z",
   "drempelActief": 3,
   "drempelInactief": -3,
-  "items": []
+  "items": [
+    {
+      "taal": "nl",
+      "woord": "stomkop",
+      "alternatieven": [
+        "onhandig persoon",
+        "kluns"
+      ],
+      "soort": "nieuw",
+      "plus": 1,
+      "min": 0,
+      "datum": "2026-12-21",
+      "stemmers": [
+        "2aa868ccf3"
+      ]
+    }
+  ]
 }
