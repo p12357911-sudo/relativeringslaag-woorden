@@ -45,9 +45,10 @@ async function strikteCheck(taal, woord, alternatieven) {
   //    Losse korte woorden worden pas afgewezen als Google ze ook vanuit de gekozen taal niet kan vertalen.
   const onvertaald = (g, bron) => laag(g.vertaling).replace(/[.,!?]/g, '') === laag(bron).replace(/[.,!?]/g, '');
   if (onvertaald(losTaal, woord) && onvertaald(losAuto, woord) && losAuto.taal !== tl && !klopt(taal, losAuto.taal)) return 'Niet te volgen of onbekend woord.';
-  if (!klopt(taal, samen.taal)) return 'Dit lijkt geen ' + NAAM[taal] + ' te zijn.';
-  if (!klopt(taal, altAuto.taal) && onvertaald(altTaal, alts)) return 'De alternatieven lijken geen ' + NAAM[taal] + ' te zijn.';
-  if (!klopt(taal, losAuto.taal) && losAuto.zeker >= 0.9 && onvertaald(losTaal, woord)) return 'Dit woord lijkt geen ' + NAAM[taal] + ' te zijn.';
+  // Korte teksten herkent Google soms als een verwante taal; dan telt of Google het vanuit de gekozen taal kan vertalen.
+  if (!klopt(taal, samen.taal) && (samen.zeker >= 0.95 || onvertaald(losTaal, woord) || onvertaald(altTaal, alts))) return 'Dit lijkt geen ' + NAAM[taal] + ' te zijn.';
+  if (!klopt(taal, altAuto.taal) && (altAuto.zeker >= 0.98 || onvertaald(altTaal, alts))) return 'De alternatieven lijken geen ' + NAAM[taal] + ' te zijn.';
+  if (!klopt(taal, losAuto.taal) && (losAuto.zeker >= 0.98 || (losAuto.zeker >= 0.9 && onvertaald(losTaal, woord)))) return 'Dit woord lijkt geen ' + NAAM[taal] + ' te zijn.';
 
   // 3. Begrijpelijkheid: Google herkent het niet en kan het niet vertalen.
   if (onvertaald(losTaal, woord) && !(klopt(taal, losAuto.taal) && losAuto.zeker >= 0.8)) return 'Niet te volgen of onbekend woord.';
