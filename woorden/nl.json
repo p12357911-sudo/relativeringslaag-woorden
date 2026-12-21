@@ -1,7 +1,7 @@
 {
   "taal": "nl",
   "maxActief": 1000,
-  "bijgewerkt": "2026-12-21T21:56:01Z",
+  "bijgewerkt": "2026-12-21T21:56:04Z",
   "woorden": [
     {
       "woord": "kut",
@@ -309,12 +309,13 @@
         "onhandig persoon"
       ],
       "plus": 3,
-      "min": 2,
+      "min": 3,
       "status": "actief",
       "laatstActief": "2026-12-21",
       "stemmers": [
         "436a535a1a",
-        "70e81d0f60"
+        "70e81d0f60",
+        "d5e4a26f45"
       ]
     }
   ]
