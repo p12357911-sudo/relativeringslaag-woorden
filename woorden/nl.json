@@ -1,7 +1,7 @@
 {
   "taal": "nl",
   "maxActief": 1000,
-  "bijgewerkt": "2026-12-21T21:58:59Z",
+  "bijgewerkt": "2026-12-21T22:15:00Z",
   "woorden": [
     {
       "woord": "kut",
@@ -302,29 +302,6 @@
       "min": 0,
       "status": "actief",
       "laatstActief": "2026-12-21"
-    },
-    {
-      "woord": "stomkop",
-      "alternatieven": [
-        "onhandig persoon",
-        "kluns"
-      ],
-      "plus": 6,
-      "min": 3,
-      "status": "actief",
-      "laatstActief": "2026-12-21",
-      "stemmers": [
-        "0f5ba3831f",
-        "33c677c450",
-        "a48bf64d2a8",
-        "ide6cc6f75e",
-        "ab1ce1a4d74",
-        "i86f89d9f06",
-        "a26e641b311",
-        "i880a2c8100",
-        "a9645cc6839",
-        "i384ec4b396"
-      ]
     }
   ]
 }
