@@ -1,7 +1,7 @@
 {
   "taal": "nl",
   "maxActief": 1000,
-  "bijgewerkt": "2026-12-21T21:57:28Z",
+  "bijgewerkt": "2026-12-21T21:58:38Z",
   "woorden": [
     {
       "woord": "kut",
@@ -310,10 +310,12 @@
         "kluns"
       ],
       "plus": 3,
-      "min": 0,
+      "min": 1,
       "status": "actief",
       "laatstActief": "2026-12-21",
-      "stemmers": []
+      "stemmers": [
+        "0f5ba3831f"
+      ]
     }
   ]
 }
