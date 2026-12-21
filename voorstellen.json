@@ -1,5 +1,5 @@
 {
-  "bijgewerkt": "2026-12-21T21:52:53Z",
+  "bijgewerkt": "2026-12-21T21:55:50Z",
   "drempelActief": 3,
   "drempelInactief": -3,
   "items": [
@@ -10,11 +10,12 @@
         "onhandig persoon"
       ],
       "soort": "nieuw",
-      "plus": 1,
+      "plus": 2,
       "min": 0,
       "datum": "2026-12-21",
       "stemmers": [
-        "3a006d80cf"
+        "3a006d80cf",
+        "2218a4c08e"
       ]
     }
   ]
