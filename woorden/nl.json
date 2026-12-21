@@ -1,7 +1,7 @@
 {
   "taal": "nl",
   "maxActief": 1000,
-  "bijgewerkt": "2026-12-21T21:58:42Z",
+  "bijgewerkt": "2026-12-21T21:58:44Z",
   "woorden": [
     {
       "woord": "kut",
@@ -309,7 +309,7 @@
         "onhandig persoon",
         "kluns"
       ],
-      "plus": 4,
+      "plus": 5,
       "min": 2,
       "status": "actief",
       "laatstActief": "2026-12-21",
@@ -317,7 +317,9 @@
         "0f5ba3831f",
         "33c677c450",
         "a48bf64d2a8",
-        "ide6cc6f75e"
+        "ide6cc6f75e",
+        "ab1ce1a4d74",
+        "i86f89d9f06"
       ]
     }
   ]
