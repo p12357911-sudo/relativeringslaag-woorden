@@ -191,6 +191,17 @@ async function stem(item, bron, richting, sleutel, knoppen) {
   }
 }
 
+async function wachtOpUitslag(id) {
+  for (let i = 0; i < 60; i++) {
+    await new Promise(r => setTimeout(r, 3000));
+    try {
+      const d = await (await fetch(API + '/uitslag?id=' + encodeURIComponent(id))).json();
+      if (d.klaar) return d;
+    } catch {}
+  }
+  return { ok: false, reden: 'De controle duurde te lang. Probeer het later opnieuw.' };
+}
+
 function melding(tekst, goed) {
   const m = $('melding');
   m.textContent = tekst;
@@ -208,7 +219,11 @@ $('formulier').addEventListener('submit', async e => {
       method: 'POST', headers: { 'Content-Type': 'application/json' },
       body: JSON.stringify({ taal, woord, alternatieven, apparaat: apparaat() })
     });
-    const d = await r.json();
+    let d = await r.json();
+    if (d.ok && d.wacht) {
+      melding('Google controleert spelling en taal... (kan een halve minuut duren)', true);
+      d = await wachtOpUitslag(d.id);
+    }
     if (d.ok) {
       melding('Geaccepteerd: ' + d.melding, true);
       $('formulier').reset();

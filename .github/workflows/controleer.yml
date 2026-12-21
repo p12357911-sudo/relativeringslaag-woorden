@@ -1,0 +1,21 @@
+name: Controleer voorstel
+on:
+  repository_dispatch:
+    types: [voorstel]
+permissions:
+  contents: read
+concurrency:
+  group: controle-${{ github.event.client_payload.id }}
+jobs:
+  controle:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: tools
+      - name: Google taal- en spelcheck
+        run: node tools/controleer.mjs
+        env:
+          WORKER_URL: https://relativeringslaag-woordenbank.scheikunde-oefenen.workers.dev
+          ACTIE_SLEUTEL: ${{ secrets.ACTIE_SLEUTEL }}
