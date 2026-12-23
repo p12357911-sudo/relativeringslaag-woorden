@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>10 — Rustiger typen, zelfde mening</title>
-<meta name="description" content="10 markeert felle woorden lokaal tijdens het typen en geeft pas na jouw klik 3 rustigere herschrijfvoorstellen met dezelfde mening.">
+<title>10 · Een spiegel voor je tekst</title>
+<meta name="description" content="10 markeert lokaal tijdens het typen sterk geladen woorden en geeft alleen op jouw verzoek alternatieve formuleringen. Jij beslist.">
 <meta name="theme-color" content="#111111">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="default">
@@ -306,6 +306,14 @@ footer {
   .regels { grid-template-columns: minmax(0, 1fr); }
   .brand h1 { font-size: 22px; }
 }
+.hero { padding-top: 8px; }
+.hero h2 { font-size: 22px; margin: 0 0 6px; }
+.hero p { margin: 0 0 12px; }
+.stappen3 { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; }
+.stappen3 li { border: 1px solid var(--rand, #ccc); border-radius: 10px; padding: 10px 12px; }
+.stappen3 b { display: block; font-size: 20px; }
+.contact-box a.mail { font-weight: 700; font-size: 18px; word-break: break-all; }
+@media (max-width: 640px) { .stappen3 { grid-template-columns: minmax(0, 1fr); } }
 </style>
 </head>
 <body>
@@ -315,7 +323,7 @@ footer {
       <img src="icons/icon-128.png" width="44" height="44" alt="10 icoon">
       <div>
         <h1>10</h1>
-        <p class="sub" data-i18n="sub">Rustiger typen, zelfde mening</p>
+        <p class="sub" data-i18n="sub">Een spiegel voor je tekst</p>
       </div>
     </div>
     <div class="top-acties">
@@ -327,12 +335,33 @@ footer {
   </header>
 
   <nav class="snel" aria-label="Navigatie">
+    <a href="#werking" data-i18n="navWerking">Zo werkt het</a>
+    <a href="instructie.html" data-i18n="navInstructie">Instructie</a>
     <a href="#plak-check" data-i18n="navCheck">Plak &amp; check</a>
     <a href="#installeren" data-i18n="navInstall">Extensie installeren</a>
     <a href="woordenlijst.html" data-i18n="navWoorden">Openbare woordenlijst</a>
     <a href="upgrade.html" data-i18n="navUpgrade">AI-strippenkaart</a>
     <a href="privacy.html" data-i18n="navPrivacy">Privacy</a>
+    <a href="#contact" data-i18n="navContact">Contact</a>
   </nav>
+
+  <section class="hero">
+    <h2 data-i18n="doelKop">Een spiegel: wat je schrijft, zichtbaar gemaakt</h2>
+    <p data-i18n="doelTekst">10 laat zien welke woorden sterk geladen zijn en welke neutraal of helder zijn. Op verzoek geeft het alternatieve formuleringen. Geen oordeel, geen autocorrectie, de inhoud blijft van jou. Niets doen betekent negeren.</p>
+    <div class="knop-rij">
+      <a class="btn primair" href="#installeren" data-i18n="heroInstall">Installeer in Chrome of Edge</a>
+      <a class="btn" href="#plak-check" data-i18n="heroCheck">Probeer direct op je telefoon</a>
+    </div>
+  </section>
+
+  <section id="werking">
+    <h2 data-i18n="werkKop">Zo werkt het</h2>
+    <ol class="stappen3">
+      <li><b>1</b><span data-i18n="w1">Je typt gewoon, in elk tekstveld in Chrome of Edge.</span></li>
+      <li><b>2</b><span data-i18n="w2">Bij een sterk geladen woord verschijnt een golflijn. Meer niet.</span></li>
+      <li><b>3</b><span data-i18n="w3">Jij kiest: negeren, een alternatief woord, of op klik een AI-suggestie.</span></li>
+    </ol>
+  </section>
 
   <section id="plak-check" class="checker">
     <div class="checker-kop">
@@ -361,7 +390,7 @@ footer {
     <div class="regels">
       <div class="regel">
         <strong data-i18n="r1Kop">Zelfde mening</strong>
-        <span data-i18n="r1Tekst">10 stuurt nooit wat je vindt. Alleen toon en vorm worden rustiger.</span>
+        <span data-i18n="r1Tekst">10 stuurt nooit wat je vindt. Het laat alleen zien hoe je formulering overkomt.</span>
       </div>
       <div class="regel">
         <strong data-i18n="r2Kop">Nooit autocorrectie</strong>
@@ -384,9 +413,16 @@ footer {
     <ol id="instStappen"></ol>
   </section>
 
+  <section id="contact" class="contact-box">
+    <h2 data-i18n="contactKop">Contact</h2>
+    <p data-i18n="contactTekst">Vragen, feedback, samenwerken of meetesten? Mail gerust.</p>
+    <a class="mail" href="mailto:p12357911@gmail.com">p12357911@gmail.com</a>
+  </section>
+
   <footer>
     <span><strong>10</strong> · v3.4</span>
     <span>
+      <a href="instructie.html" data-i18n="navInstructie">Instructie</a> ·
       <a href="woordenlijst.html" data-i18n="navWoorden">Openbare woordenlijst</a> ·
       <a href="upgrade.html" data-i18n="navUpgrade">AI-strippenkaart</a> ·
       <a href="privacy.html" data-i18n="navPrivacy">Privacy</a> ·
@@ -405,8 +441,21 @@ window.normTaal = function (t) { return t === 'en' ? 'en' : 'nl'; };
   const API_TOON = 'https://relativeringslaag-woordenbank.scheikunde-oefenen.workers.dev/api/toon';
   const T = {
     nl: {
-      title: '10 — Rustiger typen, zelfde mening',
-      sub: 'Rustiger typen, zelfde mening',
+      navWerking: 'Zo werkt het',
+      navInstructie: 'Instructie',
+      navContact: 'Contact',
+      doelKop: 'Een spiegel: wat je schrijft, zichtbaar gemaakt',
+      doelTekst: '10 laat zien welke woorden sterk geladen zijn en welke neutraal of helder zijn. Op verzoek geeft het alternatieve formuleringen. Geen oordeel, geen autocorrectie, de inhoud blijft van jou. Niets doen betekent negeren.',
+      heroInstall: 'Installeer in Chrome of Edge',
+      heroCheck: 'Probeer direct op je telefoon',
+      werkKop: 'Zo werkt het',
+      w1: 'Je typt gewoon, in elk tekstveld in Chrome of Edge.',
+      w2: 'Bij een sterk geladen woord verschijnt een golflijn. Meer niet.',
+      w3: 'Jij kiest: negeren, een alternatief woord, of op klik een AI-suggestie.',
+      contactKop: 'Contact',
+      contactTekst: 'Vragen, feedback, samenwerken of meetesten? Mail gerust.',
+      title: '10 · Een spiegel voor je tekst',
+      sub: 'Een spiegel voor je tekst',
       navCheck: 'Plak & check',
       navInstall: 'Extensie installeren',
       navWoorden: 'Openbare woordenlijst',
@@ -421,10 +470,10 @@ window.normTaal = function (t) { return t === 'en' ? 'en' : 'nl'; };
       voorbeeld: 'Voorbeeld',
       voorbeeldTekst: 'Wat een belachelijk plan, je bent echt een idioot als je denkt dat dit werkt.',
       wis: 'Wissen',
-      leeg: 'Typ of plak een bericht. Felle woorden worden direct lokaal gemarkeerd.',
-      schoon: 'Geen felle woorden gevonden in de lokale check.',
-      gevonden: n => n === 1 ? '1 fel woord gevonden — klik op een alternatief om te vervangen:' : n + ' felle woorden gevonden — klik op een alternatief om te vervangen:',
-      reflectie: 'Dit klinkt erg agressief — wil je dit echt plaatsen?',
+      leeg: 'Typ of plak een bericht. Sterk geladen woorden worden direct lokaal gemarkeerd.',
+      schoon: 'Geen sterk geladen woorden gevonden in de lokale check.',
+      gevonden: n => n === 1 ? '1 sterk geladen woord gevonden, klik op een alternatief om te vervangen:' : n + ' sterk geladen woorden gevonden, klik op een alternatief om te vervangen:',
+      reflectie: 'Dit klinkt erg agressief, wil je dit echt plaatsen?',
       aiLeeg: 'Typ of plak eerst een bericht voordat je AI hulp vraagt.',
       aiBezig: '10 AI denkt mee...',
       tooncheckKop: 'Tooncheck',
@@ -435,7 +484,7 @@ window.normTaal = function (t) { return t === 'en' ? 'en' : 'nl'; };
       pwaTekst: 'Op iPhone (Safari): tik op het Deel-icoon en kies "Zet op beginscherm". Op Android (Chrome): tik op het menu (⋮) en kies "Toevoegen aan startscherm". Daarna opent 10 direct als snelle app.',
       regelsKop: 'Drie vaste regels van 10',
       r1Kop: 'Zelfde mening',
-      r1Tekst: '10 stuurt nooit wat je vindt. Alleen toon en vorm worden rustiger.',
+      r1Tekst: '10 stuurt nooit wat je vindt. Het laat alleen zien hoe je formulering overkomt.',
       r2Kop: 'Nooit autocorrectie',
       r2Tekst: 'Jij kiest zelf. Niets doen betekent altijd gewoon negeren.',
       r3Kop: 'Pas na jouw klik',
@@ -453,8 +502,21 @@ window.normTaal = function (t) { return t === 'en' ? 'en' : 'nl'; };
       contactLbl: 'Contact:'
     },
     en: {
-      title: '10 — Calmer typing, same opinion',
-      sub: 'Calmer typing, same opinion',
+      navWerking: 'How it works',
+      navInstructie: 'Instructions',
+      navContact: 'Contact',
+      doelKop: 'A mirror: what you write, made visible',
+      doelTekst: '10 shows which words are strongly loaded and which are neutral or clear. On request it offers alternative phrasings. No judgement, no autocorrect, the content stays yours. Doing nothing means ignore.',
+      heroInstall: 'Install in Chrome or Edge',
+      heroCheck: 'Try it on your phone now',
+      werkKop: 'How it works',
+      w1: 'You just type, in any text field in Chrome or Edge.',
+      w2: 'A strongly loaded word gets a wavy underline. Nothing more.',
+      w3: 'You choose: ignore, an alternative word, or an AI suggestion on click.',
+      contactKop: 'Contact',
+      contactTekst: 'Questions, feedback, collaboration or testing? Just send an email.',
+      title: '10 · A mirror for your text',
+      sub: 'A mirror for your text',
       navCheck: 'Paste & check',
       navInstall: 'Install extension',
       navWoorden: 'Public word list',
@@ -469,10 +531,10 @@ window.normTaal = function (t) { return t === 'en' ? 'en' : 'nl'; };
       voorbeeld: 'Try example',
       voorbeeldTekst: 'What a ridiculous plan, you are such an idiot if you think this works.',
       wis: 'Clear',
-      leeg: 'Type or paste a message. Harsh words are highlighted locally right away.',
-      schoon: 'No harsh words found in the local check.',
-      gevonden: n => n === 1 ? '1 harsh word found — click an alternative to replace it:' : n + ' harsh words found — click an alternative to replace it:',
-      reflectie: 'This sounds very aggressive — do you really want to post this?',
+      leeg: 'Type or paste a message. Strongly loaded words are highlighted locally right away.',
+      schoon: 'No strongly loaded words found in the local check.',
+      gevonden: n => n === 1 ? '1 strongly loaded word found, click an alternative to replace it:' : n + ' strongly loaded words found, click an alternative to replace it:',
+      reflectie: 'This sounds very aggressive, do you really want to post this?',
       aiLeeg: 'Type or paste a message first before requesting AI help.',
       aiBezig: '10 AI is thinking...',
       tooncheckKop: 'Tone check',
@@ -483,7 +545,7 @@ window.normTaal = function (t) { return t === 'en' ? 'en' : 'nl'; };
       pwaTekst: 'On iPhone (Safari): tap the Share icon and choose "Add to Home Screen". On Android (Chrome): tap the menu (⋮) and choose "Add to Home screen". 10 then opens like a fast app.',
       regelsKop: 'Three core rules of 10',
       r1Kop: 'Same opinion',
-      r1Tekst: '10 never steers what you think. It only softens tone and phrasing.',
+      r1Tekst: '10 never steers what you think. It only shows how your phrasing comes across.',
       r2Kop: 'Never autocorrect',
       r2Tekst: 'You stay in charge. Doing nothing always means ignore.',
       r3Kop: 'Only after your click',

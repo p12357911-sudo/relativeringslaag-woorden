@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>10: Instructie</title>
+<meta name="description" content="Instructie voor browser-extensie 10: installeren, hoe het golfje werkt, positieve en negatieve feedback en het idee erachter.">
+<link rel="icon" type="image/png" sizes="128x128" href="icons/icon-128.png">
+<style>
+*, *::before, *::after { box-sizing: border-box; }
+:root { --bg: #ffffff; --fg: #111111; --muted: #555555; --line: #d8d8d8; }
+@media (prefers-color-scheme: dark) {
+  :root { --bg: #141414; --fg: #f2f2f2; --muted: #b5b5b5; --line: #333333; }
+}
+body { margin: 0; font: 16px/1.55 Arial, system-ui, sans-serif; color: var(--fg); background: var(--bg); }
+a { color: inherit; }
+.wrap { max-width: 720px; margin: 0 auto; padding: 20px 16px 56px; }
+header { display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; padding-bottom: 14px; border-bottom: 1.3px solid var(--fg); }
+.brand { display: flex; align-items: center; gap: 10px; text-decoration: none; }
+.brand img { width: 36px; height: 36px; border-radius: 50%; }
+.brand strong { font-size: 22px; }
+.taal-groep { display: inline-flex; border: 1.3px solid var(--fg); border-radius: 8px; overflow: hidden; }
+.taal-btn { border: none; background: var(--bg); color: var(--fg); padding: 5px 10px; font: 700 13px/1.2 Arial, system-ui, sans-serif; cursor: pointer; }
+.taal-btn.actief { background: var(--fg); color: var(--bg); }
+h1 { font-size: 24px; margin: 22px 0 6px; }
+.datum { font-size: 13px; color: var(--muted); margin: 0 0 18px; }
+h2 { font-size: 17px; margin: 22px 0 6px; }
+p, li { margin: 0 0 8px; }
+ul { padding-left: 20px; margin: 0 0 12px; }
+footer { margin-top: 32px; padding-top: 14px; border-top: 1px solid var(--line); font-size: 13px; color: var(--muted); }
+ol { padding-left: 22px; margin: 0 0 12px; }
+nav.snel { display: flex; gap: 14px; flex-wrap: wrap; margin: 12px 0 4px; font-size: 14px; }
+nav.snel a { text-decoration: underline; text-underline-offset: 3px; }
+.kader { border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; margin: 0 0 12px; }
+.kader h3 { font-size: 15px; margin: 0 0 4px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <a class="brand" href="./">
+      <img src="icons/icon-128.png" width="36" height="36" alt="10 icoon">
+      <strong>10</strong>
+    </a>
+    <div class="taal-groep" role="group" aria-label="Taal / Language">
+      <button type="button" class="taal-btn actief" data-lang="nl">NL</button>
+      <button type="button" class="taal-btn" data-lang="en">EN</button>
+    </div>
+  </header>
+
+  <main id="nl">
+  <nav class="snel" aria-label="Navigatie">
+    <a href="./">Start</a>
+    <a href="woordenlijst.html">Openbare woordenlijst</a>
+    <a href="upgrade.html">AI-strippenkaart</a>
+    <a href="privacy.html">Privacy</a>
+    <a href="mailto:p12357911@gmail.com">Contact</a>
+  </nav>
+    <h1>Instructie: zo gebruik je 10</h1>
+    <p class="datum">Versie 3.4 · Chrome en Edge</p>
+
+    <h2>In 5 stappen</h2>
+    <ol>
+      <li><strong>Installeren.</strong> Download de zip op de <a href="./#installeren">startpagina</a>, pak hem uit, open <code>chrome://extensions</code> of <code>edge://extensions</code>, zet <em>Ontwikkelaarsmodus</em> aan en kies <em>Uitgepakte extensie laden</em>.</li>
+      <li><strong>Gewoon typen.</strong> Typ zoals altijd, op elke website: mail, chat, fora of sociale media.</li>
+      <li><strong>Een golflijn.</strong> Is een woord sterk geladen, dan verschijnt er een golflijn onder dat woord. Er verandert niets aan je tekst.</li>
+      <li><strong>Zelf kiezen.</strong> Klik op het golfje of de <strong>!</strong> en kies: negeren, een alternatief woord, of een AI-suggestie (alleen als jij daar zelf op klikt).</li>
+      <li><strong>Niets doen mag altijd.</strong> Doe je niets, dan wordt het genegeerd. 10 corrigeert nooit automatisch.</li>
+    </ol>
+
+    <h2>Positieve én negatieve feedback</h2>
+    <div class="kader">
+      <h3>Let op: scherpe toon</h3>
+      <p>Bevat je tekst sterk geladen woorden, dan worden die gemarkeerd. Wat je ermee doet, bepaal je zelf.</p>
+    </div>
+    <div class="kader">
+      <h3>Neutrale of heldere formulering</h3>
+      <p>Bevat je tekst neutrale of heldere formuleringen, dan wordt dat ook gemarkeerd. Zo zie je beide kanten.</p>
+    </div>
+
+    <h2>Het idee erachter</h2>
+    <p>10 helpt je betere teksten te schrijven: scherper, effectiever en zo dat ze beter overkomen. Je mening blijft altijd volledig van jou. 10 stuurt nooit wat je vindt, alleen hoe het klinkt.</p>
+
+    <h2>Vragen?</h2>
+    <p>Mail naar <a href="mailto:p12357911@gmail.com">p12357911@gmail.com</a>.</p>
+  </main>
+
+  <main id="en" hidden>
+  <nav class="snel" aria-label="Navigation">
+    <a href="./">Home</a>
+    <a href="woordenlijst.html">Public word list</a>
+    <a href="upgrade.html">AI credit pack</a>
+    <a href="privacy.html">Privacy</a>
+    <a href="mailto:p12357911@gmail.com">Contact</a>
+  </nav>
+    <h1>Instructions: how to use 10</h1>
+    <p class="datum">Version 3.4 · Chrome and Edge</p>
+
+    <h2>In 5 steps</h2>
+    <ol>
+      <li><strong>Install.</strong> Download the zip on the <a href="./#installeren">home page</a>, unzip it, open <code>chrome://extensions</code> or <code>edge://extensions</code>, turn on <em>Developer mode</em> and choose <em>Load unpacked</em>.</li>
+      <li><strong>Just type.</strong> Type as usual, on any website: mail, chat, forums or social media.</li>
+      <li><strong>A wavy line.</strong> When a word is strongly loaded, a wavy line appears under that word. Your text is not changed.</li>
+      <li><strong>You choose.</strong> Click the wave or the <strong>!</strong> and pick: ignore, an alternative word, or an AI suggestion (only when you click it yourself).</li>
+      <li><strong>Doing nothing is always fine.</strong> If you do nothing, it is ignored. 10 never autocorrects.</li>
+    </ol>
+
+    <h2>Positive and negative feedback</h2>
+    <div class="kader">
+      <h3>Heads up: sharp tone</h3>
+      <p>If your text contains strongly loaded words, they are marked. What you do with that is up to you.</p>
+    </div>
+    <div class="kader">
+      <h3>Neutral or clear phrasing</h3>
+      <p>If your text contains neutral or clear phrasing, that is marked too. You see both sides.</p>
+    </div>
+
+    <h2>The idea behind it</h2>
+    <p>10 helps you write better texts: sharper, more effective and better received. Your opinion always stays fully yours. 10 never steers what you think, only how it sounds.</p>
+
+    <h2>Questions?</h2>
+    <p>Mail <a href="mailto:p12357911@gmail.com">p12357911@gmail.com</a>.</p>
+  </main>
+
+  <footer>
+    <a href="./">← 10</a> ·
+    <a href="woordenlijst.html">Woordenlijst</a> ·
+    <a href="upgrade.html">AI-strippenkaart</a> ·
+    <a href="privacy.html">Privacy</a> ·
+    <a href="mailto:p12357911@gmail.com">p12357911@gmail.com</a>
+  </footer>
+</div>
+<script>
+(function () {
+  let taal = 'nl';
+  try {
+    const s = localStorage.getItem('tien_site_taal');
+    if (s === 'en' || s === 'nl') taal = s;
+  } catch (_) {}
+  function zet(l) {
+    taal = l === 'en' ? 'en' : 'nl';
+    try { localStorage.setItem('tien_site_taal', taal); } catch (_) {}
+    document.documentElement.lang = taal;
+    document.title = taal === 'en' ? '10: Instructions' : '10: Instructie';
+    document.getElementById('nl').hidden = taal !== 'nl';
+    document.getElementById('en').hidden = taal !== 'en';
+    document.querySelectorAll('.taal-btn').forEach(b => b.classList.toggle('actief', b.dataset.lang === taal));
+  }
+  document.querySelectorAll('.taal-btn').forEach(b => b.addEventListener('click', () => zet(b.dataset.lang)));
+  zet(taal);
+})();
+</script>
+</body>
+</html>
