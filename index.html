@@ -1,263 +1,752 @@
 <!doctype html>
-<html lang="nl" dir="ltr">
+<html lang="nl">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>10: openbare woordenlijst</title>
-<meta name="description" content="Openbare lijst met felle woorden en rustige alternatieven voor de Relativeringslaag-extensie. Gebruikers stemmen woorden in en uit.">
+<title>10 — Rustiger typen, zelfde mening</title>
+<meta name="description" content="10 markeert felle woorden lokaal tijdens het typen en geeft pas na jouw klik 3 rustigere herschrijfvoorstellen met dezelfde mening.">
+<meta name="theme-color" content="#111111">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="10">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/png" sizes="128x128" href="icons/icon-128.png">
+<link rel="apple-touch-icon" sizes="192x192" href="icons/icon-192.png">
 <style>
 *, *::before, *::after { box-sizing: border-box; }
-body { margin: 0; font: 16px/1.5 Arial, sans-serif; color: #111111; background: #ffffff; }
-.wrap { max-width: 760px; margin: 0 auto; padding: 20px 16px 48px; }
-h1 { font-size: 26px; margin: 0 0 4px; }
-h2 { font-size: 19px; margin: 28px 0 8px; padding-top: 14px; border-top: 1px solid #111111; }
-p { margin: 0 0 10px; }
-.uitleg { font-size: 15px; }
-.taalrij { display: flex; align-items: center; gap: 8px; margin: 16px 0 4px; }
-.taalrij svg { flex-shrink: 0; }
-select, input { font: inherit; color: inherit; background: #ffffff; border: 1.3px solid #111111; border-radius: 4px; padding: 7px 8px; min-width: 0; }
-select { max-width: 100%; }
-ul.lijst { list-style: none; margin: 0; padding: 0; }
-ul.lijst li { display: flex; align-items: center; gap: 10px; padding: 9px 0; border-bottom: 1px solid #dddddd; }
-.tekst { flex: 1; min-width: 0; overflow-wrap: anywhere; }
-.woord { font-weight: 700; }
-.alts { font-size: 15px; }
-.score { font-size: 14px; min-width: 34px; text-align: center; }
-.knoppen { display: flex; gap: 6px; flex-shrink: 0; }
-button { font: inherit; cursor: pointer; border-radius: 4px; }
-button.stem { width: 40px; height: 36px; border: 1.3px solid #111111; background: #ffffff; font-size: 17px; }
-button.stem.plus:hover, button.stem.plus.gekozen { background: #e3f4e6; border-color: #1b7a32; }
-button.stem.min:hover, button.stem.min.gekozen { background: #fbe4e4; border-color: #b3261e; }
-button.stem:disabled { opacity: .45; cursor: default; }
-.leeg, .klein { font-size: 14px; }
-form { display: grid; gap: 10px; }
-form label { display: grid; gap: 4px; font-size: 15px; }
-.altrij { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; }
-button.verstuur { justify-self: start; padding: 9px 16px; border: 1.3px solid #111111; background: #111111; color: #ffffff; }
-button.verstuur:disabled { opacity: .5; }
-.melding { min-height: 24px; font-size: 15px; }
-.melding.goed { color: #1b7a32; }
-.melding.fout { color: #b3261e; }
-.zoek { width: 100%; margin-bottom: 8px; }
-footer { margin-top: 36px; font-size: 13px; }
+:root {
+  --bg: #ffffff;
+  --fg: #111111;
+  --muted: #555555;
+  --line: #d8d8d8;
+  --card: #fafafa;
+  --red: #b42318;
+  --red-bg: rgba(217, 45, 32, 0.12);
+  --green: #1b7a32;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #141414;
+    --fg: #f2f2f2;
+    --muted: #b5b5b5;
+    --line: #333333;
+    --card: #1c1c1c;
+    --red: #fda29b;
+    --red-bg: rgba(240, 68, 56, 0.18);
+    --green: #6ce9a6;
+  }
+}
+body {
+  margin: 0;
+  font: 16px/1.5 Arial, system-ui, sans-serif;
+  color: var(--fg);
+  background: var(--bg);
+}
 a { color: inherit; }
-@media (max-width: 520px) {
-  .altrij { grid-template-columns: minmax(0, 1fr); }
-  h1 { font-size: 22px; }
+.wrap {
+  max-width: 760px;
+  margin: 0 auto;
+  padding: 20px 16px 56px;
+}
+header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+  padding-bottom: 16px;
+  border-bottom: 1.3px solid var(--fg);
+}
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-width: 0;
+}
+.brand img {
+  width: 44px;
+  height: 44px;
+  flex-shrink: 0;
+  border-radius: 50%;
+}
+.brand h1 {
+  margin: 0;
+  font-size: 26px;
+  line-height: 1.15;
+}
+.brand .sub {
+  margin: 2px 0 0;
+  font-size: 14px;
+  color: var(--muted);
+}
+.top-acties {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+.taal-groep {
+  display: inline-flex;
+  border: 1.3px solid var(--fg);
+  border-radius: 8px;
+  overflow: hidden;
+}
+.taal-btn {
+  border: none;
+  background: var(--bg);
+  color: var(--fg);
+  padding: 5px 10px;
+  font: 700 13px/1.2 Arial, system-ui, sans-serif;
+  cursor: pointer;
+}
+.taal-btn.actief {
+  background: var(--fg);
+  color: var(--bg);
+}
+nav.snel {
+  display: flex;
+  gap: 14px;
+  flex-wrap: wrap;
+  margin: 12px 0 22px;
+  font-size: 14px;
+}
+nav.snel a { text-decoration: underline; text-underline-offset: 3px; }
+section {
+  margin-bottom: 28px;
+}
+h2 {
+  font-size: 19px;
+  margin: 0 0 8px;
+}
+p { margin: 0 0 10px; }
+.checker {
+  border: 1.3px solid var(--fg);
+  border-radius: 12px;
+  padding: 16px;
+  background: var(--card);
+}
+.checker-kop {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-bottom: 8px;
+}
+.checker-kop h2 { margin: 0; font-size: 18px; }
+.badge-lokaal {
+  font-size: 12px;
+  color: var(--muted);
+}
+textarea#invoer {
+  width: 100%;
+  min-height: 120px;
+  resize: vertical;
+  font: 16px/1.5 Arial, system-ui, sans-serif;
+  color: var(--fg);
+  background: var(--bg);
+  border: 1.3px solid var(--fg);
+  border-radius: 8px;
+  padding: 10px 12px;
+}
+.knop-rij {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-top: 10px;
+}
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  padding: 8px 14px;
+  border-radius: 8px;
+  border: 1.3px solid var(--fg);
+  font: 700 14px/1.2 Arial, system-ui, sans-serif;
+  cursor: pointer;
+  text-decoration: none;
+  background: var(--bg);
+  color: var(--fg);
+}
+.btn.primair {
+  background: var(--fg);
+  color: var(--bg);
+}
+.btn:disabled { opacity: 0.5; cursor: default; }
+.btn.klein {
+  padding: 5px 10px;
+  font-size: 13px;
+}
+.status-balk {
+  margin-top: 12px;
+  font-size: 14px;
+}
+.status-ok { color: var(--green); font-weight: 700; }
+.status-leeg { color: var(--muted); }
+.match-lijst {
+  display: grid;
+  gap: 10px;
+  margin-top: 12px;
+}
+.match-kaart {
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: 10px 12px;
+  background: var(--bg);
+}
+.match-woord {
+  display: inline-block;
+  font-weight: 700;
+  color: var(--red);
+  background: var(--red-bg);
+  padding: 1px 6px;
+  border-radius: 4px;
+  margin-bottom: 6px;
+}
+.reflectie {
+  font-size: 14px;
+  font-weight: 700;
+  margin: 4px 0 6px;
+}
+.sug-rij {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+.sug-chip {
+  padding: 5px 10px;
+  border: 1.3px solid var(--fg);
+  border-radius: 6px;
+  background: var(--bg);
+  color: var(--fg);
+  font: 600 13px/1.2 Arial, system-ui, sans-serif;
+  cursor: pointer;
+}
+.sug-chip:hover {
+  background: var(--fg);
+  color: var(--bg);
+}
+.ai-uit {
+  margin-top: 14px;
+  padding-top: 14px;
+  border-top: 1px solid var(--line);
+}
+.ai-fout { color: var(--red); font-weight: 700; font-size: 14px; }
+.ai-blok {
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: 10px 12px;
+  background: var(--bg);
+  margin-top: 8px;
+}
+.ai-label {
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+  color: var(--muted);
+  margin-bottom: 4px;
+}
+.ai-tekst {
+  white-space: pre-wrap;
+  margin-bottom: 8px;
+  font-size: 15px;
+}
+.ai-meta {
+  margin-top: 8px;
+  font-size: 12px;
+  color: var(--muted);
+}
+details.tip {
+  margin-top: 12px;
+  font-size: 14px;
+}
+details.tip summary {
+  cursor: pointer;
+  font-weight: 700;
+}
+details.tip p { margin: 6px 0 0; color: var(--muted); }
+.regels {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+}
+.regel {
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  padding: 12px;
+}
+.regel strong { display: block; margin-bottom: 4px; font-size: 15px; }
+.regel span { font-size: 14px; color: var(--muted); }
+.install-box {
+  border: 1.3px solid var(--fg);
+  border-radius: 12px;
+  padding: 16px;
+}
+.install-box ol {
+  margin: 10px 0 0;
+  padding-left: 20px;
+  font-size: 14px;
+}
+.install-box li { margin-bottom: 4px; }
+footer {
+  margin-top: 32px;
+  padding-top: 16px;
+  border-top: 1px solid var(--line);
+  font-size: 13px;
+  color: var(--muted);
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 16px;
+  justify-content: space-between;
+}
+@media (max-width: 640px) {
+  .regels { grid-template-columns: minmax(0, 1fr); }
+  .brand h1 { font-size: 22px; }
 }
 </style>
 </head>
 <body>
 <div class="wrap">
-  <h1>10: openbare woordenlijst</h1>
-  <p><a href="upgrade.html">✦ 10 AI-strippenkaart</a></p>
-  <p class="uitleg">Felle woorden met rustige alternatieven. Iedereen kan meestemmen: met genoeg steun komt een woord erin, met genoeg tegenstemmen gaat het eruit. Er draait geen AI: Google controleert taal en spelling, de gebruikers beslissen. Wat niet correct gespeld of niet te volgen is, wordt geweigerd. Maximaal 1000 actieve woorden per taal.</p>
-
-  <div class="taalrij">
-    <svg id="wereldbol" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#111111" stroke-width="1.6" role="img" aria-label="Taal kiezen"><circle cx="12" cy="12" r="9.5"/><ellipse cx="12" cy="12" rx="4.2" ry="9.5"/><path d="M2.5 12h19M4.2 7h15.6M4.2 17h15.6"/></svg>
-    <select id="taal" aria-label="Taal kiezen">
-      <option value="nl">Nederlands (NL)</option>
-      <option value="en">English (EN)</option>
-      <option value="de">Deutsch (DE)</option>
-      <option value="fr">Français (FR)</option>
-      <option value="es">Español (ES)</option>
-      <option value="pt">Português (PT)</option>
-      <option value="ru">Русский (RU)</option>
-      <option value="zh">中文 (ZH)</option>
-      <option value="hi">हिन्दी (HI)</option>
-      <option value="ar">العربية (AR)</option>
-      <option value="id">Bahasa Indonesia (ID)</option>
-    </select>
-  </div>
-
-  <div id="inhoud">
-    <h2>Openstaande voorstellen</h2>
-    <p class="klein">Stem mee: bij +3 komt een voorstel in de lijst, bij -3 verdwijnt het.</p>
-    <ul class="lijst" id="voorstellen"></ul>
-
-    <h2>Nieuw woord of synoniem voorstellen</h2>
-    <form id="formulier" autocomplete="off">
-      <label>Fel woord <input id="fWoord" maxlength="40" required></label>
-      <div class="altrij">
-        <label>Rustig alternatief 1 <input id="fAlt1" maxlength="50" required></label>
-        <label>Alternatief 2 (optioneel) <input id="fAlt2" maxlength="50"></label>
-        <label>Alternatief 3 (optioneel) <input id="fAlt3" maxlength="50"></label>
+  <header>
+    <div class="brand">
+      <img src="icons/icon-128.png" width="44" height="44" alt="10 icoon">
+      <div>
+        <h1>10</h1>
+        <p class="sub" data-i18n="sub">Rustiger typen, zelfde mening</p>
       </div>
-      <button class="verstuur" type="submit" id="fKnop">Voorstel insturen</button>
-      <div class="melding" id="melding" role="status" aria-live="polite"></div>
-    </form>
+    </div>
+    <div class="top-acties">
+      <div class="taal-groep" role="group" aria-label="Taal / Language">
+        <button type="button" class="taal-btn actief" data-lang="nl">NL</button>
+        <button type="button" class="taal-btn" data-lang="en">EN</button>
+      </div>
+    </div>
+  </header>
 
-    <h2>Actieve woorden <span id="aantal" class="klein"></span></h2>
-    <input class="zoek" id="zoek" type="search" placeholder="Zoeken" aria-label="Zoeken in actieve woorden">
-    <ul class="lijst" id="actief"></ul>
-  </div>
+  <nav class="snel" aria-label="Navigatie">
+    <a href="#plak-check" data-i18n="navCheck">Plak &amp; check</a>
+    <a href="#installeren" data-i18n="navInstall">Extensie installeren</a>
+    <a href="woordenlijst.html" data-i18n="navWoorden">Openbare woordenlijst</a>
+    <a href="upgrade.html" data-i18n="navUpgrade">AI-strippenkaart</a>
+    <a href="privacy.html" data-i18n="navPrivacy">Privacy</a>
+  </nav>
 
-  <footer>Broncode en volledige JSON-bestanden: <a href="https://github.com/p12357911-sudo/relativeringslaag-woorden">github.com/p12357911-sudo/relativeringslaag-woorden</a>. Er worden alleen losse voorgestelde woorden opgeslagen, nooit getypte teksten en nooit IP-adressen.</footer>
+  <section id="plak-check" class="checker">
+    <div class="checker-kop">
+      <h2 data-i18n="checkKop">Plak &amp; check (telefoon en laptop)</h2>
+      <span class="badge-lokaal" data-i18n="badgeLokaal">Lokale check in je browser · niets verlaat je scherm</span>
+    </div>
+    <textarea id="invoer" rows="4" placeholder="Plak of typ hier een bericht om de toon te checken..."></textarea>
+    <div class="knop-rij">
+      <button type="button" id="btnAi" class="btn primair" data-i18n="aiKnop">AI hulp (3 suggesties)</button>
+      <button type="button" id="btnKopieer" class="btn klein" data-i18n="kopieer">Kopieer tekst</button>
+      <button type="button" id="btnVoorbeeld" class="btn klein" data-i18n="voorbeeld">Voorbeeld</button>
+      <button type="button" id="btnWis" class="btn klein" data-i18n="wis">Wissen</button>
+    </div>
+    <div id="statusBalk" class="status-balk status-leeg" aria-live="polite"></div>
+    <div id="matchLijst" class="match-lijst"></div>
+    <div id="aiUit" class="ai-uit" hidden></div>
+
+    <details class="tip">
+      <summary data-i18n="pwaKop">Zet op beginscherm (iPhone &amp; Android)</summary>
+      <p data-i18n="pwaTekst">Op iPhone (Safari): tik op het Deel-icoon en kies "Zet op beginscherm". Op Android (Chrome): tik op het menu (⋮) en kies "Toevoegen aan startscherm". Daarna opent 10 direct als snelle app.</p>
+    </details>
+  </section>
+
+  <section>
+    <h2 data-i18n="regelsKop">Drie vaste regels van 10</h2>
+    <div class="regels">
+      <div class="regel">
+        <strong data-i18n="r1Kop">Zelfde mening</strong>
+        <span data-i18n="r1Tekst">10 stuurt nooit wat je vindt. Alleen toon en vorm worden rustiger.</span>
+      </div>
+      <div class="regel">
+        <strong data-i18n="r2Kop">Nooit autocorrectie</strong>
+        <span data-i18n="r2Tekst">Jij kiest zelf. Niets doen betekent altijd gewoon negeren.</span>
+      </div>
+      <div class="regel">
+        <strong data-i18n="r3Kop">Pas na jouw klik</strong>
+        <span data-i18n="r3Tekst">Woordcheck draait 100% lokaal. AI hulp stuurt pas tekst als jij op de knop klikt.</span>
+      </div>
+    </div>
+  </section>
+
+  <section id="installeren" class="install-box">
+    <h2 data-i18n="instKop">Browser-extensie voor laptop &amp; desktop</h2>
+    <p data-i18n="instTekst">Werkt in Chrome, Edge, Brave en Opera op elk tekstveld (11 talen, versie 3.4). De Chrome Web Store-vermelding wordt klaargezet; je kunt versie 3.4 nu al direct als ZIP installeren.</p>
+    <div class="knop-rij">
+      <a class="btn primair" href="downloads/10-extensie-3.4.zip" download data-i18n="downloadKnop">Download 10 v3.4 (.zip)</a>
+      <a class="btn" href="upgrade.html" data-i18n="upgradeKnop">✦ AI-strippenkaart</a>
+    </div>
+    <ol id="instStappen"></ol>
+  </section>
+
+  <footer>
+    <span><strong>10</strong> · v3.4</span>
+    <span>
+      <a href="woordenlijst.html" data-i18n="navWoorden">Openbare woordenlijst</a> ·
+      <a href="upgrade.html" data-i18n="navUpgrade">AI-strippenkaart</a> ·
+      <a href="privacy.html" data-i18n="navPrivacy">Privacy</a> ·
+      <span data-i18n="contactLbl">Contact:</span> <a href="mailto:p12357911@gmail.com">p12357911@gmail.com</a>
+    </span>
+  </footer>
 </div>
+
 <script>
-const API = 'https://relativeringslaag-woordenbank.scheikunde-oefenen.workers.dev';
-const RAW = 'https://raw.githubusercontent.com/p12357911-sudo/relativeringslaag-woorden/main/';
-const TALEN = ['nl', 'en', 'de', 'fr', 'es', 'pt', 'ru', 'zh', 'hi', 'ar', 'id'];
-const $ = id => document.getElementById(id);
-let taal = 'nl';
-let actief = [];
+window.normTaal = function (t) { return t === 'en' ? 'en' : 'nl'; };
+</script>
+<script src="check.js"></script>
+<script>
+(function () {
+  'use strict';
+  const API_TOON = 'https://relativeringslaag-woordenbank.scheikunde-oefenen.workers.dev/api/toon';
+  const T = {
+    nl: {
+      title: '10 — Rustiger typen, zelfde mening',
+      sub: 'Rustiger typen, zelfde mening',
+      navCheck: 'Plak & check',
+      navInstall: 'Extensie installeren',
+      navWoorden: 'Openbare woordenlijst',
+      navUpgrade: 'AI-strippenkaart',
+      navPrivacy: 'Privacy',
+      checkKop: 'Plak & check (telefoon en laptop)',
+      badgeLokaal: 'Lokale check in je browser · niets verlaat je scherm',
+      placeholder: 'Plak of typ hier een bericht om de toon te checken...',
+      aiKnop: 'AI hulp (3 suggesties)',
+      kopieer: 'Kopieer tekst',
+      gekopieerd: 'Gekopieerd',
+      voorbeeld: 'Voorbeeld',
+      voorbeeldTekst: 'Wat een belachelijk plan, je bent echt een idioot als je denkt dat dit werkt.',
+      wis: 'Wissen',
+      leeg: 'Typ of plak een bericht. Felle woorden worden direct lokaal gemarkeerd.',
+      schoon: 'Geen felle woorden gevonden in de lokale check.',
+      gevonden: n => n === 1 ? '1 fel woord gevonden — klik op een alternatief om te vervangen:' : n + ' felle woorden gevonden — klik op een alternatief om te vervangen:',
+      reflectie: 'Dit klinkt erg agressief — wil je dit echt plaatsen?',
+      aiLeeg: 'Typ of plak eerst een bericht voordat je AI hulp vraagt.',
+      aiBezig: '10 AI denkt mee...',
+      tooncheckKop: 'Tooncheck',
+      overnemen: 'Overnemen',
+      gratisOp: 'Je gratis AI-tegoed voor vandaag is op. Je kunt upgraden of tot morgen wachten.',
+      aiMislukt: 'AI hulp lukte nu even niet. Probeer het zo nog eens.',
+      pwaKop: 'Zet op beginscherm (iPhone & Android)',
+      pwaTekst: 'Op iPhone (Safari): tik op het Deel-icoon en kies "Zet op beginscherm". Op Android (Chrome): tik op het menu (⋮) en kies "Toevoegen aan startscherm". Daarna opent 10 direct als snelle app.',
+      regelsKop: 'Drie vaste regels van 10',
+      r1Kop: 'Zelfde mening',
+      r1Tekst: '10 stuurt nooit wat je vindt. Alleen toon en vorm worden rustiger.',
+      r2Kop: 'Nooit autocorrectie',
+      r2Tekst: 'Jij kiest zelf. Niets doen betekent altijd gewoon negeren.',
+      r3Kop: 'Pas na jouw klik',
+      r3Tekst: 'Woordcheck draait 100% lokaal. AI hulp stuurt pas tekst als jij op de knop klikt.',
+      instKop: 'Browser-extensie voor laptop & desktop',
+      instTekst: 'Werkt in Chrome, Edge, Brave en Opera op elk tekstveld (11 talen, versie 3.4). De Chrome Web Store-vermelding wordt klaargezet; je kunt versie 3.4 nu al direct als ZIP installeren.',
+      downloadKnop: 'Download 10 v3.4 (.zip)',
+      upgradeKnop: '✦ AI-strippenkaart',
+      stappen: [
+        'Download en pak 10-extensie-3.4.zip uit in een map op je computer.',
+        'Open chrome://extensions (of edge://extensions) in je browser.',
+        'Zet rechtsboven "Ontwikkelaarsmodus" aan.',
+        'Klik op "Uitgepakte extensie laden" en kies de uitgepakte map.'
+      ],
+      contactLbl: 'Contact:'
+    },
+    en: {
+      title: '10 — Calmer typing, same opinion',
+      sub: 'Calmer typing, same opinion',
+      navCheck: 'Paste & check',
+      navInstall: 'Install extension',
+      navWoorden: 'Public word list',
+      navUpgrade: 'AI credit pack',
+      navPrivacy: 'Privacy',
+      checkKop: 'Paste & check (phone and laptop)',
+      badgeLokaal: 'Local check in your browser · nothing leaves your screen',
+      placeholder: 'Paste or type a message here to check its tone...',
+      aiKnop: 'AI help (3 suggestions)',
+      kopieer: 'Copy text',
+      gekopieerd: 'Copied',
+      voorbeeld: 'Try example',
+      voorbeeldTekst: 'What a ridiculous plan, you are such an idiot if you think this works.',
+      wis: 'Clear',
+      leeg: 'Type or paste a message. Harsh words are highlighted locally right away.',
+      schoon: 'No harsh words found in the local check.',
+      gevonden: n => n === 1 ? '1 harsh word found — click an alternative to replace it:' : n + ' harsh words found — click an alternative to replace it:',
+      reflectie: 'This sounds very aggressive — do you really want to post this?',
+      aiLeeg: 'Type or paste a message first before requesting AI help.',
+      aiBezig: '10 AI is thinking...',
+      tooncheckKop: 'Tone check',
+      overnemen: 'Use this',
+      gratisOp: 'Your free AI checks for today are used up. You can upgrade or wait until tomorrow.',
+      aiMislukt: 'AI help could not complete right now. Please try again in a moment.',
+      pwaKop: 'Add to Home Screen (iPhone & Android)',
+      pwaTekst: 'On iPhone (Safari): tap the Share icon and choose "Add to Home Screen". On Android (Chrome): tap the menu (⋮) and choose "Add to Home screen". 10 then opens like a fast app.',
+      regelsKop: 'Three core rules of 10',
+      r1Kop: 'Same opinion',
+      r1Tekst: '10 never steers what you think. It only softens tone and phrasing.',
+      r2Kop: 'Never autocorrect',
+      r2Tekst: 'You stay in charge. Doing nothing always means ignore.',
+      r3Kop: 'Only after your click',
+      r3Tekst: 'Word check runs 100% locally. AI help sends text only when you click the button.',
+      instKop: 'Browser extension for laptop & desktop',
+      instTekst: 'Works in Chrome, Edge, Brave and Opera on any text field (11 languages, version 3.4). The Chrome Web Store listing is being prepared; you can install version 3.4 as a ZIP right now.',
+      downloadKnop: 'Download 10 v3.4 (.zip)',
+      upgradeKnop: '✦ AI credit pack',
+      stappen: [
+        'Download and unzip 10-extensie-3.4.zip into a folder on your computer.',
+        'Open chrome://extensions (or edge://extensions) in your browser.',
+        'Enable "Developer mode" in the top-right corner.',
+        'Click "Load unpacked" and select the unzipped folder.'
+      ],
+      contactLbl: 'Contact:'
+    }
+  };
 
-function apparaat() {
-  let id = localStorage.getItem('rl-apparaat');
-  if (!id) { id = crypto.randomUUID(); localStorage.setItem('rl-apparaat', id); }
-  return id;
-}
-function gestemd() {
-  try { return JSON.parse(localStorage.getItem('rl-gestemd') || '{}'); } catch { return {}; }
-}
-function bewaarStem(sleutel, richting) {
-  const g = gestemd(); g[sleutel] = richting; localStorage.setItem('rl-gestemd', JSON.stringify(g));
-}
-function el(tag, cls, tekst) {
-  const n = document.createElement(tag);
-  if (cls) n.className = cls;
-  if (tekst !== undefined) n.textContent = tekst;
-  return n;
-}
-const score = w => (w.plus || 0) - (w.min || 0);
-
-async function laad() {
-  $('actief').replaceChildren(el('li', 'leeg', 'Laden...'));
-  $('voorstellen').replaceChildren();
-  let woorden, voorstellen;
+  let taal = 'nl';
   try {
-    const r = await fetch(API + '/lijst?taal=' + taal);
-    const d = await r.json();
-    if (!d.ok) throw new Error();
-    woorden = d.woorden; voorstellen = d.voorstellen.items;
-  } catch {
-    const [w, v] = await Promise.all([
-      fetch(RAW + 'woorden/' + taal + '.json').then(r => r.json()),
-      fetch(RAW + 'voorstellen.json').then(r => r.json())
-    ]);
-    woorden = w; voorstellen = v.items.filter(i => i.taal === taal);
+    const opgeslagen = localStorage.getItem('tien_site_taal');
+    if (opgeslagen === 'en' || opgeslagen === 'nl') taal = opgeslagen;
+    else if ((navigator.language || '').toLowerCase().startsWith('en')) taal = 'en';
+  } catch (_) {}
+
+  const extraCache = {};
+  const invoer = document.getElementById('invoer');
+  const statusBalk = document.getElementById('statusBalk');
+  const matchLijst = document.getElementById('matchLijst');
+  const aiUit = document.getElementById('aiUit');
+  const btnAi = document.getElementById('btnAi');
+  const btnKopieer = document.getElementById('btnKopieer');
+
+  function laadCommunity(code) {
+    if (extraCache[code]) return Promise.resolve(extraCache[code]);
+    return fetch('woorden/' + code + '.json')
+      .then(r => r.ok ? r.json() : null)
+      .then(d => {
+        const map = {};
+        for (const w of (d && Array.isArray(d.woorden) ? d.woorden : [])) {
+          if (w && w.status === 'actief' && w.woord) {
+            map[String(w.woord).trim().toLowerCase()] = (Array.isArray(w.alternatieven) ? w.alternatieven : []).map(a => String(a).trim()).filter(Boolean).slice(0, 6);
+          }
+        }
+        extraCache[code] = map;
+        return map;
+      })
+      .catch(() => ({}));
   }
-  actief = woorden.woorden.filter(w => w.status === 'actief').sort((a, b) => a.woord.localeCompare(b.woord, taal));
-  toonActief();
-  toonVoorstellen(voorstellen);
-}
 
-function rij(item, bron) {
-  const li = el('li');
-  const tekst = el('div', 'tekst');
-  tekst.append(el('div', 'woord', item.woord), el('div', 'alts', item.alternatieven.join(', ')));
-  const sc = el('div', 'score', (score(item) > 0 ? '+' : '') + score(item));
-  sc.title = item.plus + ' voor, ' + item.min + ' tegen';
-  const knoppen = el('div', 'knoppen');
-  const sleutel = taal + '|' + bron + '|' + item.woord.toLowerCase();
-  const eerder = gestemd()[sleutel];
-  for (const [richting, teken, label] of [['plus', '👍', 'Steunen'], ['min', '👎', 'Wegstemmen']]) {
-    const b = el('button', 'stem ' + richting + (eerder === richting ? ' gekozen' : ''), teken);
-    b.type = 'button';
-    b.title = label;
-    b.setAttribute('aria-label', label + ': ' + item.woord);
-    b.disabled = Boolean(eerder);
-    b.addEventListener('click', () => stem(item, bron, richting, sleutel, knoppen));
-    knoppen.append(b);
-  }
-  li.append(tekst, sc, knoppen);
-  return li;
-}
-
-function toonActief() {
-  const q = $('zoek').value.trim().toLowerCase();
-  const lijst = actief.filter(w => !q || w.woord.toLowerCase().includes(q) || w.alternatieven.some(a => a.toLowerCase().includes(q)));
-  $('aantal').textContent = '(' + actief.length + ' / 1000)';
-  $('actief').replaceChildren(...(lijst.length ? lijst.map(w => rij(w, 'actief')) : [el('li', 'leeg', 'Geen woorden gevonden.')]));
-}
-
-function toonVoorstellen(items) {
-  $('voorstellen').replaceChildren(...(items.length ? items.map(i => rij(i, 'voorstel')) : [el('li', 'leeg', 'Er staan nu geen voorstellen open.')]));
-}
-
-async function stem(item, bron, richting, sleutel, knoppen) {
-  knoppen.querySelectorAll('button').forEach(b => { b.disabled = true; });
-  try {
-    const r = await fetch(API + '/stem', {
-      method: 'POST', headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify({ taal, woord: item.woord, richting, bron, apparaat: apparaat() })
+  function pasTaalToe(nieuweTaal) {
+    taal = nieuweTaal === 'en' ? 'en' : 'nl';
+    try { localStorage.setItem('tien_site_taal', taal); } catch (_) {}
+    document.documentElement.lang = taal;
+    const t = T[taal];
+    document.title = t.title;
+    invoer.placeholder = t.placeholder;
+    document.querySelectorAll('[data-i18n]').forEach(el => {
+      const k = el.getAttribute('data-i18n');
+      if (typeof t[k] === 'string') el.textContent = t[k];
     });
-    const d = await r.json();
-    if (d.ok || r.status === 409) bewaarStem(sleutel, richting);
-    melding(d.ok ? 'Stem geteld.' : d.reden, d.ok);
-    await laad();
-  } catch {
-    melding('Stemmen lukt nu niet. Probeer het later opnieuw.', false);
-    knoppen.querySelectorAll('button').forEach(b => { b.disabled = false; });
+    const ol = document.getElementById('instStappen');
+    ol.textContent = '';
+    for (const s of t.stappen) {
+      const li = document.createElement('li');
+      li.textContent = s;
+      ol.appendChild(li);
+    }
+    document.querySelectorAll('.taal-btn').forEach(b => {
+      b.classList.toggle('actief', b.dataset.lang === taal);
+    });
+    laadCommunity(taal).then(runCheck);
   }
-}
 
-async function wachtOpUitslag(id) {
-  for (let i = 0; i < 60; i++) {
-    await new Promise(r => setTimeout(r, 3000));
+  function vervangMatch(m, vervanging) {
+    const val = invoer.value;
+    let start = m.start, eind = m.eind;
+    if (val.slice(start, eind).toLowerCase() !== m.lower) {
+      const idx = val.toLowerCase().indexOf(m.lower);
+      if (idx === -1) return;
+      start = idx;
+      eind = idx + m.woord.length;
+    }
+    invoer.value = val.slice(0, start) + vervanging + val.slice(eind);
+    invoer.focus();
+    runCheck();
+  }
+
+  function runCheck() {
+    const t = T[taal];
+    const tekst = invoer.value;
+    matchLijst.textContent = '';
+    if (!tekst.trim()) {
+      statusBalk.className = 'status-balk status-leeg';
+      statusBalk.textContent = t.leeg;
+      return;
+    }
+    const res = typeof checkTekst === 'function'
+      ? checkTekst(tekst, '', [], extraCache[taal] || null, null, taal)
+      : { geraakt: false, matches: [] };
+    if (!res.geraakt) {
+      statusBalk.className = 'status-balk status-ok';
+      statusBalk.textContent = t.schoon;
+      return;
+    }
+    statusBalk.className = 'status-balk';
+    statusBalk.textContent = t.gevonden(res.matches.length);
+    for (const m of res.matches) {
+      const kaart = document.createElement('div');
+      kaart.className = 'match-kaart';
+      const w = document.createElement('div');
+      w.className = 'match-woord';
+      w.textContent = m.woord;
+      kaart.appendChild(w);
+      if (m.reflectie) {
+        const r = document.createElement('div');
+        r.className = 'reflectie';
+        r.textContent = t.reflectie;
+        kaart.appendChild(r);
+      }
+      if (m.suggesties && m.suggesties.length) {
+        const rij = document.createElement('div');
+        rij.className = 'sug-rij';
+        for (const s of m.suggesties) {
+          const b = document.createElement('button');
+          b.type = 'button';
+          b.className = 'sug-chip';
+          b.textContent = s;
+          b.addEventListener('click', () => vervangMatch(m, s));
+          rij.appendChild(b);
+        }
+        kaart.appendChild(rij);
+      }
+      matchLijst.appendChild(kaart);
+    }
+  }
+
+  async function vraagAI() {
+    const t = T[taal];
+    const tekst = invoer.value.trim().slice(0, 2000);
+    aiUit.hidden = false;
+    aiUit.textContent = '';
+    if (!tekst) {
+      const f = document.createElement('div');
+      f.className = 'ai-fout';
+      f.textContent = t.aiLeeg;
+      aiUit.appendChild(f);
+      return;
+    }
+    btnAi.disabled = true;
+    const st = document.createElement('div');
+    st.textContent = t.aiBezig;
+    aiUit.appendChild(st);
     try {
-      const d = await (await fetch(API + '/uitslag?id=' + encodeURIComponent(id))).json();
-      if (d.klaar) return d;
-    } catch {}
-  }
-  return { ok: false, reden: 'De controle duurde te lang. Probeer het later opnieuw.' };
-}
-
-function melding(tekst, goed) {
-  const m = $('melding');
-  m.textContent = tekst;
-  m.className = 'melding ' + (goed ? 'goed' : 'fout');
-}
-
-$('formulier').addEventListener('submit', async e => {
-  e.preventDefault();
-  const woord = $('fWoord').value.trim();
-  const alternatieven = [$('fAlt1').value, $('fAlt2').value, $('fAlt3').value].map(s => s.trim()).filter(Boolean);
-  $('fKnop').disabled = true;
-  melding('Bezig met controleren...', true);
-  try {
-    const r = await fetch(API + '/voorstel', {
-      method: 'POST', headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify({ taal, woord, alternatieven, apparaat: apparaat() })
-    });
-    let d = await r.json();
-    if (d.ok && d.wacht) {
-      melding('Google controleert spelling en taal... (kan een halve minuut duren)', true);
-      d = await wachtOpUitslag(d.id);
+      const r = await fetch(API_TOON, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ tekst, stand: 'allebei', taal, provider: 'auto' })
+      });
+      const d = await r.json().catch(() => ({ ok: false }));
+      aiUit.textContent = '';
+      if (!d || !d.ok) {
+        const f = document.createElement('div');
+        f.className = 'ai-fout';
+        f.textContent = (d && (d.error === 'GRATIS_OP' || d.error === 'XAI_GRATIS_OP')) ? t.gratisOp : t.aiMislukt;
+        aiUit.appendChild(f);
+        if (d && (d.error === 'GRATIS_OP' || d.error === 'XAI_GRATIS_OP')) {
+          const a = document.createElement('a');
+          a.className = 'btn klein primair';
+          a.style.marginTop = '8px';
+          a.href = 'upgrade.html';
+          a.textContent = t.upgradeKnop;
+          aiUit.appendChild(a);
+        }
+        return;
+      }
+      if (d.tooncheck) {
+        const blk = document.createElement('div');
+        blk.className = 'ai-blok';
+        const lbl = document.createElement('div');
+        lbl.className = 'ai-label';
+        lbl.textContent = t.tooncheckKop;
+        const p = document.createElement('div');
+        p.className = 'ai-tekst';
+        p.style.marginBottom = '0';
+        p.textContent = d.tooncheck;
+        blk.append(lbl, p);
+        aiUit.appendChild(blk);
+      }
+      for (const s of (d.suggesties || [])) {
+        const blk = document.createElement('div');
+        blk.className = 'ai-blok';
+        const lbl = document.createElement('div');
+        lbl.className = 'ai-label';
+        lbl.textContent = s.label || '';
+        const p = document.createElement('div');
+        p.className = 'ai-tekst';
+        p.textContent = s.tekst || '';
+        const rij = document.createElement('div');
+        rij.className = 'knop-rij';
+        rij.style.marginTop = '0';
+        const bGebruik = document.createElement('button');
+        bGebruik.type = 'button';
+        bGebruik.className = 'btn klein primair';
+        bGebruik.textContent = t.overnemen;
+        bGebruik.addEventListener('click', () => { invoer.value = s.tekst; runCheck(); });
+        const bKop = document.createElement('button');
+        bKop.type = 'button';
+        bKop.className = 'btn klein';
+        bKop.textContent = t.kopieer;
+        bKop.addEventListener('click', () => {
+          navigator.clipboard && navigator.clipboard.writeText(s.tekst).then(() => {
+            bKop.textContent = t.gekopieerd;
+            setTimeout(() => { bKop.textContent = T[taal].kopieer; }, 1500);
+          }).catch(() => {});
+        });
+        rij.append(bGebruik, bKop);
+        blk.append(lbl, p, rij);
+        aiUit.appendChild(blk);
+      }
+      if (d.provider) {
+        const meta = document.createElement('div');
+        meta.className = 'ai-meta';
+        meta.textContent = 'AI · ' + (d.provider === 'xai' ? 'xAI (Grok)' : 'Gemini');
+        aiUit.appendChild(meta);
+      }
+    } catch (_) {
+      aiUit.textContent = '';
+      const f = document.createElement('div');
+      f.className = 'ai-fout';
+      f.textContent = t.aiMislukt;
+      aiUit.appendChild(f);
+    } finally {
+      btnAi.disabled = false;
     }
-    if (d.ok) {
-      melding('Geaccepteerd: ' + d.melding, true);
-      $('formulier').reset();
-      await laad();
-    } else {
-      melding('Geweigerd: ' + d.reden, false);
-    }
-  } catch {
-    melding('Insturen lukt nu niet. Probeer het later opnieuw.', false);
   }
-  $('fKnop').disabled = false;
-});
 
-$('zoek').addEventListener('input', toonActief);
-$('taal').addEventListener('change', () => {
-  taal = $('taal').value;
-  zetTaal();
-  laad();
-});
+  document.querySelectorAll('.taal-btn').forEach(b => {
+    b.addEventListener('click', () => pasTaalToe(b.dataset.lang));
+  });
+  invoer.addEventListener('input', runCheck);
+  btnAi.addEventListener('click', vraagAI);
+  document.getElementById('btnVoorbeeld').addEventListener('click', () => {
+    invoer.value = T[taal].voorbeeldTekst;
+    aiUit.hidden = true;
+    runCheck();
+  });
+  document.getElementById('btnWis').addEventListener('click', () => {
+    invoer.value = '';
+    aiUit.hidden = true;
+    aiUit.textContent = '';
+    runCheck();
+  });
+  btnKopieer.addEventListener('click', () => {
+    if (!invoer.value) return;
+    navigator.clipboard && navigator.clipboard.writeText(invoer.value).then(() => {
+      btnKopieer.textContent = T[taal].gekopieerd;
+      setTimeout(() => { btnKopieer.textContent = T[taal].kopieer; }, 1500);
+    }).catch(() => {});
+  });
 
-function zetTaal() {
-  const inhoud = $('inhoud');
-  inhoud.lang = taal;
-  inhoud.dir = taal === 'ar' ? 'rtl' : 'ltr';
-  localStorage.setItem('rl-taal', taal);
-}
-
-const bewaard = localStorage.getItem('rl-taal');
-const uitUrl = new URLSearchParams(location.search).get('taal');
-taal = TALEN.includes(uitUrl) ? uitUrl : (TALEN.includes(bewaard) ? bewaard : 'nl');
-$('taal').value = taal;
-zetTaal();
-laad();
+  pasTaalToe(taal);
+})();
 </script>
 </body>
 </html>

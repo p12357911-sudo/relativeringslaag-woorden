@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>10 — Privacyverklaring</title>
+<meta name="description" content="Privacyverklaring van browser-extensie 10 en de web-app: lokale woordcheck, AI-hulp alleen na klik, geen tracking.">
+<link rel="icon" type="image/png" sizes="128x128" href="icons/icon-128.png">
+<style>
+*, *::before, *::after { box-sizing: border-box; }
+:root { --bg: #ffffff; --fg: #111111; --muted: #555555; --line: #d8d8d8; }
+@media (prefers-color-scheme: dark) {
+  :root { --bg: #141414; --fg: #f2f2f2; --muted: #b5b5b5; --line: #333333; }
+}
+body { margin: 0; font: 16px/1.55 Arial, system-ui, sans-serif; color: var(--fg); background: var(--bg); }
+a { color: inherit; }
+.wrap { max-width: 720px; margin: 0 auto; padding: 20px 16px 56px; }
+header { display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; padding-bottom: 14px; border-bottom: 1.3px solid var(--fg); }
+.brand { display: flex; align-items: center; gap: 10px; text-decoration: none; }
+.brand img { width: 36px; height: 36px; border-radius: 50%; }
+.brand strong { font-size: 22px; }
+.taal-groep { display: inline-flex; border: 1.3px solid var(--fg); border-radius: 8px; overflow: hidden; }
+.taal-btn { border: none; background: var(--bg); color: var(--fg); padding: 5px 10px; font: 700 13px/1.2 Arial, system-ui, sans-serif; cursor: pointer; }
+.taal-btn.actief { background: var(--fg); color: var(--bg); }
+h1 { font-size: 24px; margin: 22px 0 6px; }
+.datum { font-size: 13px; color: var(--muted); margin: 0 0 18px; }
+h2 { font-size: 17px; margin: 22px 0 6px; }
+p, li { margin: 0 0 8px; }
+ul { padding-left: 20px; margin: 0 0 12px; }
+footer { margin-top: 32px; padding-top: 14px; border-top: 1px solid var(--line); font-size: 13px; color: var(--muted); }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <a class="brand" href="./">
+      <img src="icons/icon-128.png" width="36" height="36" alt="10 icoon">
+      <strong>10</strong>
+    </a>
+    <div class="taal-groep" role="group" aria-label="Taal / Language">
+      <button type="button" class="taal-btn actief" data-lang="nl">NL</button>
+      <button type="button" class="taal-btn" data-lang="en">EN</button>
+    </div>
+  </header>
+
+  <main id="nl">
+    <h1>Privacyverklaring — 10</h1>
+    <p class="datum">Laatst bijgewerkt: 23 december 2026</p>
+    <p><strong>10</strong> is gemaakt om rustiger te typen zonder je gegevens te verzamelen. Hieronder staat kort en precies wat er wel en niet gebeurt.</p>
+
+    <h2>1. Lokale woordcheck (altijd in je browser)</h2>
+    <p>De standaard woordcheck draait volledig lokaal op je eigen apparaat. Wat je typt wordt nooit automatisch opgeslagen, uitgelezen of naar een server verstuurd.</p>
+
+    <h2>2. Openbare woordenlijst</h2>
+    <p>De extensie haalt maximaal één keer per 24 uur de openbare woordenlijst (JSON-bestanden) op van GitHub. Daarbij wordt alleen gedownload; er wordt niets van jou geüpload.</p>
+
+    <h2>3. 10 AI (alleen na jouw expliciete klik)</h2>
+    <p>Wanneer jij zelf op <strong>10 sec</strong> of <strong>AI hulp</strong> klikt, wordt uitsluitend de tekst van dat ene invoerveld verstuurd via onze Cloudflare Worker (<code>relativeringslaag-woordenbank.scheikunde-oefenen.workers.dev</code>) naar een AI-model (Google Gemini of xAI) om een tooncheck en 3 herschrijfvoorstellen te maken.</p>
+    <ul>
+      <li>Onze Worker slaat <strong>geen teksten</strong> op en logt geen berichten.</li>
+      <li>Voor de gratis daglimiet bewaart de Worker tijdelijk (24 uur) alleen een eenrichtings-hash van het IP-adres met een teller.</li>
+      <li>Gebruik je een optionele strippenkaart-code, dan bewaart de Worker alleen de code en het aantal resterende strippen.</li>
+    </ul>
+
+    <h2>4. Optionele eigen API-sleutel</h2>
+    <p>Vul je in de extensie een eigen API-sleutel in (Gemini of xAI), dan blijft die sleutel uitsluitend lokaal opgeslagen in de opslag van jouw browser (<code>chrome.storage.local</code>). Verzoeken gaan in dat geval rechtstreeks van jouw browser naar de gekozen aanbieder en niet via onze Worker.</p>
+
+    <h2>5. Geen tracking, cookies of advertenties</h2>
+    <p>10 gebruikt geen analytics, geen advertentie-trackers, geen profielen en verkoopt of deelt geen gegevens met derden. Instellingen (zoals gekozen taal, eigen woordenlijst en genegeerde woorden) worden alleen lokaal in je browser opgeslagen.</p>
+
+    <h2>6. Contact</h2>
+    <p>Vragen over privacy of verwijdering van een strippenkaart-code? Mail naar <a href="mailto:p12357911@gmail.com">p12357911@gmail.com</a>.</p>
+  </main>
+
+  <main id="en" hidden>
+    <h1>Privacy Policy — 10</h1>
+    <p class="datum">Last updated: December 23, 2026</p>
+    <p><strong>10</strong> is built to help you type more calmly without collecting your data. Below is a short, exact summary of what happens and what does not.</p>
+
+    <h2>1. Local word check (always in your browser)</h2>
+    <p>The default word check runs entirely locally on your device. What you type is never automatically stored, logged, or sent to any server.</p>
+
+    <h2>2. Public word list</h2>
+    <p>At most once every 24 hours, the extension downloads the public word list (JSON files) from GitHub. This is download-only; nothing from you is uploaded.</p>
+
+    <h2>3. 10 AI (only after your explicit click)</h2>
+    <p>Only when you click <strong>10 sec</strong> or <strong>AI help</strong> is the text of that single input field sent via our Cloudflare Worker (<code>relativeringslaag-woordenbank.scheikunde-oefenen.workers.dev</code>) to an AI model (Google Gemini or xAI) to generate a tone check and 3 rewrite suggestions.</p>
+    <ul>
+      <li>Our Worker stores <strong>no texts</strong> and logs no messages.</li>
+      <li>To enforce the free daily quota, the Worker temporarily stores (24 hours) only a one-way hash of the IP address with a counter.</li>
+      <li>If you use an optional credit-pack code, the Worker stores only the code and its remaining credit count.</li>
+    </ul>
+
+    <h2>4. Optional own API key</h2>
+    <p>If you enter your own API key (Gemini or xAI) in the extension, that key stays strictly local in your browser storage (<code>chrome.storage.local</code>). Requests then go directly from your browser to your chosen provider, never through our Worker.</p>
+
+    <h2>5. No tracking, cookies, or ads</h2>
+    <p>10 uses no analytics, no ad trackers, and no user profiling, and never sells or shares data with third parties. Preferences (language, custom word list, ignored words) are stored only locally in your browser.</p>
+
+    <h2>6. Contact</h2>
+    <p>Questions about privacy or removing a credit-pack code? Email <a href="mailto:p12357911@gmail.com">p12357911@gmail.com</a>.</p>
+  </main>
+
+  <footer>
+    <a href="./">← 10</a> ·
+    <a href="woordenlijst.html">Woordenlijst</a> ·
+    <a href="upgrade.html">AI-strippenkaart</a> ·
+    <a href="mailto:p12357911@gmail.com">p12357911@gmail.com</a>
+  </footer>
+</div>
+<script>
+(function () {
+  let taal = 'nl';
+  try {
+    const s = localStorage.getItem('tien_site_taal');
+    if (s === 'en' || s === 'nl') taal = s;
+    else if ((navigator.language || '').toLowerCase().startsWith('en')) taal = 'en';
+  } catch (_) {}
+  function zet(l) {
+    taal = l === 'en' ? 'en' : 'nl';
+    try { localStorage.setItem('tien_site_taal', taal); } catch (_) {}
+    document.documentElement.lang = taal;
+    document.title = taal === 'en' ? '10 — Privacy Policy' : '10 — Privacyverklaring';
+    document.getElementById('nl').hidden = taal !== 'nl';
+    document.getElementById('en').hidden = taal !== 'en';
+    document.querySelectorAll('.taal-btn').forEach(b => b.classList.toggle('actief', b.dataset.lang === taal));
+  }
+  document.querySelectorAll('.taal-btn').forEach(b => b.addEventListener('click', () => zet(b.dataset.lang)));
+  zet(taal);
+})();
+</script>
+</body>
+</html>
