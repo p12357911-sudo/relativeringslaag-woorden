@@ -2,7 +2,7 @@
   "name": "10 — Rustiger typen, zelfde mening",
   "short_name": "10",
   "description": "Lokale tooncheck in je browser en AI-hulp pas na jouw klik.",
-  "start_url": "./",
+  "start_url": "./app.html",
   "scope": "./",
   "display": "standalone",
   "background_color": "#ffffff",
