@@ -1,5 +1,5 @@
 {
-  "bijgewerkt": "2026-12-24T23:06:08Z",
+  "bijgewerkt": "2026-12-24T23:07:33Z",
   "drempelActief": 3,
   "drempelInactief": -3,
   "items": [
@@ -21,11 +21,13 @@
       "woord": "extreem rechts",
       "alternatieven": [],
       "soort": "nieuw",
-      "plus": 1,
+      "plus": 2,
       "min": 0,
       "datum": "2026-12-24",
       "stemmers": [
         "a3a1b946c63",
+        "i7bee0aab32",
+        "a60feb75083",
         "i7bee0aab32"
       ]
     }
