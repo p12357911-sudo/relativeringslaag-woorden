@@ -1,7 +1,7 @@
 {
   "taal": "nl",
   "maxActief": 1000,
-  "bijgewerkt": "2026-12-24T23:08:09Z",
+  "bijgewerkt": "2026-12-24T23:08:14Z",
   "woorden": [
     {
       "woord": "kut",
@@ -2197,7 +2197,11 @@
           "plus": 3,
           "min": 0
         }
-      ]
+      ],
+      "explosiefStemmers": [
+        "a60feb75083"
+      ],
+      "explosief": 1
     },
     {
       "woord": "teringhond",
