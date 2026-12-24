@@ -1,7 +1,7 @@
 {
   "taal": "id",
   "maxActief": 1000,
-  "bijgewerkt": "2026-12-21T22:45:00Z",
+  "bijgewerkt": "2026-12-24T20:00:00Z",
   "woorden": [
     {
       "woord": "anjing",
@@ -13,7 +13,40 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-21"
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "anjir",
+      "alternatieven": [
+        "sungguh mengecewakan",
+        "menyebalkan"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "asu",
+      "alternatieven": [
+        "sangat kesal",
+        "mengecewakan"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "kunyuk",
+      "alternatieven": [
+        "orang ceroboh",
+        "kurang sopan"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
     },
     {
       "woord": "bangsat",
@@ -24,7 +57,7 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-21"
+      "laatstActief": "2026-12-24"
     },
     {
       "woord": "bajingan",
@@ -35,7 +68,7 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-21"
+      "laatstActief": "2026-12-24"
     },
     {
       "woord": "brengsek",
@@ -46,7 +79,238 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-21"
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "keparat",
+      "alternatieven": [
+        "tidak adil",
+        "keterlaluan"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "bedebah",
+      "alternatieven": [
+        "orang tidak jujur",
+        "keterlaluan"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "jancok",
+      "alternatieven": [
+        "sungguh menyebalkan",
+        "mengecewakan"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "jancuk",
+      "alternatieven": [
+        "sungguh menyebalkan",
+        "mengecewakan"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "kontol",
+      "alternatieven": [
+        "tidak pantas",
+        "sangat mengganggu"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "memek",
+      "alternatieven": [
+        "tidak pantas",
+        "kurang sopan"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "jembut",
+      "alternatieven": [
+        "tidak pantas",
+        "kurang sopan"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "ngentot",
+      "alternatieven": [
+        "tidak pantas",
+        "keterlaluan"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "entot",
+      "alternatieven": [
+        "tidak pantas",
+        "keterlaluan"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "ngewe",
+      "alternatieven": [
+        "tidak pantas",
+        "keterlaluan"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "pepek",
+      "alternatieven": [
+        "tidak pantas",
+        "kurang sopan"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "puki",
+      "alternatieven": [
+        "tidak pantas",
+        "sangat mengganggu"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "pukimak",
+      "alternatieven": [
+        "sangat tidak pantas",
+        "keterlaluan"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "lonte",
+      "alternatieven": [
+        "orang",
+        "seseorang"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "pelacur",
+      "alternatieven": [
+        "orang",
+        "seseorang"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "jalang",
+      "alternatieven": [
+        "orang",
+        "seseorang"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "sundal",
+      "alternatieven": [
+        "orang",
+        "seseorang"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "perek",
+      "alternatieven": [
+        "orang",
+        "seseorang"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "jablay",
+      "alternatieven": [
+        "orang",
+        "seseorang"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "bencong",
+      "alternatieven": [
+        "orang",
+        "seseorang"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "banci",
+      "alternatieven": [
+        "orang",
+        "seseorang"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
     },
     {
       "woord": "goblok",
@@ -58,7 +322,7 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-21"
+      "laatstActief": "2026-12-24"
     },
     {
       "woord": "tolol",
@@ -69,73 +333,1448 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-21"
+      "laatstActief": "2026-12-24"
     },
     {
-      "woord": "bodoh",
+      "woord": "bego",
       "alternatieven": [
-        "kurang tepat",
-        "kurang cermat"
+        "kurang cermat",
+        "keliru"
       ],
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-21"
+      "laatstActief": "2026-12-24"
     },
     {
-      "woord": "kampret",
+      "woord": "dungu",
       "alternatieven": [
-        "menyebalkan",
-        "merepotkan"
+        "kurang dipikirkan",
+        "keliru"
       ],
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-21"
+      "laatstActief": "2026-12-24"
     },
     {
-      "woord": "kontol",
+      "woord": "bloon",
       "alternatieven": [
-        "tidak pantas",
-        "sangat mengganggu"
+        "kurang teliti",
+        "keliru"
       ],
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-21"
+      "laatstActief": "2026-12-24"
     },
     {
-      "woord": "memek",
+      "woord": "idiot",
       "alternatieven": [
-        "tidak pantas",
-        "kurang sopan"
+        "kurang dipikirkan",
+        "keliru"
       ],
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-21"
+      "laatstActief": "2026-12-24"
     },
     {
-      "woord": "jancok",
+      "woord": "sinting",
       "alternatieven": [
-        "sungguh menyebalkan",
+        "tidak masuk akal",
+        "berlebihan"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "sakit jiwa",
+      "alternatieven": [
+        "tidak masuk akal",
+        "berlebihan"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "psikopat",
+      "alternatieven": [
+        "orang tanpa empati",
+        "berbahaya"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "taik",
+      "alternatieven": [
+        "hasil buruk",
         "mengecewakan"
       ],
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-21"
+      "laatstActief": "2026-12-24"
     },
     {
-      "woord": "keparat",
+      "woord": "berak",
       "alternatieven": [
-        "tidak adil",
-        "keterlaluan"
+        "hasil buruk",
+        "kacau"
       ],
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-21"
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "bangke",
+      "alternatieven": [
+        "sangat mengecewakan",
+        "parah"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "bangkai",
+      "alternatieven": [
+        "sangat mengecewakan",
+        "parah"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "sialan",
+      "alternatieven": [
+        "mengecewakan",
+        "menyebalkan"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "celaka",
+      "alternatieven": [
+        "buruk sekali",
+        "mengecewakan"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "laknat",
+      "alternatieven": [
+        "tidak dapat diterima",
+        "sangat buruk"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "terkutuk",
+      "alternatieven": [
+        "tidak dapat diterima",
+        "sangat buruk"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "iblis",
+      "alternatieven": [
+        "perilaku sangat buruk",
+        "kejam"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "setan",
+      "alternatieven": [
+        "perilaku sangat buruk",
+        "mengganggu"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "dajal",
+      "alternatieven": [
+        "penipu besar",
+        "perilaku sangat buruk"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "biadab",
+      "alternatieven": [
+        "sangat tidak beradab",
+        "kejam"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "bejat",
+      "alternatieven": [
+        "tidak bermoral",
+        "tidak dapat diterima"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "busuk",
+      "alternatieven": [
+        "sangat buruk",
+        "tidak jujur"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "kurang ajar",
+      "alternatieven": [
+        "tidak sopan",
+        "melampaui batas"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "tidak tahu malu",
+      "alternatieven": [
+        "tidak punya rasa malu",
+        "berlebihan"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "tak tahu malu",
+      "alternatieven": [
+        "tidak punya rasa malu",
+        "berlebihan"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "muka tembok",
+      "alternatieven": [
+        "tidak peduli kritik",
+        "keras kepala"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "bacot",
+      "alternatieven": [
+        "omongan",
+        "komentar"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "banyak bacot",
+      "alternatieven": [
+        "terlalu banyak bicara",
+        "kurang bukti"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "bacot lu",
+      "alternatieven": [
+        "tolong berhenti",
+        "biarkan saya bicara"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "congormu",
+      "alternatieven": [
+        "tolong jaga ucapan",
+        "berhenti bicara"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "diam lu",
+      "alternatieven": [
+        "tolong diam sebentar",
+        "biarkan saya menjelaskan"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "minggat",
+      "alternatieven": [
+        "silakan pergi",
+        "hentikan diskusi ini"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "mampus",
+      "alternatieven": [
+        "konsekuensi berat",
+        "itu keterlaluan"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "modar",
+      "alternatieven": [
+        "itu keterlaluan",
+        "saya tidak setuju"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "mati aja",
+      "alternatieven": [
+        "ini tidak dapat diterima",
+        "mari berhenti di sini"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "kampungan",
+      "alternatieven": [
+        "kurang sopan",
+        "kurang berwawasan"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "keji",
+      "alternatieven": [
+        "sangat buruk",
+        "tidak dapat diterima"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "brutal",
+      "alternatieven": [
+        "sangat keras",
+        "berlebihan"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "sadis",
+      "alternatieven": [
+        "sangat kejam",
+        "berlebihan"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "jijik",
+      "alternatieven": [
+        "sangat tidak nyaman",
+        "tidak dapat diterima"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "menjijikkan",
+      "alternatieven": [
+        "sangat tidak pantas",
+        "tidak dapat diterima"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "pecundang",
+      "alternatieven": [
+        "orang yang gagal",
+        "kurang berhasil"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "pengecut",
+      "alternatieven": [
+        "orang yang berhati-hati",
+        "menghindari konflik"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "cebong",
+      "alternatieven": [
+        "pendukung pemerintah",
+        "pemilih pro-pemerintah"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "kampret",
+      "alternatieven": [
+        "pengkritik pemerintah",
+        "oposisi"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "kadrun",
+      "alternatieven": [
+        "kelompok konservatif",
+        "oposisi"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "buzzer",
+      "alternatieven": [
+        "pendengung media sosial",
+        "pendukung aktif"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "buzzerp",
+      "alternatieven": [
+        "pendengung bayaran",
+        "pendukung aktif"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "penjilat",
+      "alternatieven": [
+        "pendukung tidak kritis",
+        "pengambil muka"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "penjilat penguasa",
+      "alternatieven": [
+        "pendukung pemerintah",
+        "pendukung tidak kritis"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "antek",
+      "alternatieven": [
+        "pendukung pihak lain",
+        "sekutu"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "antek asing",
+      "alternatieven": [
+        "pihak pro-asing",
+        "lawan politik"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "pengkhianat",
+      "alternatieven": [
+        "orang tidak setia",
+        "lawan"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "pengkhianat bangsa",
+      "alternatieven": [
+        "lawan politik",
+        "orang dengan pandangan berbeda"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "fasis",
+      "alternatieven": [
+        "otoriter",
+        "garis keras"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "nazi",
+      "alternatieven": [
+        "ekstremis",
+        "otoriter"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "anti pancasila",
+      "alternatieven": [
+        "berbeda pandangan ideologis",
+        "pengkritik"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "pemecah belah",
+      "alternatieven": [
+        "pemicu perpecahan",
+        "provokator"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "provokator",
+      "alternatieven": [
+        "pemicu ketegangan",
+        "penghasut"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "penghasut",
+      "alternatieven": [
+        "pemicu ketegangan",
+        "provokator"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "tukang hoaks",
+      "alternatieven": [
+        "penyebar informasi keliru",
+        "sumber tidak akurat"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "penyebar hoaks",
+      "alternatieven": [
+        "penyebar informasi keliru",
+        "sumber tidak akurat"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "tukang fitnah",
+      "alternatieven": [
+        "orang yang menuduh tanpa bukti",
+        "tidak akurat"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "cuci otak",
+      "alternatieven": [
+        "pengaruh kuat",
+        "pandangan sepihak"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "tercuci otak",
+      "alternatieven": [
+        "sangat terpengaruh",
+        "berpandangan sepihak"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "fanatik",
+      "alternatieven": [
+        "pendukung garis keras",
+        "sangat fanatis"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "buta politik",
+      "alternatieven": [
+        "kurang mengikuti politik",
+        "kurang informasi"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "munafik",
+      "alternatieven": [
+        "tidak konsisten",
+        "berstandar ganda"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "hipokrit",
+      "alternatieven": [
+        "tidak konsisten",
+        "berstandar ganda"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "pembohong",
+      "alternatieven": [
+        "orang yang tidak jujur",
+        "tidak dapat dipercaya"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "penipu",
+      "alternatieven": [
+        "orang tidak jujur",
+        "pengelabui"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "pembual",
+      "alternatieven": [
+        "orang yang melebih-lebihkan",
+        "kurang akurat"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "omong kosong",
+      "alternatieven": [
+        "tidak akurat",
+        "kurang meyakinkan"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "sampah masyarakat",
+      "alternatieven": [
+        "pelanggar aturan",
+        "perilaku tidak pantas"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "parasit",
+      "alternatieven": [
+        "orang yang memanfaatkan",
+        "penumpang gratis"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "benalu",
+      "alternatieven": [
+        "orang yang menumpang",
+        "tidak berkontribusi"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "preman",
+      "alternatieven": [
+        "orang bertindak kasar",
+        "pembuat onar"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "rezim zalim",
+      "alternatieven": [
+        "pemerintah yang dikritik",
+        "kebijakan keras"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "zalim",
+      "alternatieven": [
+        "tidak adil",
+        "sewenang-wenang"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "licik",
+      "alternatieven": [
+        "tidak jujur",
+        "penuh tipu daya"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "picik",
+      "alternatieven": [
+        "berpandangan sempit",
+        "kurang terbuka"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "rasis",
+      "alternatieven": [
+        "berprasangka",
+        "diskriminatif"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "seksis",
+      "alternatieven": [
+        "diskriminatif",
+        "berprasangka gender"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "misoginis",
+      "alternatieven": [
+        "berprasangka terhadap perempuan",
+        "diskriminatif"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "homofobik",
+      "alternatieven": [
+        "berprasangka",
+        "kurang toleran"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "propagandis",
+      "alternatieven": [
+        "penyebar propaganda",
+        "komentator sepihak"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "manipulator",
+      "alternatieven": [
+        "orang yang memanipulasi",
+        "tidak tulus"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "pengadu domba",
+      "alternatieven": [
+        "pemicu konflik",
+        "provokator"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "adu domba",
+      "alternatieven": [
+        "memicu konflik",
+        "memecah belah"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "tukang nyinyir",
+      "alternatieven": [
+        "pengkritik sinis",
+        "komentator tajam"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "sok suci",
+      "alternatieven": [
+        "merasa paling benar",
+        "kurang rendah hati"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "sok pintar",
+      "alternatieven": [
+        "terlalu percaya diri",
+        "merasa paling tahu"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "sok tahu",
+      "alternatieven": [
+        "kurang tepat",
+        "terlalu yakin tanpa bukti"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "pembenci",
+      "alternatieven": [
+        "pengkritik keras",
+        "orang yang bersikap negatif"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "haters",
+      "alternatieven": [
+        "pengkritik keras",
+        "pihak yang tidak setuju"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "troll",
+      "alternatieven": [
+        "provokator",
+        "pemancing emosi"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "otak udang",
+      "alternatieven": [
+        "kurang cermat",
+        "tidak dipikirkan matang"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "otak kosong",
+      "alternatieven": [
+        "kurang dipikirkan",
+        "tanpa argumen"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "tidak bermoral",
+      "alternatieven": [
+        "melanggar etika",
+        "tidak pantas"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "tak bermoral",
+      "alternatieven": [
+        "melanggar etika",
+        "tidak pantas"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "pengecut politik",
+      "alternatieven": [
+        "politisi yang menghindar",
+        "kurang tegas"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "jongos",
+      "alternatieven": [
+        "bawahan",
+        "orang yang terlalu patuh"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "kacung",
+      "alternatieven": [
+        "bawahan",
+        "orang yang terlalu patuh"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "pembodohan",
+      "alternatieven": [
+        "informasi menyesatkan",
+        "kurang mendidik"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "sesat",
+      "alternatieven": [
+        "keliru",
+        "menyimpang dari fakta"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "penyesat",
+      "alternatieven": [
+        "pemberi informasi keliru",
+        "sumber tidak akurat"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "bebal",
+      "alternatieven": [
+        "keras kepala",
+        "sulit menerima masukan"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "bangsat lu",
+      "alternatieven": [
+        "ini tidak adil",
+        "mari bicara tenang"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "anjing lu",
+      "alternatieven": [
+        "saya sangat kesal",
+        "mari bicara tenang"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "goblok banget",
+      "alternatieven": [
+        "sangat keliru",
+        "kurang dipikirkan"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "tolol banget",
+      "alternatieven": [
+        "sangat keliru",
+        "kurang bijak"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "bego banget",
+      "alternatieven": [
+        "sangat keliru",
+        "kurang cermat"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "tai kucing",
+      "alternatieven": [
+        "omong kosong",
+        "tidak meyakinkan"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "brengsek lu",
+      "alternatieven": [
+        "tindakan ini mengecewakan",
+        "tidak bertanggung jawab"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "bajingan lu",
+      "alternatieven": [
+        "tindakan ini tidak jujur",
+        "tidak pantas"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "keparat lu",
+      "alternatieven": [
+        "ini keterlaluan",
+        "tidak adil"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "ngoceh mulu",
+      "alternatieven": [
+        "terlalu banyak bicara",
+        "kurang bukti"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "mulut sampah",
+      "alternatieven": [
+        "ucapan sangat kasar",
+        "tidak pantas"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "otak dangkal",
+      "alternatieven": [
+        "kurang dipikirkan",
+        "pandangan sempit"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "otak miring",
+      "alternatieven": [
+        "tidak masuk akal",
+        "berlebihan"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "muka dua",
+      "alternatieven": [
+        "tidak konsisten",
+        "berstandar ganda"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "bermuka dua",
+      "alternatieven": [
+        "tidak konsisten",
+        "berstandar ganda"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "penjilat pantat",
+      "alternatieven": [
+        "pendukung tidak kritis",
+        "pengambil muka"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "buzzer bayaran",
+      "alternatieven": [
+        "pendengung bayaran",
+        "komentator sepihak"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "ternak buzzer",
+      "alternatieven": [
+        "jaringan akun pendukung",
+        "pendengung"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "kaum sumbu pendek",
+      "alternatieven": [
+        "orang yang mudah terpancing",
+        "reaktif"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "sumbu pendek",
+      "alternatieven": [
+        "mudah terpancing emosi",
+        "reaktif"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "kaum kadrun",
+      "alternatieven": [
+        "kelompok konservatif",
+        "oposisi"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "kaum cebong",
+      "alternatieven": [
+        "pendukung pemerintah",
+        "pemilih pro-pemerintah"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "antek komunis",
+      "alternatieven": [
+        "lawan politik",
+        "pihak berbeda pandangan"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "antek barat",
+      "alternatieven": [
+        "pihak pro-Barat",
+        "lawan politik"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "antek aseng",
+      "alternatieven": [
+        "pihak pro-asing",
+        "lawan politik"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
     }
   ]
 }

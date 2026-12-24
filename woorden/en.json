@@ -1,7 +1,7 @@
 {
   "taal": "en",
   "maxActief": 1000,
-  "bijgewerkt": "2026-12-21T22:45:00Z",
+  "bijgewerkt": "2026-12-24T20:00:00Z",
   "woorden": [
     {
       "woord": "fuck",
@@ -13,7 +13,7 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-21"
+      "laatstActief": "2026-12-24"
     },
     {
       "woord": "fucking",
@@ -25,7 +25,7 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-21"
+      "laatstActief": "2026-12-24"
     },
     {
       "woord": "fucker",
@@ -36,7 +36,64 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-21"
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "fucked",
+      "alternatieven": [
+        "ruined",
+        "broken",
+        "in trouble"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "fuck off",
+      "alternatieven": [
+        "leave it alone",
+        "step back",
+        "stop"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "fuck you",
+      "alternatieven": [
+        "I strongly disagree",
+        "this is unacceptable"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "motherfucker",
+      "alternatieven": [
+        "annoying person",
+        "unreasonable person"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "motherfucking",
+      "alternatieven": [
+        "extremely",
+        "very"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
     },
     {
       "woord": "shit",
@@ -48,130 +105,19 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-21"
+      "laatstActief": "2026-12-24"
     },
     {
-      "woord": "bitch",
+      "woord": "shitty",
       "alternatieven": [
-        "unfriendly person",
-        "difficult person"
+        "poor",
+        "weak",
+        "unsatisfactory"
       ],
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-21"
-    },
-    {
-      "woord": "bastard",
-      "alternatieven": [
-        "unreasonable person",
-        "unfair person"
-      ],
-      "plus": 5,
-      "min": 0,
-      "status": "actief",
-      "laatstActief": "2026-12-21"
-    },
-    {
-      "woord": "asshole",
-      "alternatieven": [
-        "unreasonable person",
-        "rude person"
-      ],
-      "plus": 5,
-      "min": 0,
-      "status": "actief",
-      "laatstActief": "2026-12-21"
-    },
-    {
-      "woord": "dick",
-      "alternatieven": [
-        "rude person",
-        "unreasonable person"
-      ],
-      "plus": 5,
-      "min": 0,
-      "status": "actief",
-      "laatstActief": "2026-12-21"
-    },
-    {
-      "woord": "cunt",
-      "alternatieven": [
-        "annoying person",
-        "unreasonable person"
-      ],
-      "plus": 5,
-      "min": 0,
-      "status": "actief",
-      "laatstActief": "2026-12-21"
-    },
-    {
-      "woord": "idiot",
-      "alternatieven": [
-        "short-sighted",
-        "clumsy",
-        "not well thought out"
-      ],
-      "plus": 5,
-      "min": 0,
-      "status": "actief",
-      "laatstActief": "2026-12-21"
-    },
-    {
-      "woord": "moron",
-      "alternatieven": [
-        "clumsy",
-        "not well thought out"
-      ],
-      "plus": 5,
-      "min": 0,
-      "status": "actief",
-      "laatstActief": "2026-12-21"
-    },
-    {
-      "woord": "retard",
-      "alternatieven": [
-        "clumsy",
-        "not well thought out"
-      ],
-      "plus": 5,
-      "min": 0,
-      "status": "actief",
-      "laatstActief": "2026-12-21"
-    },
-    {
-      "woord": "motherfucker",
-      "alternatieven": [
-        "annoying person",
-        "unreasonable person"
-      ],
-      "plus": 5,
-      "min": 0,
-      "status": "actief",
-      "laatstActief": "2026-12-21"
-    },
-    {
-      "woord": "wanker",
-      "alternatieven": [
-        "unreasonable person",
-        "annoying person"
-      ],
-      "plus": 5,
-      "min": 0,
-      "status": "actief",
-      "laatstActief": "2026-12-21"
-    },
-    {
-      "woord": "dumbass",
-      "alternatieven": [
-        "clumsy",
-        "careless",
-        "not well thought out"
-      ],
-      "plus": 5,
-      "min": 0,
-      "status": "actief",
-      "laatstActief": "2026-12-21"
+      "laatstActief": "2026-12-24"
     },
     {
       "woord": "bullshit",
@@ -183,19 +129,1694 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-21"
+      "laatstActief": "2026-12-24"
     },
     {
-      "woord": "crap",
+      "woord": "horseshit",
       "alternatieven": [
-        "weak",
-        "poor",
-        "mediocre"
+        "incorrect",
+        "unconvincing",
+        "false"
       ],
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-21"
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "dipshit",
+      "alternatieven": [
+        "careless person",
+        "unreasonable person"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "shithead",
+      "alternatieven": [
+        "unreasonable person",
+        "rude person"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "piece of shit",
+      "alternatieven": [
+        "unfair person",
+        "unacceptable behavior"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "bitch",
+      "alternatieven": [
+        "unfriendly person",
+        "difficult person"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "bitches",
+      "alternatieven": [
+        "unfriendly people",
+        "difficult people"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "son of a bitch",
+      "alternatieven": [
+        "unreasonable person",
+        "unfair person"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "bastard",
+      "alternatieven": [
+        "unreasonable person",
+        "unfair person"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "bastards",
+      "alternatieven": [
+        "unreasonable people",
+        "unfair people"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "asshole",
+      "alternatieven": [
+        "unreasonable person",
+        "rude person"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "assholes",
+      "alternatieven": [
+        "unreasonable people",
+        "rude people"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "arsehole",
+      "alternatieven": [
+        "unreasonable person",
+        "rude person"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "jackass",
+      "alternatieven": [
+        "careless person",
+        "rude person"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "smartass",
+      "alternatieven": [
+        "sarcastic person",
+        "know-it-all"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "dumbass",
+      "alternatieven": [
+        "clumsy",
+        "careless",
+        "not well thought out"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "dick",
+      "alternatieven": [
+        "rude person",
+        "unreasonable person"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "dickhead",
+      "alternatieven": [
+        "rude person",
+        "unreasonable person"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "prick",
+      "alternatieven": [
+        "rude person",
+        "unfriendly person"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "cocksucker",
+      "alternatieven": [
+        "unreasonable person",
+        "rude person"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "cunt",
+      "alternatieven": [
+        "annoying person",
+        "unreasonable person"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "cunts",
+      "alternatieven": [
+        "annoying people",
+        "unreasonable people"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "twat",
+      "alternatieven": [
+        "rude person",
+        "unreasonable person"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "wanker",
+      "alternatieven": [
+        "unreasonable person",
+        "annoying person"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "tosser",
+      "alternatieven": [
+        "unreasonable person",
+        "rude person"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "bellend",
+      "alternatieven": [
+        "rude person",
+        "unreasonable person"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "slut",
+      "alternatieven": [
+        "person",
+        "someone"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "whore",
+      "alternatieven": [
+        "person",
+        "someone"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "skank",
+      "alternatieven": [
+        "person",
+        "someone"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "faggot",
+      "alternatieven": [
+        "person",
+        "someone"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "retard",
+      "alternatieven": [
+        "clumsy",
+        "not well thought out"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "retarded",
+      "alternatieven": [
+        "poorly thought out",
+        "illogical",
+        "unreasonable"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "idiot",
+      "alternatieven": [
+        "short-sighted",
+        "clumsy",
+        "not well thought out"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "idiots",
+      "alternatieven": [
+        "short-sighted people",
+        "others"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "idiotic",
+      "alternatieven": [
+        "poorly thought out",
+        "unwise",
+        "illogical"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "moron",
+      "alternatieven": [
+        "clumsy",
+        "not well thought out"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "morons",
+      "alternatieven": [
+        "short-sighted people",
+        "others"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "moronic",
+      "alternatieven": [
+        "poorly thought out",
+        "unwise"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "imbecile",
+      "alternatieven": [
+        "short-sighted",
+        "unwise"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "cretin",
+      "alternatieven": [
+        "short-sighted",
+        "unwise"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "numbskull",
+      "alternatieven": [
+        "careless person",
+        "short-sighted person"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "halfwit",
+      "alternatieven": [
+        "short-sighted person",
+        "careless person"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "dimwit",
+      "alternatieven": [
+        "short-sighted person",
+        "careless person"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "douchebag",
+      "alternatieven": [
+        "rude person",
+        "unreasonable person"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "douche",
+      "alternatieven": [
+        "rude person",
+        "unfriendly person"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "scumbag",
+      "alternatieven": [
+        "dishonest person",
+        "unfair person"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "dirtbag",
+      "alternatieven": [
+        "unfair person",
+        "untrustworthy person"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "sleazebag",
+      "alternatieven": [
+        "untrustworthy person",
+        "dishonest person"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "slimeball",
+      "alternatieven": [
+        "untrustworthy person",
+        "dishonest person"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "lowlife",
+      "alternatieven": [
+        "untrustworthy person",
+        "disrespectful person"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "shitbag",
+      "alternatieven": [
+        "unfair person",
+        "unreasonable person"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "piss off",
+      "alternatieven": [
+        "step back",
+        "leave it alone"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "shut the fuck up",
+      "alternatieven": [
+        "please stop",
+        "let me finish"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "stfu",
+      "alternatieven": [
+        "please stop",
+        "let me finish"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "gtfo",
+      "alternatieven": [
+        "leave it alone",
+        "step back"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "kys",
+      "alternatieven": [
+        "I disagree strongly",
+        "let us stop here"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "go to hell",
+      "alternatieven": [
+        "I am done with this",
+        "this is unacceptable"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "damn you",
+      "alternatieven": [
+        "this is frustrating",
+        "I disagree"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "goddamn",
+      "alternatieven": [
+        "very",
+        "frustrating",
+        "unfortunate"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "bloody hell",
+      "alternatieven": [
+        "oh no",
+        "frustrating",
+        "unfortunate"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "bollocks",
+      "alternatieven": [
+        "incorrect",
+        "unconvincing",
+        "doubtful"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "bugger off",
+      "alternatieven": [
+        "step back",
+        "leave it alone"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "turd",
+      "alternatieven": [
+        "poor result",
+        "unpleasant person"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "asswipe",
+      "alternatieven": [
+        "rude person",
+        "unreasonable person"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "fuckwad",
+      "alternatieven": [
+        "unreasonable person",
+        "rude person"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "fuckface",
+      "alternatieven": [
+        "unreasonable person",
+        "rude person"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "clusterfuck",
+      "alternatieven": [
+        "major mess",
+        "disorganized situation"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "shitshow",
+      "alternatieven": [
+        "chaotic situation",
+        "major mess"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "bitchy",
+      "alternatieven": [
+        "unfriendly",
+        "sharp",
+        "critical"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "bastardized",
+      "alternatieven": [
+        "distorted",
+        "altered poorly"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "fascist",
+      "alternatieven": [
+        "authoritarian",
+        "hardline",
+        "extreme"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "fascists",
+      "alternatieven": [
+        "authoritarians",
+        "hardliners"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "nazi",
+      "alternatieven": [
+        "extremist",
+        "authoritarian"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "nazis",
+      "alternatieven": [
+        "extremists",
+        "authoritarians"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "neonazi",
+      "alternatieven": [
+        "far-right extremist",
+        "extremist"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "libtard",
+      "alternatieven": [
+        "liberal",
+        "progressive"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "libtards",
+      "alternatieven": [
+        "liberals",
+        "progressives"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "magat",
+      "alternatieven": [
+        "Trump supporter",
+        "conservative"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "magats",
+      "alternatieven": [
+        "Trump supporters",
+        "conservatives"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "woketard",
+      "alternatieven": [
+        "progressive",
+        "activist"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "groomer",
+      "alternatieven": [
+        "person with concerning views",
+        "opponent"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "groomers",
+      "alternatieven": [
+        "people with concerning views",
+        "opponents"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "snowflake",
+      "alternatieven": [
+        "sensitive person",
+        "critic"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "snowflakes",
+      "alternatieven": [
+        "sensitive people",
+        "critics"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "commie",
+      "alternatieven": [
+        "left-wing supporter",
+        "socialist"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "commies",
+      "alternatieven": [
+        "left-wing supporters",
+        "socialists"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "tankie",
+      "alternatieven": [
+        "hardline leftist",
+        "authoritarian leftist"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "chud",
+      "alternatieven": [
+        "political opponent",
+        "hardline conservative"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "cuck",
+      "alternatieven": [
+        "submissive person",
+        "opponent"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "soyboy",
+      "alternatieven": [
+        "sensitive man",
+        "opponent"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "incel",
+      "alternatieven": [
+        "frustrated person",
+        "critic"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "femcel",
+      "alternatieven": [
+        "frustrated person",
+        "critic"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "simp",
+      "alternatieven": [
+        "overly eager supporter",
+        "fan"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "bootlicker",
+      "alternatieven": [
+        "uncritical supporter",
+        "loyalist"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "bootlickers",
+      "alternatieven": [
+        "uncritical supporters",
+        "loyalists"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "sheeple",
+      "alternatieven": [
+        "conformists",
+        "uncritical followers"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "brainwashed",
+      "alternatieven": [
+        "heavily influenced",
+        "one-sided"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "indoctrinated",
+      "alternatieven": [
+        "heavily influenced",
+        "one-sided"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "cultist",
+      "alternatieven": [
+        "devoted follower",
+        "hardline supporter"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "cultists",
+      "alternatieven": [
+        "devoted followers",
+        "hardline supporters"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "grifter",
+      "alternatieven": [
+        "opportunist",
+        "self-interested promoter"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "grifters",
+      "alternatieven": [
+        "opportunists",
+        "self-interested promoters"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "shill",
+      "alternatieven": [
+        "paid promoter",
+        "biased advocate"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "shills",
+      "alternatieven": [
+        "paid promoters",
+        "biased advocates"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "propagandist",
+      "alternatieven": [
+        "biased communicator",
+        "partisan voice"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "propagandists",
+      "alternatieven": [
+        "biased communicators",
+        "partisan voices"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "traitor",
+      "alternatieven": [
+        "disloyal person",
+        "opponent"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "traitors",
+      "alternatieven": [
+        "disloyal people",
+        "opponents"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "treasonous",
+      "alternatieven": [
+        "disloyal",
+        "harmful to the country"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "jihadist",
+      "alternatieven": [
+        "militant extremist",
+        "violent actor"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "islamofascist",
+      "alternatieven": [
+        "authoritarian extremist",
+        "hardliner"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "zionazi",
+      "alternatieven": [
+        "hardline supporter",
+        "opponent"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "bigot",
+      "alternatieven": [
+        "intolerant person",
+        "prejudiced person"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "bigots",
+      "alternatieven": [
+        "intolerant people",
+        "prejudiced people"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "misogynist",
+      "alternatieven": [
+        "sexist person",
+        "prejudiced person"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "homophobe",
+      "alternatieven": [
+        "prejudiced person",
+        "intolerant person"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "transphobe",
+      "alternatieven": [
+        "critic",
+        "prejudiced person"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "antisemite",
+      "alternatieven": [
+        "prejudiced person",
+        "hostile critic"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "xenophobe",
+      "alternatieven": [
+        "anti-immigration hardliner",
+        "prejudiced person"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "warmonger",
+      "alternatieven": [
+        "pro-war advocate",
+        "hawkish voice"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "fearmonger",
+      "alternatieven": [
+        "alarmist",
+        "someone exaggerating risks"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "race baiter",
+      "alternatieven": [
+        "divisive commentator",
+        "provocateur"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "scum",
+      "alternatieven": [
+        "dishonest people",
+        "bad actors"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "vermin",
+      "alternatieven": [
+        "bad actors",
+        "troublemakers"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "parasite",
+      "alternatieven": [
+        "freeloader",
+        "someone taking advantage"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "parasites",
+      "alternatieven": [
+        "freeloaders",
+        "people taking advantage"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "subhuman",
+      "alternatieven": [
+        "unacceptable",
+        "degrading"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "degenerate",
+      "alternatieven": [
+        "irresponsible",
+        "unacceptable"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "degenerates",
+      "alternatieven": [
+        "irresponsible people",
+        "bad actors"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "filth",
+      "alternatieven": [
+        "unacceptable material",
+        "poor behavior"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "liar",
+      "alternatieven": [
+        "someone stating falsehoods",
+        "unreliable person"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "liars",
+      "alternatieven": [
+        "people stating falsehoods",
+        "unreliable people"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "fraudster",
+      "alternatieven": [
+        "dishonest person",
+        "deceiver"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "hypocrite",
+      "alternatieven": [
+        "inconsistent person",
+        "someone using double standards"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "hypocrites",
+      "alternatieven": [
+        "inconsistent people",
+        "people using double standards"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "coward",
+      "alternatieven": [
+        "cautious person",
+        "someone avoiding conflict"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "cowards",
+      "alternatieven": [
+        "cautious people",
+        "people avoiding conflict"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "pathetic",
+      "alternatieven": [
+        "disappointing",
+        "weak",
+        "unconvincing"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "lunatic",
+      "alternatieven": [
+        "unreasonable person",
+        "extreme voice"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "lunatics",
+      "alternatieven": [
+        "unreasonable people",
+        "extreme voices"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "deluded",
+      "alternatieven": [
+        "mistaken",
+        "unrealistic",
+        "misled"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "delusional",
+      "alternatieven": [
+        "unrealistic",
+        "mistaken",
+        "far-fetched"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "deranged",
+      "alternatieven": [
+        "extreme",
+        "unreasonable",
+        "erratic"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "unhinged",
+      "alternatieven": [
+        "extreme",
+        "erratic",
+        "overreacting"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "psychopath",
+      "alternatieven": [
+        "callous person",
+        "reckless person"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "sociopath",
+      "alternatieven": [
+        "callous person",
+        "self-serving person"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "maniac",
+      "alternatieven": [
+        "reckless person",
+        "extreme person"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "nutjob",
+      "alternatieven": [
+        "unreasonable person",
+        "eccentric person"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "crackpot",
+      "alternatieven": [
+        "unrealistic person",
+        "fringe thinker"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "conspiracy nut",
+      "alternatieven": [
+        "conspiracy theorist",
+        "skeptic"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "loser",
+      "alternatieven": [
+        "unsuccessful person",
+        "underperformer"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "losers",
+      "alternatieven": [
+        "unsuccessful people",
+        "underperformers"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "troll",
+      "alternatieven": [
+        "provocateur",
+        "someone seeking reactions"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
     }
   ]
 }

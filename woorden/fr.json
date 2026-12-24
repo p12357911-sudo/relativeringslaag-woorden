@@ -1,7 +1,7 @@
 {
   "taal": "fr",
   "maxActief": 1000,
-  "bijgewerkt": "2026-12-21T22:45:00Z",
+  "bijgewerkt": "2026-12-24T20:00:00Z",
   "woorden": [
     {
       "woord": "merde",
@@ -13,7 +13,30 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-21"
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "merdique",
+      "alternatieven": [
+        "de mauvaise qualité",
+        "décevant",
+        "raté"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "emmerdeur",
+      "alternatieven": [
+        "personne pénible",
+        "individu importun"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
     },
     {
       "woord": "putain",
@@ -25,7 +48,40 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-21"
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "pute",
+      "alternatieven": [
+        "personne",
+        "quelqu'un"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "fils de pute",
+      "alternatieven": [
+        "personne injuste",
+        "individu peu aimable"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "fdp",
+      "alternatieven": [
+        "personne injuste",
+        "individu peu aimable"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
     },
     {
       "woord": "connard",
@@ -36,7 +92,18 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-21"
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "connards",
+      "alternatieven": [
+        "personnes peu aimables",
+        "individus injustes"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
     },
     {
       "woord": "connasse",
@@ -47,85 +114,7 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-21"
-    },
-    {
-      "woord": "salope",
-      "alternatieven": [
-        "personne désagréable",
-        "individu injuste"
-      ],
-      "plus": 5,
-      "min": 0,
-      "status": "actief",
-      "laatstActief": "2026-12-21"
-    },
-    {
-      "woord": "enculé",
-      "alternatieven": [
-        "personne injuste",
-        "individu peu aimable"
-      ],
-      "plus": 5,
-      "min": 0,
-      "status": "actief",
-      "laatstActief": "2026-12-21"
-    },
-    {
-      "woord": "encule",
-      "alternatieven": [
-        "personne injuste",
-        "individu peu aimable"
-      ],
-      "plus": 5,
-      "min": 0,
-      "status": "actief",
-      "laatstActief": "2026-12-21"
-    },
-    {
-      "woord": "bordel",
-      "alternatieven": [
-        "désordre",
-        "confusion",
-        "pagaille"
-      ],
-      "plus": 5,
-      "min": 0,
-      "status": "actief",
-      "laatstActief": "2026-12-21"
-    },
-    {
-      "woord": "abruti",
-      "alternatieven": [
-        "peu réfléchi",
-        "maladroit"
-      ],
-      "plus": 5,
-      "min": 0,
-      "status": "actief",
-      "laatstActief": "2026-12-21"
-    },
-    {
-      "woord": "crétin",
-      "alternatieven": [
-        "peu réfléchi",
-        "maladroit"
-      ],
-      "plus": 5,
-      "min": 0,
-      "status": "actief",
-      "laatstActief": "2026-12-21"
-    },
-    {
-      "woord": "cretin",
-      "alternatieven": [
-        "peu réfléchi",
-        "maladroit"
-      ],
-      "plus": 5,
-      "min": 0,
-      "status": "actief",
-      "laatstActief": "2026-12-21"
+      "laatstActief": "2026-12-24"
     },
     {
       "woord": "connerie",
@@ -137,7 +126,1725 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-21"
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "conneries",
+      "alternatieven": [
+        "inexactitudes",
+        "propos discutables"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "salope",
+      "alternatieven": [
+        "personne désagréable",
+        "individu injuste"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "salopard",
+      "alternatieven": [
+        "personne malhonnête",
+        "individu injuste"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "saloperie",
+      "alternatieven": [
+        "mauvaise chose",
+        "comportement inacceptable"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "enculé",
+      "alternatieven": [
+        "personne injuste",
+        "individu peu aimable"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "encule",
+      "alternatieven": [
+        "personne injuste",
+        "individu peu aimable"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "enculés",
+      "alternatieven": [
+        "personnes injustes",
+        "individus peu aimables"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "bâtard",
+      "alternatieven": [
+        "personne injuste",
+        "individu malhonnête"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "batard",
+      "alternatieven": [
+        "personne injuste",
+        "individu malhonnête"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "pétasse",
+      "alternatieven": [
+        "personne désagréable",
+        "individu peu aimable"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "petasse",
+      "alternatieven": [
+        "personne désagréable",
+        "individu peu aimable"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "pouffiasse",
+      "alternatieven": [
+        "personne désagréable",
+        "individu peu aimable"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "grognasse",
+      "alternatieven": [
+        "personne désagréable",
+        "individu peu aimable"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "catin",
+      "alternatieven": [
+        "personne",
+        "quelqu'un"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "bordel",
+      "alternatieven": [
+        "désordre",
+        "confusion",
+        "pagaille"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "abruti",
+      "alternatieven": [
+        "peu réfléchi",
+        "maladroit"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "abrutis",
+      "alternatieven": [
+        "personnes peu réfléchies",
+        "autres"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "crétin",
+      "alternatieven": [
+        "peu réfléchi",
+        "maladroit"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "cretin",
+      "alternatieven": [
+        "peu réfléchi",
+        "maladroit"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "crétins",
+      "alternatieven": [
+        "personnes peu réfléchies",
+        "autres"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "imbécile",
+      "alternatieven": [
+        "peu réfléchi",
+        "maladroit",
+        "irréfléchi"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "imbecile",
+      "alternatieven": [
+        "peu réfléchi",
+        "maladroit",
+        "irréfléchi"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "débile",
+      "alternatieven": [
+        "peu réfléchi",
+        "illogique",
+        "maladroit"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "debile",
+      "alternatieven": [
+        "peu réfléchi",
+        "illogique",
+        "maladroit"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "idiot",
+      "alternatieven": [
+        "peu réfléchi",
+        "maladroit"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "idiots",
+      "alternatieven": [
+        "personnes peu réfléchies",
+        "autres"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "mongol",
+      "alternatieven": [
+        "peu réfléchi",
+        "maladroit"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "attardé",
+      "alternatieven": [
+        "peu réfléchi",
+        "dépassé"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "taré",
+      "alternatieven": [
+        "irraisonnable",
+        "extrême",
+        "incompréhensible"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "tare",
+      "alternatieven": [
+        "irraisonnable",
+        "extrême"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "cinglé",
+      "alternatieven": [
+        "irraisonnable",
+        "excessif",
+        "incompréhensible"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "timbré",
+      "alternatieven": [
+        "irraisonnable",
+        "excessif"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "dérangé",
+      "alternatieven": [
+        "excessif",
+        "incompréhensible",
+        "irraisonnable"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "enfoiré",
+      "alternatieven": [
+        "personne malhonnête",
+        "individu injuste"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "enfoire",
+      "alternatieven": [
+        "personne malhonnête",
+        "individu injuste"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "fumier",
+      "alternatieven": [
+        "personne malhonnête",
+        "individu injuste"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "ordure",
+      "alternatieven": [
+        "personne malhonnête",
+        "comportement inacceptable"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "ordures",
+      "alternatieven": [
+        "personnes malhonnêtes",
+        "individus injustes"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "pourriture",
+      "alternatieven": [
+        "personne malhonnête",
+        "système corrompu"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "crevard",
+      "alternatieven": [
+        "personne égoïste",
+        "individu profiteur"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "enflure",
+      "alternatieven": [
+        "personne injuste",
+        "individu malhonnête"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "trouduc",
+      "alternatieven": [
+        "personne peu aimable",
+        "individu injuste"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "trou du cul",
+      "alternatieven": [
+        "personne peu aimable",
+        "individu injuste"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "branleur",
+      "alternatieven": [
+        "personne peu sérieuse",
+        "individu négligent"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "couillon",
+      "alternatieven": [
+        "personne imprudente",
+        "individu maladroit"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "bouffon",
+      "alternatieven": [
+        "personne peu sérieuse",
+        "individu peu crédible"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "guignol",
+      "alternatieven": [
+        "personne peu sérieuse",
+        "individu peu crédible"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "lèche-cul",
+      "alternatieven": [
+        "flatteur",
+        "personne trop complaisante"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "suce-boules",
+      "alternatieven": [
+        "flatteur",
+        "personne trop complaisante"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "pédé",
+      "alternatieven": [
+        "personne",
+        "quelqu'un"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "pd",
+      "alternatieven": [
+        "personne",
+        "quelqu'un"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "tapette",
+      "alternatieven": [
+        "personne prudente",
+        "quelqu'un"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "gouine",
+      "alternatieven": [
+        "personne",
+        "quelqu'un"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "bougnoule",
+      "alternatieven": [
+        "personne",
+        "quelqu'un"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "nègre",
+      "alternatieven": [
+        "personne",
+        "quelqu'un"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "ta gueule",
+      "alternatieven": [
+        "merci d'arrêter",
+        "laisse-moi parler"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "ferme ta gueule",
+      "alternatieven": [
+        "merci d'arrêter",
+        "laisse-moi parler"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "va te faire foutre",
+      "alternatieven": [
+        "je ne suis pas d'accord",
+        "arrêtons-nous là"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "nique ta mère",
+      "alternatieven": [
+        "c'est inacceptable",
+        "je ne suis pas d'accord"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "nique",
+      "alternatieven": [
+        "c'est inacceptable",
+        "dommage"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "casse-toi",
+      "alternatieven": [
+        "va-t'en",
+        "arrêtons cette discussion"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "dégage",
+      "alternatieven": [
+        "éloigne-toi",
+        "arrêtons là"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "va crever",
+      "alternatieven": [
+        "c'est inacceptable",
+        "j'arrête ici"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "sous-merde",
+      "alternatieven": [
+        "personne peu respectueuse",
+        "individu injuste"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "sac à merde",
+      "alternatieven": [
+        "personne injuste",
+        "individu désagréable"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "foutage de gueule",
+      "alternatieven": [
+        "manque de respect",
+        "attitude peu sérieuse"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "chier",
+      "alternatieven": [
+        "ennuyer",
+        "déranger"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "facho",
+      "alternatieven": [
+        "personne autoritaire",
+        "opposant radical"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "fachos",
+      "alternatieven": [
+        "personnes autoritaires",
+        "opposants radicaux"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "fachosphère",
+      "alternatieven": [
+        "mouvance d'extrême droite",
+        "réseaux radicaux"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "fasciste",
+      "alternatieven": [
+        "autoritaire",
+        "extrême"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "fascistes",
+      "alternatieven": [
+        "autoritaires",
+        "extrémistes"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "nazi",
+      "alternatieven": [
+        "extrémiste",
+        "autoritaire"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "nazis",
+      "alternatieven": [
+        "extrémistes",
+        "autoritaires"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "néonazi",
+      "alternatieven": [
+        "extrémiste de droite",
+        "extrémiste"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "gauchiasse",
+      "alternatieven": [
+        "personne de gauche",
+        "militant de gauche"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "gauchiasses",
+      "alternatieven": [
+        "personnes de gauche",
+        "militants de gauche"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "droitard",
+      "alternatieven": [
+        "personne de droite",
+        "conservateur"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "droitards",
+      "alternatieven": [
+        "personnes de droite",
+        "conservateurs"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "islamo-gauchiste",
+      "alternatieven": [
+        "militant de gauche",
+        "progressiste"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "islamogauchiste",
+      "alternatieven": [
+        "militant de gauche",
+        "progressiste"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "wokiste",
+      "alternatieven": [
+        "militant progressiste",
+        "défenseur de la diversité"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "wokisme",
+      "alternatieven": [
+        "mouvance progressiste",
+        "politique identitaire"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "bobo",
+      "alternatieven": [
+        "citadin aisé",
+        "progressiste urbain"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "bobos",
+      "alternatieven": [
+        "citadins aisés",
+        "progressistes urbains"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "merdia",
+      "alternatieven": [
+        "médias traditionnels",
+        "presse"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "merdias",
+      "alternatieven": [
+        "médias traditionnels",
+        "presse"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "complotiste",
+      "alternatieven": [
+        "sceptique",
+        "personne méfiante"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "complotistes",
+      "alternatieven": [
+        "sceptiques",
+        "personnes méfiantes"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "antivax",
+      "alternatieven": [
+        "personne réticente au vaccin",
+        "sceptique"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "covidiste",
+      "alternatieven": [
+        "partisan de mesures strictes",
+        "personne prudente"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "collabo",
+      "alternatieven": [
+        "complice",
+        "personne trop conciliante"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "collabos",
+      "alternatieven": [
+        "complices",
+        "personnes trop conciliantes"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "traître",
+      "alternatieven": [
+        "personne déloyale",
+        "opposant"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "traitre",
+      "alternatieven": [
+        "personne déloyale",
+        "opposant"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "traîtres",
+      "alternatieven": [
+        "personnes déloyales",
+        "opposants"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "racaille",
+      "alternatieven": [
+        "fauteurs de troubles",
+        "personnes inciviles"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "racailles",
+      "alternatieven": [
+        "fauteurs de troubles",
+        "personnes inciviles"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "vermine",
+      "alternatieven": [
+        "fauteurs de troubles",
+        "personnes"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "parasite",
+      "alternatieven": [
+        "profiteur",
+        "personne qui abuse"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "parasites",
+      "alternatieven": [
+        "profiteurs",
+        "personnes qui abusent"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "profiteur",
+      "alternatieven": [
+        "personne qui abuse",
+        "opportuniste"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "profiteurs",
+      "alternatieven": [
+        "personnes qui abusent",
+        "opportunistes"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "sous-homme",
+      "alternatieven": [
+        "terme dégradant",
+        "personne"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "dégénéré",
+      "alternatieven": [
+        "irresponsable",
+        "inacceptable"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "degenere",
+      "alternatieven": [
+        "irresponsable",
+        "inacceptable"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "dégénérés",
+      "alternatieven": [
+        "personnes irresponsables",
+        "individus"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "déchet humain",
+      "alternatieven": [
+        "personne",
+        "comportement inacceptable"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "moutons de panurge",
+      "alternatieven": [
+        "suiveurs",
+        "personnes conformistes"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "cerveau lavé",
+      "alternatieven": [
+        "fortement influencé",
+        "peu critique"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "endoctriné",
+      "alternatieven": [
+        "fortement influencé",
+        "peu critique"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "fanatique",
+      "alternatieven": [
+        "partisan extrême",
+        "militant radical"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "fanatiques",
+      "alternatieven": [
+        "partisans extrêmes",
+        "militants radicaux"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "sectaire",
+      "alternatieven": [
+        "intolérant",
+        "fermé au dialogue"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "propagandiste",
+      "alternatieven": [
+        "commentateur partial",
+        "porte-parole"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "désinformateur",
+      "alternatieven": [
+        "personne qui diffuse des erreurs",
+        "source peu fiable"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "menteur",
+      "alternatieven": [
+        "personne qui dit des inexactitudes",
+        "peu fiable"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "menteurs",
+      "alternatieven": [
+        "personnes peu fiables",
+        "personnes inexactes"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "menteuse",
+      "alternatieven": [
+        "personne qui dit des inexactitudes",
+        "peu fiable"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "escroc",
+      "alternatieven": [
+        "personne malhonnête",
+        "fraudeur"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "escrocs",
+      "alternatieven": [
+        "personnes malhonnêtes",
+        "fraudeurs"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "charlatan",
+      "alternatieven": [
+        "personne peu crédible",
+        "imposteur"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "imposteur",
+      "alternatieven": [
+        "personne peu crédible",
+        "trompeur"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "hypocrite",
+      "alternatieven": [
+        "incohérent",
+        "peu sincère"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "hypocrites",
+      "alternatieven": [
+        "personnes incohérentes",
+        "peu sincères"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "lâche",
+      "alternatieven": [
+        "prudent",
+        "personne qui évite le conflit"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "lache",
+      "alternatieven": [
+        "prudent",
+        "personne qui évite le conflit"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "lâches",
+      "alternatieven": [
+        "personnes prudentes",
+        "personnes qui évitent le conflit"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "minable",
+      "alternatieven": [
+        "décevant",
+        "faible",
+        "peu digne"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "pathétique",
+      "alternatieven": [
+        "décevant",
+        "peu convaincant",
+        "faible"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "pitoyable",
+      "alternatieven": [
+        "décevant",
+        "faible",
+        "regrettable"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "répugnant",
+      "alternatieven": [
+        "très désagréable",
+        "inacceptable"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "ignoble",
+      "alternatieven": [
+        "inacceptable",
+        "très condamnable"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "odieux",
+      "alternatieven": [
+        "très désagréable",
+        "inacceptable"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "psychopathe",
+      "alternatieven": [
+        "personne sans empathie",
+        "individu dangereux"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "pervers narcissique",
+      "alternatieven": [
+        "personne manipulatrice",
+        "individu égocentrique"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "troll",
+      "alternatieven": [
+        "provocateur",
+        "personne qui cherche la réaction"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "trolls",
+      "alternatieven": [
+        "provocateurs",
+        "personnes qui cherchent la réaction"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "haineux",
+      "alternatieven": [
+        "hostile",
+        "très critique",
+        "agressif"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "haineuse",
+      "alternatieven": [
+        "hostile",
+        "très critique",
+        "agressive"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "grand remplacement",
+      "alternatieven": [
+        "évolution démographique",
+        "immigration"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "écolo-bobo",
+      "alternatieven": [
+        "militant écologiste",
+        "citadin écologiste"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "khmers verts",
+      "alternatieven": [
+        "écologistes radicaux",
+        "militants stricts"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "bien-pensant",
+      "alternatieven": [
+        "personne attachée aux valeurs progressistes",
+        "conformiste"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "bien-pensants",
+      "alternatieven": [
+        "personnes progressistes",
+        "conformistes"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "emmerder",
+      "alternatieven": [
+        "déranger",
+        "ennuyer fortement"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "foutre",
+      "alternatieven": [
+        "faire",
+        "mettre"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "couilles",
+      "alternatieven": [
+        "courage",
+        "audace"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "pute borgne",
+      "alternatieven": [
+        "zut",
+        "dommage"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "tête de con",
+      "alternatieven": [
+        "personne peu aimable",
+        "individu obstiné"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "espèce de con",
+      "alternatieven": [
+        "personne peu réfléchie",
+        "individu"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "fouteur de merde",
+      "alternatieven": [
+        "provocateur",
+        "fauteur de troubles"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "islamo-collabo",
+      "alternatieven": [
+        "opposant politique",
+        "militant"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "extrême-droiteux",
+      "alternatieven": [
+        "électeur d'extrême droite",
+        "conservateur radical"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "gaucho",
+      "alternatieven": [
+        "militant de gauche",
+        "progressiste"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
     }
   ]
 }

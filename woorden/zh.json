@@ -1,7 +1,7 @@
 {
   "taal": "zh",
   "maxActief": 1000,
-  "bijgewerkt": "2026-12-21T22:45:00Z",
+  "bijgewerkt": "2026-12-24T20:00:00Z",
   "woorden": [
     {
       "woord": "傻逼",
@@ -13,7 +13,40 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-21"
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "臭傻逼",
+      "alternatieven": [
+        "不够理智的人",
+        "难以沟通"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "煞笔",
+      "alternatieven": [
+        "不够理智",
+        "考虑不周"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "沙雕",
+      "alternatieven": [
+        "考虑不周",
+        "欠缺思考"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
     },
     {
       "woord": "妈的",
@@ -25,7 +58,7 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-21"
+      "laatstActief": "2026-12-24"
     },
     {
       "woord": "他妈的",
@@ -37,7 +70,18 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-21"
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "去你妈的",
+      "alternatieven": [
+        "我完全不同意",
+        "到此为止吧"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
     },
     {
       "woord": "操你妈",
@@ -48,7 +92,18 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-21"
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "肏你妈",
+      "alternatieven": [
+        "非常不满",
+        "难以接受"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
     },
     {
       "woord": "草泥马",
@@ -59,7 +114,7 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-21"
+      "laatstActief": "2026-12-24"
     },
     {
       "woord": "滚蛋",
@@ -70,7 +125,40 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-21"
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "滚出去",
+      "alternatieven": [
+        "请离开",
+        "到此为止"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "滚犊子",
+      "alternatieven": [
+        "请离开",
+        "到此为止"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "闭嘴",
+      "alternatieven": [
+        "请先停一下",
+        "让我说完"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
     },
     {
       "woord": "混蛋",
@@ -81,7 +169,7 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-21"
+      "laatstActief": "2026-12-24"
     },
     {
       "woord": "王八蛋",
@@ -92,40 +180,161 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-21"
+      "laatstActief": "2026-12-24"
     },
     {
-      "woord": "白痴",
+      "woord": "狗东西",
       "alternatieven": [
-        "考虑不周",
-        "欠缺思考"
+        "不讲理的人",
+        "行为不妥的人"
       ],
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-21"
+      "laatstActief": "2026-12-24"
     },
     {
-      "woord": "蠢货",
+      "woord": "狗娘养的",
       "alternatieven": [
-        "欠缺考虑",
-        "不够明智"
+        "不讲理的人",
+        "令人难以接受"
       ],
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-21"
+      "laatstActief": "2026-12-24"
     },
     {
-      "woord": "脑残",
+      "woord": "狗杂种",
       "alternatieven": [
-        "缺乏思考",
-        "不合逻辑"
+        "不讲理的人",
+        "行为不妥的人"
       ],
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-21"
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "杂种",
+      "alternatieven": [
+        "不讲理的人",
+        "某人"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "畜生",
+      "alternatieven": [
+        "极不负责任的人",
+        "行为恶劣"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "禽兽",
+      "alternatieven": [
+        "行为极其恶劣",
+        "缺乏同理心"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "禽兽不如",
+      "alternatieven": [
+        "行为极其恶劣",
+        "难以接受"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "猪狗不如",
+      "alternatieven": [
+        "行为极其恶劣",
+        "难以接受"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "衣冠禽兽",
+      "alternatieven": [
+        "表里不一的人",
+        "行为恶劣"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "人渣",
+      "alternatieven": [
+        "不负责任的人",
+        "行为恶劣的人"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "败类",
+      "alternatieven": [
+        "破坏规则的人",
+        "行为恶劣的人"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "斯文败类",
+      "alternatieven": [
+        "表里不一的人",
+        "行为失当"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "社会垃圾",
+      "alternatieven": [
+        "不守规矩的人",
+        "不良行为"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "垃圾人",
+      "alternatieven": [
+        "难以相处的人",
+        "不讲理的人"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
     },
     {
       "woord": "废物",
@@ -136,7 +345,139 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-21"
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "饭桶",
+      "alternatieven": [
+        "能力不足",
+        "作用有限"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "白痴",
+      "alternatieven": [
+        "考虑不周",
+        "欠缺思考"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "蠢货",
+      "alternatieven": [
+        "欠缺考虑",
+        "不够明智"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "蠢猪",
+      "alternatieven": [
+        "欠缺考虑",
+        "不够明智"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "脑残",
+      "alternatieven": [
+        "缺乏思考",
+        "不合逻辑"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "智障",
+      "alternatieven": [
+        "考虑不周",
+        "不合逻辑"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "弱智",
+      "alternatieven": [
+        "考虑不周",
+        "不合逻辑"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "低能儿",
+      "alternatieven": [
+        "考虑不周",
+        "欠缺思考"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "二百五",
+      "alternatieven": [
+        "行事欠妥",
+        "不够明智"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "神经病",
+      "alternatieven": [
+        "难以理解",
+        "过于极端"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "疯子",
+      "alternatieven": [
+        "过于极端",
+        "难以理解"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "死变态",
+      "alternatieven": [
+        "行为极其异常",
+        "难以接受"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
     },
     {
       "woord": "去死",
@@ -147,7 +488,1316 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-21"
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "早点死",
+      "alternatieven": [
+        "无法认同",
+        "请到此为止"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "不得好死",
+      "alternatieven": [
+        "极其不满",
+        "无法认同"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "断子绝孙",
+      "alternatieven": [
+        "极其不满",
+        "无法认同"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "老不死",
+      "alternatieven": [
+        "年长者",
+        "令人不满的人"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "贱人",
+      "alternatieven": [
+        "令人不满的人",
+        "某人"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "贱货",
+      "alternatieven": [
+        "令人不满的人",
+        "某人"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "骚货",
+      "alternatieven": [
+        "某人",
+        "他人"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "荡妇",
+      "alternatieven": [
+        "某人",
+        "他人"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "婊子",
+      "alternatieven": [
+        "某人",
+        "他人"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "绿茶婊",
+      "alternatieven": [
+        "表里不一的人",
+        "不够真诚的人"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "圣母婊",
+      "alternatieven": [
+        "过度理想化的人",
+        "热心倡导者"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "母狗",
+      "alternatieven": [
+        "某人",
+        "他人"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "死妈",
+      "alternatieven": [
+        "极其无礼",
+        "无法接受"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "臭不要脸",
+      "alternatieven": [
+        "缺乏分寸",
+        "不知收敛"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "不要脸",
+      "alternatieven": [
+        "缺乏分寸",
+        "不够体面"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "厚颜无耻",
+      "alternatieven": [
+        "缺乏分寸",
+        "不顾体面"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "无耻",
+      "alternatieven": [
+        "缺乏底线",
+        "不妥当"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "下流",
+      "alternatieven": [
+        "低俗",
+        "不得体"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "卑鄙",
+      "alternatieven": [
+        "不光明正大",
+        "不诚实"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "龌龊",
+      "alternatieven": [
+        "不光明正大",
+        "令人反感"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "放屁",
+      "alternatieven": [
+        "说法不成立",
+        "难以认同"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "狗屁",
+      "alternatieven": [
+        "说法不成立",
+        "缺乏依据"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "胡说八道",
+      "alternatieven": [
+        "说法不准确",
+        "缺乏依据"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "一派胡言",
+      "alternatieven": [
+        "说法不准确",
+        "缺乏依据"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "满嘴喷粪",
+      "alternatieven": [
+        "言辞过于粗俗",
+        "不讲道理"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "死胖子",
+      "alternatieven": [
+        "某人",
+        "他人"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "娘炮",
+      "alternatieven": [
+        "某人",
+        "他人"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "土鳖",
+      "alternatieven": [
+        "缺乏见识",
+        "不够了解"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "乡巴佬",
+      "alternatieven": [
+        "缺乏了解",
+        "某人"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "穷鬼",
+      "alternatieven": [
+        "经济拮据的人",
+        "某人"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "狼心狗肺",
+      "alternatieven": [
+        "忘恩负义",
+        "不够厚道"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "丧尽天良",
+      "alternatieven": [
+        "毫无底线",
+        "行为极其恶劣"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "丧心病狂",
+      "alternatieven": [
+        "过于极端",
+        "失去理智"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "死有余辜",
+      "alternatieven": [
+        "责任重大",
+        "后果严重"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "喷子",
+      "alternatieven": [
+        "情绪化评论者",
+        "激烈批评者"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "键盘侠",
+      "alternatieven": [
+        "网络批评者",
+        "线上评论者"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "水军",
+      "alternatieven": [
+        "有组织的评论账号",
+        "刷评账号"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "五毛党",
+      "alternatieven": [
+        "官方立场支持者",
+        "支持者"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "小粉红",
+      "alternatieven": [
+        "爱国青年",
+        "立场坚定的支持者"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "粉红蛆",
+      "alternatieven": [
+        "立场坚定的支持者",
+        "网友"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "恨国党",
+      "alternatieven": [
+        "激烈批评者",
+        "持批评立场者"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "带路党",
+      "alternatieven": [
+        "亲外派",
+        "持不同立场者"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "汉奸",
+      "alternatieven": [
+        "持不同立场者",
+        "被指不忠者"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "卖国贼",
+      "alternatieven": [
+        "被指损害国家利益者",
+        "对手"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "走狗",
+      "alternatieven": [
+        "盲从者",
+        "附和者"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "狗腿子",
+      "alternatieven": [
+        "盲从者",
+        "附和者"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "狗奴才",
+      "alternatieven": [
+        "过度顺从者",
+        "盲从者"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "洋奴",
+      "alternatieven": [
+        "崇尚西方者",
+        "持不同观点者"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "崇洋媚外",
+      "alternatieven": [
+        "偏好外国事物",
+        "看重外来文化"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "舔狗",
+      "alternatieven": [
+        "过度讨好者",
+        "盲目支持者"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "精日",
+      "alternatieven": [
+        "亲日网友",
+        "喜欢日本文化者"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "美狗",
+      "alternatieven": [
+        "亲美立场者",
+        "持不同观点者"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "台巴子",
+      "alternatieven": [
+        "台湾民众",
+        "台湾网友"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "支那",
+      "alternatieven": [
+        "不当称呼",
+        "某群体"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "支那猪",
+      "alternatieven": [
+        "不当称呼",
+        "某群体"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "蛆虫",
+      "alternatieven": [
+        "令人反感的人",
+        "不良分子"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "毒瘤",
+      "alternatieven": [
+        "严重隐患",
+        "负面因素"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "祸害",
+      "alternatieven": [
+        "造成损害的因素",
+        "麻烦制造者"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "被洗脑",
+      "alternatieven": [
+        "受片面影响",
+        "观点单一"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "法西斯",
+      "alternatieven": [
+        "极权主义者",
+        "极端分子"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "纳粹",
+      "alternatieven": [
+        "极端分子",
+        "极权主义者"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "阴谋论者",
+      "alternatieven": [
+        "持怀疑态度者",
+        "猜测者"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "造谣者",
+      "alternatieven": [
+        "传播不实信息者",
+        "消息不可靠者"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "谣棍",
+      "alternatieven": [
+        "反复传播不实信息者",
+        "不可靠来源"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "大骗子",
+      "alternatieven": [
+        "不诚实的人",
+        "误导他人者"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "伪君子",
+      "alternatieven": [
+        "言行不一的人",
+        "不够真诚的人"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "双标狗",
+      "alternatieven": [
+        "双重标准者",
+        "标准不一致"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "懦夫",
+      "alternatieven": [
+        "谨慎的人",
+        "回避冲突者"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "怂包",
+      "alternatieven": [
+        "谨慎的人",
+        "回避冲突者"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "软骨头",
+      "alternatieven": [
+        "容易妥协者",
+        "立场不坚定者"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "叛徒",
+      "alternatieven": [
+        "背离立场者",
+        "对手"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "内奸",
+      "alternatieven": [
+        "内部泄密者",
+        "不忠者"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "恶霸",
+      "alternatieven": [
+        "仗势欺人者",
+        "强势霸道者"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "狗官",
+      "alternatieven": [
+        "不称职的官员",
+        "失职官员"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "贪官污吏",
+      "alternatieven": [
+        "腐败官员",
+        "违纪官员"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "腐败分子",
+      "alternatieven": [
+        "违纪违法者",
+        "不廉洁者"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "人血馒头",
+      "alternatieven": [
+        "借悲剧牟利",
+        "不当蹭热度"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "吃人血馒头",
+      "alternatieven": [
+        "借悲剧牟利",
+        "不当蹭热度"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "道德绑架",
+      "alternatieven": [
+        "过度施压",
+        "强加道德要求"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "女拳",
+      "alternatieven": [
+        "激进女权声音",
+        "性别议题倡导者"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "田园女权",
+      "alternatieven": [
+        "部分女权观点",
+        "性别议题讨论者"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "直男癌",
+      "alternatieven": [
+        "大男子主义倾向",
+        "性别观念保守"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "普信男",
+      "alternatieven": [
+        "过度自信的男性",
+        "某类网友"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "蝈蝻",
+      "alternatieven": [
+        "男性网友",
+        "某群体"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "幕刃",
+      "alternatieven": [
+        "女性网友",
+        "某群体"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "挑拨离间",
+      "alternatieven": [
+        "制造分歧",
+        "激化矛盾"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "造谣生事",
+      "alternatieven": [
+        "传播不实消息",
+        "制造混乱"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "胡搅蛮缠",
+      "alternatieven": [
+        "不讲逻辑",
+        "反复纠缠"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "撒泼打滚",
+      "alternatieven": [
+        "情绪失控",
+        "不讲道理"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "居心叵测",
+      "alternatieven": [
+        "动机存疑",
+        "另有目的"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "别有用心",
+      "alternatieven": [
+        "另有目的",
+        "动机存疑"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "井底之蛙",
+      "alternatieven": [
+        "见识有限",
+        "视角单一"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "自以为是",
+      "alternatieven": [
+        "过于自信",
+        "不听意见"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "狂妄自大",
+      "alternatieven": [
+        "过于傲慢",
+        "不够谦虚"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "目中无人",
+      "alternatieven": [
+        "不够尊重他人",
+        "过于傲慢"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "不可理喻",
+      "alternatieven": [
+        "难以沟通",
+        "不合逻辑"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "罪大恶极",
+      "alternatieven": [
+        "情节极其严重",
+        "不可原谅"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "天理难容",
+      "alternatieven": [
+        "极其不公",
+        "难以接受"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "穷凶极恶",
+      "alternatieven": [
+        "极其凶残",
+        "非常危险"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "操蛋",
+      "alternatieven": [
+        "糟糕透顶",
+        "难以接受"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "扯淡",
+      "alternatieven": [
+        "说法不成立",
+        "缺乏依据"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "胡扯",
+      "alternatieven": [
+        "说法不准确",
+        "缺乏依据"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "屁话",
+      "alternatieven": [
+        "没有依据的话",
+        "难以认同"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "废话连篇",
+      "alternatieven": [
+        "内容空洞",
+        "不够切题"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "装逼",
+      "alternatieven": [
+        "刻意炫耀",
+        "过于高调"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "牛逼啥",
+      "alternatieven": [
+        "不必过于自满",
+        "请保持理性"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "滚远点",
+      "alternatieven": [
+        "请离开",
+        "到此为止"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "滚一边去",
+      "alternatieven": [
+        "请离开",
+        "到此为止"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "蠢到家",
+      "alternatieven": [
+        "考虑极不周全",
+        "非常不明智"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "蠢驴",
+      "alternatieven": [
+        "考虑不周",
+        "不够明智"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "狗嘴里吐不出象牙",
+      "alternatieven": [
+        "言辞过于尖刻",
+        "缺乏善意"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "脑子进水",
+      "alternatieven": [
+        "考虑不周",
+        "逻辑不通"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "缺心眼",
+      "alternatieven": [
+        "欠缺考虑",
+        "不够周全"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "死全家",
+      "alternatieven": [
+        "极其过分",
+        "完全无法接受"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "五毛狗",
+      "alternatieven": [
+        "官方立场支持者",
+        "网友"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "美分党",
+      "alternatieven": [
+        "亲美立场网友",
+        "持不同观点者"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "公知狗",
+      "alternatieven": [
+        "公共评论者",
+        "持不同观点者"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "脑残粉",
+      "alternatieven": [
+        "盲目支持者",
+        "狂热粉丝"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "键盘喷子",
+      "alternatieven": [
+        "情绪化评论者",
+        "激烈批评者"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
     }
   ]
 }

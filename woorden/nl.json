@@ -1,7 +1,7 @@
 {
   "taal": "nl",
   "maxActief": 1000,
-  "bijgewerkt": "2026-12-21T22:15:00Z",
+  "bijgewerkt": "2026-12-24T20:00:00Z",
   "woorden": [
     {
       "woord": "kut",
@@ -13,7 +13,41 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-21"
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "kutwijf",
+      "alternatieven": [
+        "vervelend persoon",
+        "onredelijk iemand"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "kutzooi",
+      "alternatieven": [
+        "rommel",
+        "gedoe",
+        "ellende"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "kutstreek",
+      "alternatieven": [
+        "oneerlijke actie",
+        "vervelende zet"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
     },
     {
       "woord": "klote",
@@ -25,19 +59,40 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-21"
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "klootzak",
+      "alternatieven": [
+        "onredelijk persoon",
+        "bot iemand"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "klootviool",
+      "alternatieven": [
+        "onhandig persoon",
+        "bot iemand"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
     },
     {
       "woord": "kanker",
       "alternatieven": [
         "erg vervelend",
-        "ontzettend lastig",
-        "waardeloos"
+        "ontzettend lastig"
       ],
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-21"
+      "laatstActief": "2026-12-24"
     },
     {
       "woord": "kankerlijer",
@@ -48,19 +103,74 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-21"
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "kankerzooi",
+      "alternatieven": [
+        "grote ellende",
+        "enorm gedoe"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "kankerjong",
+      "alternatieven": [
+        "vervelend persoon",
+        "onredelijk iemand"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "kankerhoer",
+      "alternatieven": [
+        "iemand",
+        "persoon"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
     },
     {
       "woord": "tering",
       "alternatieven": [
         "erg vervelend",
-        "fiks",
-        "behoorlijk"
+        "behoorlijk",
+        "fiks"
       ],
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-21"
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "teringlijer",
+      "alternatieven": [
+        "vervelend persoon",
+        "onredelijk iemand"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "teringzooi",
+      "alternatieven": [
+        "grote rommel",
+        "enorm gedoe"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
     },
     {
       "woord": "tyfus",
@@ -72,7 +182,29 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-21"
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "tyfuslijer",
+      "alternatieven": [
+        "vervelend persoon",
+        "onredelijk iemand"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "tyfuszooi",
+      "alternatieven": [
+        "grote rommel",
+        "ellende"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
     },
     {
       "woord": "pleuris",
@@ -84,7 +216,173 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-21"
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "pleurislijer",
+      "alternatieven": [
+        "vervelend persoon",
+        "onredelijk iemand"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "kolere",
+      "alternatieven": [
+        "vervelend",
+        "gedoe",
+        "balen"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "krijg de tering",
+      "alternatieven": [
+        "ik ben er klaar mee",
+        "dit gaat te ver"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "krijg de tyfus",
+      "alternatieven": [
+        "ik ben er klaar mee",
+        "dit gaat te ver"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "krijg de kanker",
+      "alternatieven": [
+        "ik ben er klaar mee",
+        "dit gaat te ver"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "val dood",
+      "alternatieven": [
+        "ik stop hiermee",
+        "laat maar zitten"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "rot op",
+      "alternatieven": [
+        "ga weg",
+        "stop hiermee"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "oprotten",
+      "alternatieven": [
+        "weggaan",
+        "vertrekken"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "opzouten",
+      "alternatieven": [
+        "weggaan",
+        "stoppen"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "sodemieter op",
+      "alternatieven": [
+        "ga weg",
+        "stop hiermee"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "flikker op",
+      "alternatieven": [
+        "ga weg",
+        "stop hiermee"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "donder op",
+      "alternatieven": [
+        "ga weg",
+        "stop hiermee"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "hou je bek",
+      "alternatieven": [
+        "stop met praten",
+        "laat mij uitpraten"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "hou je smoel",
+      "alternatieven": [
+        "stop met praten",
+        "laat mij uitpraten"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "bek dicht",
+      "alternatieven": [
+        "even stil",
+        "stop hiermee"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
     },
     {
       "woord": "godverdomme",
@@ -96,7 +394,7 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-21"
+      "laatstActief": "2026-12-24"
     },
     {
       "woord": "godver",
@@ -108,7 +406,7 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-21"
+      "laatstActief": "2026-12-24"
     },
     {
       "woord": "verdomme",
@@ -120,19 +418,18 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-21"
+      "laatstActief": "2026-12-24"
     },
     {
-      "woord": "klootzak",
+      "woord": "gvd",
       "alternatieven": [
-        "onredelijk persoon",
-        "bot iemand",
-        "niet netjes"
+        "verdorie",
+        "balen"
       ],
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-21"
+      "laatstActief": "2026-12-24"
     },
     {
       "woord": "lul",
@@ -143,18 +440,117 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-21"
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "oetlul",
+      "alternatieven": [
+        "onhandig persoon",
+        "slordig iemand"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "lulhannes",
+      "alternatieven": [
+        "onhandig persoon",
+        "slordig iemand"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
     },
     {
       "woord": "eikel",
       "alternatieven": [
         "onredelijk persoon",
-        "niet aardig"
+        "bot iemand"
       ],
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-21"
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "hufter",
+      "alternatieven": [
+        "onredelijk persoon",
+        "bot iemand"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "schoft",
+      "alternatieven": [
+        "onfatsoenlijk persoon",
+        "onredelijk iemand"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "rotzak",
+      "alternatieven": [
+        "onredelijk persoon",
+        "onvriendelijk iemand"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "smeerlap",
+      "alternatieven": [
+        "onfatsoenlijk persoon",
+        "oneerlijk iemand"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "klerewijf",
+      "alternatieven": [
+        "vervelend persoon",
+        "onredelijk iemand"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "rotvent",
+      "alternatieven": [
+        "onvriendelijk persoon",
+        "bot iemand"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "rotwijf",
+      "alternatieven": [
+        "onvriendelijk persoon",
+        "bot iemand"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
     },
     {
       "woord": "hoer",
@@ -165,19 +561,106 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-21"
+      "laatstActief": "2026-12-24"
     },
     {
-      "woord": "sukkel",
+      "woord": "hoerenjong",
       "alternatieven": [
-        "onhandig",
-        "slordig",
-        "niet handig"
+        "iemand",
+        "persoon"
       ],
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-21"
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "hoerenzoon",
+      "alternatieven": [
+        "iemand",
+        "persoon"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "slet",
+      "alternatieven": [
+        "iemand",
+        "persoon"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "teef",
+      "alternatieven": [
+        "onvriendelijk persoon",
+        "lastig iemand"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "trut",
+      "alternatieven": [
+        "vervelend persoon",
+        "onvriendelijk iemand"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "kreng",
+      "alternatieven": [
+        "onvriendelijk persoon",
+        "lastig iemand"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "loeder",
+      "alternatieven": [
+        "onvriendelijk persoon",
+        "oneerlijk iemand"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "flikker",
+      "alternatieven": [
+        "iemand",
+        "persoon"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "mietje",
+      "alternatieven": [
+        "voorzichtig persoon",
+        "terughoudend iemand"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
     },
     {
       "woord": "idioot",
@@ -189,7 +672,18 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-21"
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "idioten",
+      "alternatieven": [
+        "mensen met een andere kijk",
+        "kortzichtige mensen"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
     },
     {
       "woord": "debiel",
@@ -201,7 +695,18 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-21"
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "debielen",
+      "alternatieven": [
+        "mensen",
+        "anderen"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
     },
     {
       "woord": "mongool",
@@ -212,76 +717,88 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-21"
+      "laatstActief": "2026-12-24"
     },
     {
-      "woord": "kutwijf",
+      "woord": "mongolen",
       "alternatieven": [
-        "vervelend persoon",
+        "mensen",
+        "anderen"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "imbeciel",
+      "alternatieven": [
+        "kortzichtig",
+        "niet doordacht"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "cretin",
+      "alternatieven": [
+        "kortzichtig",
+        "niet doordacht"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "achterlijk",
+      "alternatieven": [
+        "kortzichtig",
+        "niet doordacht",
+        "onlogisch"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "achterlijke",
+      "alternatieven": [
+        "kortzichtige",
+        "niet doordachte"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "zwakzinnig",
+      "alternatieven": [
+        "niet doordacht",
+        "onlogisch"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "randdebiel",
+      "alternatieven": [
+        "kortzichtig persoon",
         "onredelijk iemand"
       ],
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-21"
+      "laatstActief": "2026-12-24"
     },
     {
-      "woord": "teringlijer",
-      "alternatieven": [
-        "vervelend persoon",
-        "onredelijk iemand"
-      ],
-      "plus": 5,
-      "min": 0,
-      "status": "actief",
-      "laatstActief": "2026-12-21"
-    },
-    {
-      "woord": "tyfuslijer",
-      "alternatieven": [
-        "vervelend persoon",
-        "onredelijk iemand"
-      ],
-      "plus": 5,
-      "min": 0,
-      "status": "actief",
-      "laatstActief": "2026-12-21"
-    },
-    {
-      "woord": "zak",
-      "alternatieven": [
-        "onredelijk persoon",
-        "niet netjes"
-      ],
-      "plus": 5,
-      "min": 0,
-      "status": "actief",
-      "laatstActief": "2026-12-21"
-    },
-    {
-      "woord": "trut",
-      "alternatieven": [
-        "vervelend persoon",
-        "onvriendelijk iemand"
-      ],
-      "plus": 5,
-      "min": 0,
-      "status": "actief",
-      "laatstActief": "2026-12-21"
-    },
-    {
-      "woord": "mafkees",
-      "alternatieven": [
-        "vreemd persoon",
-        "onhandig iemand"
-      ],
-      "plus": 5,
-      "min": 0,
-      "status": "actief",
-      "laatstActief": "2026-12-21"
-    },
-    {
-      "woord": "oetlul",
+      "woord": "halve zool",
       "alternatieven": [
         "onhandig persoon",
         "slordig iemand"
@@ -289,19 +806,1068 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-21"
+      "laatstActief": "2026-12-24"
     },
     {
-      "woord": "onzin",
+      "woord": "koekwaus",
       "alternatieven": [
-        "onjuist",
-        "twijfelachtig",
-        "niet overtuigend"
+        "vreemd persoon",
+        "onhandig iemand"
       ],
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-21"
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "kloothommel",
+      "alternatieven": [
+        "onhandig persoon",
+        "bot iemand"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "stront",
+      "alternatieven": [
+        "rommel",
+        "waardeloos",
+        "slecht"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "strontvervelend",
+      "alternatieven": [
+        "erg vervelend",
+        "heel lastig"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "schijt",
+      "alternatieven": [
+        "weinig interesse",
+        "onverschillig"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "schijtzooi",
+      "alternatieven": [
+        "rommel",
+        "gedoe"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "schijterd",
+      "alternatieven": [
+        "voorzichtig persoon",
+        "terughoudend iemand"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "pisvlek",
+      "alternatieven": [
+        "vervelend persoon",
+        "onredelijk iemand"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "kontlikker",
+      "alternatieven": [
+        "meeloper",
+        "te volgzaam persoon"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "reetlikker",
+      "alternatieven": [
+        "meeloper",
+        "te volgzaam persoon"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "neukfout",
+      "alternatieven": [
+        "vervelend persoon",
+        "onredelijk iemand"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "kankermongool",
+      "alternatieven": [
+        "vervelend persoon",
+        "onredelijk iemand"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "teringhond",
+      "alternatieven": [
+        "onredelijk persoon",
+        "bot iemand"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "klerelijer",
+      "alternatieven": [
+        "vervelend persoon",
+        "onredelijk iemand"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "wappie",
+      "alternatieven": [
+        "iemand met een andere mening",
+        "criticus"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "wappies",
+      "alternatieven": [
+        "mensen met een andere mening",
+        "critici"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "deugneus",
+      "alternatieven": [
+        "iemand met sterke idealen",
+        "voorstander"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "deugneuzen",
+      "alternatieven": [
+        "mensen met sterke idealen",
+        "voorstanders"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "deugmens",
+      "alternatieven": [
+        "iemand met sterke idealen",
+        "voorstander"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "deugmensen",
+      "alternatieven": [
+        "mensen met sterke idealen",
+        "voorstanders"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "gutmensch",
+      "alternatieven": [
+        "iemand met sterke idealen",
+        "voorstander"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "landverrader",
+      "alternatieven": [
+        "tegenstander",
+        "iemand met een andere visie"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "landverraders",
+      "alternatieven": [
+        "tegenstanders",
+        "mensen met een andere visie"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "volksverlakker",
+      "alternatieven": [
+        "iemand die misleidt",
+        "onbetrouwbaar persoon"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "volksverlakkers",
+      "alternatieven": [
+        "mensen die misleiden",
+        "onbetrouwbare mensen"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "volksverrader",
+      "alternatieven": [
+        "tegenstander",
+        "iemand met een andere koers"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "klimaatgekkie",
+      "alternatieven": [
+        "klimaatactivist",
+        "voorstander van klimaatbeleid"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "klimaatdrammer",
+      "alternatieven": [
+        "fanatiek klimaatvoorstander",
+        "klimaatactivist"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "klimaathysterie",
+      "alternatieven": [
+        "sterke zorgen over klimaat",
+        "klimaatdebat"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "klimaatontkenner",
+      "alternatieven": [
+        "klimaatscepticus",
+        "criticus van klimaatbeleid"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "woke-drammer",
+      "alternatieven": [
+        "voorstander van diversiteitsbeleid",
+        "activist"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "wokedrammer",
+      "alternatieven": [
+        "voorstander van diversiteitsbeleid",
+        "activist"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "regenboogdwang",
+      "alternatieven": [
+        "aandacht voor lhbti-thema's",
+        "inclusiebeleid"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "groene khmer",
+      "alternatieven": [
+        "strenge milieuactivisten",
+        "radicale klimaatvoorstanders"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "linkse ratten",
+      "alternatieven": [
+        "linkse kiezers",
+        "politieke tegenstanders"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "rechtse ratten",
+      "alternatieven": [
+        "rechtse kiezers",
+        "politieke tegenstanders"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "linkse kerk",
+      "alternatieven": [
+        "progressieve stroming",
+        "linkse beweging"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "fascist",
+      "alternatieven": [
+        "autoritair persoon",
+        "iemand met extreme opvattingen"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "fascisten",
+      "alternatieven": [
+        "autoritaire mensen",
+        "mensen met extreme opvattingen"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "nazi",
+      "alternatieven": [
+        "extremist",
+        "iemand met extreme opvattingen"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "nazis",
+      "alternatieven": [
+        "extremisten",
+        "mensen met extreme opvattingen"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "neonazi",
+      "alternatieven": [
+        "rechtsextremist",
+        "extremist"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "complotgek",
+      "alternatieven": [
+        "complotdenker",
+        "scepticus"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "complotgekkie",
+      "alternatieven": [
+        "complotdenker",
+        "scepticus"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "aluminiumhoedje",
+      "alternatieven": [
+        "scepticus",
+        "complotdenker"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "aluhoedje",
+      "alternatieven": [
+        "scepticus",
+        "complotdenker"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "leugenpers",
+      "alternatieven": [
+        "reguliere media",
+        "journalistiek"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "staatsomroep",
+      "alternatieven": [
+        "publieke omroep",
+        "nationale media"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "nepparlement",
+      "alternatieven": [
+        "parlement",
+        "volksvertegenwoordiging"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "kartelpartij",
+      "alternatieven": [
+        "gevestigde partij",
+        "regeringspartij"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "partijkartel",
+      "alternatieven": [
+        "gevestigde partijen",
+        "politieke midden"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "boerenhater",
+      "alternatieven": [
+        "criticus van de landbouwsector",
+        "tegenstander"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "asielindustrie",
+      "alternatieven": [
+        "asielketen",
+        "opvangorganisaties"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "gelukszoeker",
+      "alternatieven": [
+        "migrant",
+        "nieuwkomer"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "gelukszoekers",
+      "alternatieven": [
+        "migranten",
+        "nieuwkomers"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "omvolking",
+      "alternatieven": [
+        "demografische verandering",
+        "bevolkingsgroei door migratie"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "wegkijker",
+      "alternatieven": [
+        "iemand die het probleem onderschat",
+        "voorzichtig persoon"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "wegkijkers",
+      "alternatieven": [
+        "mensen die het probleem onderschatten",
+        "tegenstanders"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "haatzaaier",
+      "alternatieven": [
+        "iemand die scherp polariseert",
+        "opruier"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "haatzaaiers",
+      "alternatieven": [
+        "mensen die polariseren",
+        "opruiers"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "ophitser",
+      "alternatieven": [
+        "aanjager",
+        "iemand die spanning aanwakkert"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "tuig",
+      "alternatieven": [
+        "overlastgevers",
+        "mensen die zich misdragen"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "uitschot",
+      "alternatieven": [
+        "mensen die zich misdragen",
+        "overlastgevers"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "ongedierte",
+      "alternatieven": [
+        "overlastgevers",
+        "mensen"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "parasiet",
+      "alternatieven": [
+        "iemand die profiteert",
+        "profiteur"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "parasieten",
+      "alternatieven": [
+        "mensen die profiteren",
+        "profiteurs"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "profiteur",
+      "alternatieven": [
+        "iemand die weinig bijdraagt",
+        "meelifter"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "profiteurs",
+      "alternatieven": [
+        "mensen die weinig bijdragen",
+        "meelifters"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "klaploper",
+      "alternatieven": [
+        "iemand die weinig bijdraagt",
+        "meelifter"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "slaapschapen",
+      "alternatieven": [
+        "volgzame mensen",
+        "meelopers"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "gebrainwasht",
+      "alternatieven": [
+        "sterk beïnvloed",
+        "eenzijdig geïnformeerd"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "gehersenspoeld",
+      "alternatieven": [
+        "sterk beïnvloed",
+        "eenzijdig geïnformeerd"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "hersenloos",
+      "alternatieven": [
+        "ondoordacht",
+        "zonder nadenken"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "hersenloze",
+      "alternatieven": [
+        "ondoordachte",
+        "oppervlakkige"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "leugenaar",
+      "alternatieven": [
+        "iemand die onjuiste dingen zegt",
+        "onbetrouwbaar persoon"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "leugenaars",
+      "alternatieven": [
+        "mensen die onjuiste dingen zeggen",
+        "onbetrouwbare mensen"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "oplichter",
+      "alternatieven": [
+        "oneerlijk persoon",
+        "iemand die misleidt"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "oplichters",
+      "alternatieven": [
+        "oneerlijke mensen",
+        "mensen die misleiden"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "bedrieger",
+      "alternatieven": [
+        "oneerlijk persoon",
+        "iemand die misleidt"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "hypocriet",
+      "alternatieven": [
+        "inconsequent",
+        "met twee maten metend"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "hypocrieten",
+      "alternatieven": [
+        "inconsequente mensen",
+        "mensen die met twee maten meten"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "schijnheilig",
+      "alternatieven": [
+        "inconsequent",
+        "niet oprecht"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "lafaard",
+      "alternatieven": [
+        "terughoudend persoon",
+        "iemand die risico mijdt"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "lafaards",
+      "alternatieven": [
+        "terughoudende mensen",
+        "mensen die risico mijden"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "trol",
+      "alternatieven": [
+        "provocateur",
+        "iemand die reacties uitlokt"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "trollen",
+      "alternatieven": [
+        "provocateurs",
+        "mensen die reacties uitlokken"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "knettergek",
+      "alternatieven": [
+        "onredelijk",
+        "erg overdreven",
+        "onbegrijpelijk"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "gestoord",
+      "alternatieven": [
+        "onbegrijpelijk",
+        "extreem",
+        "ver buiten de maat"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "geschift",
+      "alternatieven": [
+        "onbegrijpelijk",
+        "extreem",
+        "onredelijk"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "waanzin",
+      "alternatieven": [
+        "onredelijk",
+        "erg overdreven",
+        "onbegrijpelijk"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "psychopaat",
+      "alternatieven": [
+        "gewetenloos persoon",
+        "extreem koud persoon"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "zieligerd",
+      "alternatieven": [
+        "triest figuur",
+        "iemand die aandacht zoekt"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "loser",
+      "alternatieven": [
+        "iemand die faalt",
+        "pechvogel"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "kneus",
+      "alternatieven": [
+        "onhandig persoon",
+        "iemand die het niet redt"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "verrader",
+      "alternatieven": [
+        "iemand die het vertrouwen schaadt",
+        "overloper"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "propagandist",
+      "alternatieven": [
+        "eenzijdige verslaggever",
+        "beïnvloeder"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "taal": "ru",
   "maxActief": 1000,
-  "bijgewerkt": "2026-12-21T22:45:00Z",
+  "bijgewerkt": "2026-12-24T20:00:00Z",
   "woorden": [
     {
       "woord": "блять",
@@ -13,7 +13,7 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-21"
+      "laatstActief": "2026-12-24"
     },
     {
       "woord": "блядь",
@@ -25,7 +25,29 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-21"
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "блядина",
+      "alternatieven": [
+        "неприятный человек",
+        "грубый человек"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "блядство",
+      "alternatieven": [
+        "беспорядок",
+        "неприемлемая ситуация"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
     },
     {
       "woord": "сука",
@@ -36,7 +58,40 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-21"
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "сучка",
+      "alternatieven": [
+        "неприятный человек",
+        "невежливо"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "сучара",
+      "alternatieven": [
+        "неприятный человек",
+        "грубый человек"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "сукин сын",
+      "alternatieven": [
+        "нечестный человек",
+        "грубый человек"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
     },
     {
       "woord": "пиздец",
@@ -48,7 +103,73 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-21"
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "пизда",
+      "alternatieven": [
+        "плохая ситуация",
+        "неприятно"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "пиздабол",
+      "alternatieven": [
+        "человек, говорящий неправду",
+        "болтун"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "пиздеть",
+      "alternatieven": [
+        "говорить неправду",
+        "преувеличивать"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "пиздюк",
+      "alternatieven": [
+        "невоспитанный человек",
+        "грубиян"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "пиздатый",
+      "alternatieven": [
+        "очень хороший",
+        "сильный"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "хуй",
+      "alternatieven": [
+        "ничего",
+        "неприятно"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
     },
     {
       "woord": "хуйня",
@@ -60,7 +181,130 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-21"
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "хуесос",
+      "alternatieven": [
+        "неприятный человек",
+        "грубый человек"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "хуёвый",
+      "alternatieven": [
+        "плохой",
+        "неудачный",
+        "слабый"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "хуевый",
+      "alternatieven": [
+        "плохой",
+        "неудачный",
+        "слабый"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "охуел",
+      "alternatieven": [
+        "перешёл границы",
+        "слишком резко"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "ахуел",
+      "alternatieven": [
+        "перешёл границы",
+        "слишком резко"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "нахуй",
+      "alternatieven": [
+        "не нужно",
+        "хватит"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "похуй",
+      "alternatieven": [
+        "безразлично",
+        "не имеет значения"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "пошел нахуй",
+      "alternatieven": [
+        "я не согласен",
+        "давайте остановимся"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "пошёл нахуй",
+      "alternatieven": [
+        "я не согласен",
+        "давайте остановимся"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "иди нахуй",
+      "alternatieven": [
+        "я не согласен",
+        "давайте остановимся"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "пнх",
+      "alternatieven": [
+        "я не согласен",
+        "давайте остановимся"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
     },
     {
       "woord": "ебать",
@@ -72,10 +316,32 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-21"
+      "laatstActief": "2026-12-24"
     },
     {
-      "woord": "мудак",
+      "woord": "ёбаный",
+      "alternatieven": [
+        "очень неприятный",
+        "крайне плохой"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "ебаный",
+      "alternatieven": [
+        "очень неприятный",
+        "крайне плохой"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "еблан",
       "alternatieven": [
         "неразумный человек",
         "грубый человек"
@@ -83,40 +349,18 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-21"
+      "laatstActief": "2026-12-24"
     },
     {
-      "woord": "дебил",
+      "woord": "ебланы",
       "alternatieven": [
-        "непродуманно",
-        "неудачно"
+        "неразумные люди",
+        "другие"
       ],
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-21"
-    },
-    {
-      "woord": "идиот",
-      "alternatieven": [
-        "недальновидно",
-        "непродуманно"
-      ],
-      "plus": 5,
-      "min": 0,
-      "status": "actief",
-      "laatstActief": "2026-12-21"
-    },
-    {
-      "woord": "придурок",
-      "alternatieven": [
-        "неосмотрительный человек",
-        "неудачно"
-      ],
-      "plus": 5,
-      "min": 0,
-      "status": "actief",
-      "laatstActief": "2026-12-21"
+      "laatstActief": "2026-12-24"
     },
     {
       "woord": "долбоеб",
@@ -127,7 +371,7 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-21"
+      "laatstActief": "2026-12-24"
     },
     {
       "woord": "долбоёб",
@@ -138,7 +382,315 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-21"
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "долбоёбы",
+      "alternatieven": [
+        "неразумные люди",
+        "другие"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "уебок",
+      "alternatieven": [
+        "неприятный человек",
+        "грубый человек"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "уёбок",
+      "alternatieven": [
+        "неприятный человек",
+        "грубый человек"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "уебан",
+      "alternatieven": [
+        "неприятный человек",
+        "грубый человек"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "заебал",
+      "alternatieven": [
+        "очень утомил",
+        "надоел"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "заебало",
+      "alternatieven": [
+        "очень утомило",
+        "надоело"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "мудак",
+      "alternatieven": [
+        "неразумный человек",
+        "грубый человек"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "мудаки",
+      "alternatieven": [
+        "неразумные люди",
+        "грубые люди"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "мудила",
+      "alternatieven": [
+        "неразумный человек",
+        "грубый человек"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "гандон",
+      "alternatieven": [
+        "нечестный человек",
+        "грубый человек"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "гондон",
+      "alternatieven": [
+        "нечестный человек",
+        "грубый человек"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "пидор",
+      "alternatieven": [
+        "человек",
+        "кто-то"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "пидорас",
+      "alternatieven": [
+        "человек",
+        "кто-то"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "пидорасы",
+      "alternatieven": [
+        "люди",
+        "другие"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "педик",
+      "alternatieven": [
+        "человек",
+        "кто-то"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "шлюха",
+      "alternatieven": [
+        "человек",
+        "кто-то"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "шалава",
+      "alternatieven": [
+        "человек",
+        "кто-то"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "дебил",
+      "alternatieven": [
+        "непродуманно",
+        "неудачно"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "дебилы",
+      "alternatieven": [
+        "недальновидные люди",
+        "другие"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "идиот",
+      "alternatieven": [
+        "недальновидно",
+        "непродуманно"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "идиоты",
+      "alternatieven": [
+        "недальновидные люди",
+        "другие"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "кретин",
+      "alternatieven": [
+        "недальновидно",
+        "непродуманно"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "имбецил",
+      "alternatieven": [
+        "недальновидно",
+        "непродуманно"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "придурок",
+      "alternatieven": [
+        "неосмотрительный человек",
+        "неудачно"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "тупица",
+      "alternatieven": [
+        "недальновидный человек",
+        "непродуманно"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "тупорылый",
+      "alternatieven": [
+        "непродуманный",
+        "нелогичный"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "даун",
+      "alternatieven": [
+        "непродуманно",
+        "человек"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "отсталый",
+      "alternatieven": [
+        "устаревший",
+        "непродуманный"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
     },
     {
       "woord": "херня",
@@ -150,7 +702,1053 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-21"
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "дерьмо",
+      "alternatieven": [
+        "плохой результат",
+        "неудовлетворительно"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "говно",
+      "alternatieven": [
+        "плохой результат",
+        "неудовлетворительно"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "говнюк",
+      "alternatieven": [
+        "неприятный человек",
+        "нечестный человек"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "жополиз",
+      "alternatieven": [
+        "подхалим",
+        "чрезмерно угодливый человек"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "подстилка",
+      "alternatieven": [
+        "зависимый человек",
+        "сторонник"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "чмо",
+      "alternatieven": [
+        "неприятный человек",
+        "слабый человек"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "лох",
+      "alternatieven": [
+        "доверчивый человек",
+        "неудачливый человек"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "терпила",
+      "alternatieven": [
+        "слишком терпеливый человек",
+        "человек"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "шавка",
+      "alternatieven": [
+        "угодливый сторонник",
+        "человек"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "заткнись",
+      "alternatieven": [
+        "пожалуйста, остановитесь",
+        "дайте мне сказать"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "сдохни",
+      "alternatieven": [
+        "это неприемлемо",
+        "я категорически не согласен"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "проваливай",
+      "alternatieven": [
+        "пожалуйста, уйдите",
+        "давайте закончим"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "скотина",
+      "alternatieven": [
+        "грубый человек",
+        "нечестный человек"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "тварь",
+      "alternatieven": [
+        "нечестный человек",
+        "грубый человек"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "твари",
+      "alternatieven": [
+        "нечестные люди",
+        "грубые люди"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "гнида",
+      "alternatieven": [
+        "нечестный человек",
+        "подлый человек"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "паскуда",
+      "alternatieven": [
+        "нечестный человек",
+        "подлый человек"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "сволочь",
+      "alternatieven": [
+        "нечестный человек",
+        "грубый человек"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "сволочи",
+      "alternatieven": [
+        "нечестные люди",
+        "грубые люди"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "гадина",
+      "alternatieven": [
+        "нечестный человек",
+        "подлый человек"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "ватник",
+      "alternatieven": [
+        "консервативный сторонник",
+        "оппонент"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "ватники",
+      "alternatieven": [
+        "консервативные сторонники",
+        "оппоненты"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "вышиватник",
+      "alternatieven": [
+        "радикальный оппонент",
+        "националист"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "либераст",
+      "alternatieven": [
+        "либерал",
+        "сторонник реформ"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "либераха",
+      "alternatieven": [
+        "либерал",
+        "оппозиционер"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "кремлебот",
+      "alternatieven": [
+        "провластный комментатор",
+        "сторонник власти"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "кремлеботы",
+      "alternatieven": [
+        "провластные комментаторы",
+        "сторонники власти"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "лахтобот",
+      "alternatieven": [
+        "провластный комментатор",
+        "сторонник власти"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "пятая колонна",
+      "alternatieven": [
+        "внутренние критики",
+        "оппозиция"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "нацпредатель",
+      "alternatieven": [
+        "политический оппонент",
+        "критик"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "предатель",
+      "alternatieven": [
+        "нелояльный человек",
+        "оппонент"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "предатели",
+      "alternatieven": [
+        "нелояльные люди",
+        "оппоненты"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "фашист",
+      "alternatieven": [
+        "авторитарный человек",
+        "экстремист"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "фашисты",
+      "alternatieven": [
+        "авторитарные люди",
+        "экстремисты"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "нацист",
+      "alternatieven": [
+        "экстремист",
+        "радикал"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "нацисты",
+      "alternatieven": [
+        "экстремисты",
+        "радикалы"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "нацик",
+      "alternatieven": [
+        "радикал",
+        "экстремист"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "неонацист",
+      "alternatieven": [
+        "крайне правый радикал",
+        "экстремист"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "бандеровец",
+      "alternatieven": [
+        "радикальный оппонент",
+        "националист"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "бандеровцы",
+      "alternatieven": [
+        "радикальные оппоненты",
+        "националисты"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "рашист",
+      "alternatieven": [
+        "радикальный сторонник",
+        "оппонент"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "рашисты",
+      "alternatieven": [
+        "радикальные сторонники",
+        "оппоненты"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "зомбированный",
+      "alternatieven": [
+        "сильно подверженный влиянию",
+        "односторонний"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "зомбированные",
+      "alternatieven": [
+        "сильно подверженные влиянию",
+        "односторонние"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "промытые мозги",
+      "alternatieven": [
+        "сильное влияние",
+        "односторонний взгляд"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "пропагандон",
+      "alternatieven": [
+        "предвзятый комментатор",
+        "пропагандист"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "продажный",
+      "alternatieven": [
+        "заинтересованный",
+        "недобросовестный"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "продажные",
+      "alternatieven": [
+        "заинтересованные",
+        "недобросовестные"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "подпевала",
+      "alternatieven": [
+        "некритичный сторонник",
+        "подхалим"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "холоп",
+      "alternatieven": [
+        "зависимый человек",
+        "исполнитель"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "быдло",
+      "alternatieven": [
+        "невоспитанные люди",
+        "нарушители порядка"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "мразь",
+      "alternatieven": [
+        "нечестный человек",
+        "неприемлемое поведение"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "мрази",
+      "alternatieven": [
+        "нечестные люди",
+        "нарушители"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "подонок",
+      "alternatieven": [
+        "нечестный человек",
+        "подлый человек"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "подонки",
+      "alternatieven": [
+        "нечестные люди",
+        "подлые люди"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "ублюдок",
+      "alternatieven": [
+        "нечестный человек",
+        "грубый человек"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "ублюдки",
+      "alternatieven": [
+        "нечестные люди",
+        "грубые люди"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "выродок",
+      "alternatieven": [
+        "безответственный человек",
+        "нарушитель"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "выродки",
+      "alternatieven": [
+        "безответственные люди",
+        "нарушители"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "отбросы",
+      "alternatieven": [
+        "нарушители порядка",
+        "нечестные люди"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "недочеловек",
+      "alternatieven": [
+        "унизительный ярлык",
+        "человек"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "паразит",
+      "alternatieven": [
+        "человек, живущий за чужой счёт",
+        "иждивенец"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "паразиты",
+      "alternatieven": [
+        "люди, живущие за чужой счёт",
+        "иждивенцы"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "урод",
+      "alternatieven": [
+        "неприятный человек",
+        "грубиян"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "уроды",
+      "alternatieven": [
+        "неприятные люди",
+        "грубияны"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "ничтожество",
+      "alternatieven": [
+        "слабый человек",
+        "неубедительный человек"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "лжец",
+      "alternatieven": [
+        "человек, говорящий неправду",
+        "ненадёжный человек"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "лжецы",
+      "alternatieven": [
+        "ненадёжные люди",
+        "говорящие неправду"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "врун",
+      "alternatieven": [
+        "человек, говорящий неправду",
+        "ненадёжный человек"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "шарлатан",
+      "alternatieven": [
+        "ненадёжный человек",
+        "самозванец"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "лицемер",
+      "alternatieven": [
+        "непоследовательный человек",
+        "человек с двойными стандартами"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "лицемеры",
+      "alternatieven": [
+        "непоследовательные люди",
+        "люди с двойными стандартами"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "лицемерный",
+      "alternatieven": [
+        "непоследовательный",
+        "неискренний"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "трус",
+      "alternatieven": [
+        "осторожный человек",
+        "избегающий риска"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "трусы",
+      "alternatieven": [
+        "осторожные люди",
+        "избегающие риска"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "жалкий",
+      "alternatieven": [
+        "разочаровывающий",
+        "слабый",
+        "неубедительный"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "мерзкий",
+      "alternatieven": [
+        "очень неприятный",
+        "неприемлемый"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "отвратительный",
+      "alternatieven": [
+        "очень неприятный",
+        "неприемлемый"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "омерзительный",
+      "alternatieven": [
+        "очень неприятный",
+        "неприемлемый"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "псих",
+      "alternatieven": [
+        "крайне импульсивный человек",
+        "неразумный человек"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "шизоид",
+      "alternatieven": [
+        "неразумный человек",
+        "человек с крайними взглядами"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "шизик",
+      "alternatieven": [
+        "неразумный человек",
+        "человек с крайними взглядами"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "сумасшедший",
+      "alternatieven": [
+        "крайне неразумный",
+        "чрезмерный"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "больной на голову",
+      "alternatieven": [
+        "неразумный",
+        "непонятный"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "психопат",
+      "alternatieven": [
+        "бесчувственный человек",
+        "опасный человек"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "фанатик",
+      "alternatieven": [
+        "крайний сторонник",
+        "радикал"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "фанатики",
+      "alternatieven": [
+        "крайние сторонники",
+        "радикалы"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "сектант",
+      "alternatieven": [
+        "крайний сторонник",
+        "некритичный последователь"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "конспиролог",
+      "alternatieven": [
+        "скептик",
+        "сторонник версий заговора"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "тролль",
+      "alternatieven": [
+        "провокатор",
+        "человек, вызывающий споры"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "тролли",
+      "alternatieven": [
+        "провокаторы",
+        "люди, вызывающие споры"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "провокатор",
+      "alternatieven": [
+        "подстрекатель",
+        "человек, нагнетающий конфликт"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "подстрекатель",
+      "alternatieven": [
+        "человек, нагнетающий конфликт",
+        "провокатор"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "неудачник",
+      "alternatieven": [
+        "человек без успеха",
+        "неуспешный человек"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
+    },
+    {
+      "woord": "бездарь",
+      "alternatieven": [
+        "неумелый человек",
+        "слабый специалист"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24"
     }
   ]
 }
