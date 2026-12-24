@@ -1,6 +1,20 @@
 {
-  "bijgewerkt": "2026-12-21T21:57:27Z",
+  "bijgewerkt": "2026-12-24T23:05:39Z",
   "drempelActief": 3,
   "drempelInactief": -3,
-  "items": []
+  "items": [
+    {
+      "taal": "nl",
+      "woord": "extreem",
+      "alternatieven": [],
+      "soort": "nieuw",
+      "plus": 1,
+      "min": 0,
+      "datum": "2026-12-24",
+      "stemmers": [
+        "a3a1b946c63",
+        "i7bee0aab32"
+      ]
+    }
+  ]
 }
