@@ -1,7 +1,7 @@
 {
   "taal": "nl",
   "maxActief": 1000,
-  "bijgewerkt": "2026-12-24T23:07:40Z",
+  "bijgewerkt": "2026-12-24T23:08:00Z",
   "woorden": [
     {
       "woord": "kut",
@@ -2849,9 +2849,10 @@
         }
       ],
       "explosiefStemmers": [
-        "a3a1b946c63"
+        "a3a1b946c63",
+        "a60feb75083"
       ],
-      "explosief": 1
+      "explosief": 2
     },
     {
       "woord": "fascisten",
