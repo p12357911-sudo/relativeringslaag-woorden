@@ -1,7 +1,7 @@
 {
   "taal": "pt",
   "maxActief": 1000,
-  "bijgewerkt": "2026-12-24T20:00:00Z",
+  "bijgewerkt": "2026-12-24T20:37:27Z",
   "woorden": [
     {
       "woord": "porra",
@@ -13,7 +13,26 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "que pena",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "chato",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "complicado",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "caralho",
@@ -25,7 +44,26 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "nossa",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "que situação",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "muito",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "merda",
@@ -37,7 +75,26 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "que pena",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "ruim",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "complicado",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "bosta",
@@ -49,7 +106,26 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "fraco",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "insatisfatório",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "ruim",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "foda-se",
@@ -60,7 +136,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "não me importa",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "deixa para lá",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "fodase",
@@ -71,7 +161,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "não me importa",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "deixa para lá",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "foder",
@@ -82,7 +186,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "estragar",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "complicar",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "vai se foder",
@@ -93,7 +211,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "discordo totalmente",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "vamos parar por aqui",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "vai tomar no cu",
@@ -104,7 +236,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 5,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "discordo totalmente",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "vamos parar por aqui",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "vtnc",
@@ -115,7 +261,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "discordo totalmente",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "vamos parar por aqui",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "pau no cu",
@@ -126,7 +286,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "pessoa difícil",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "alguém injusto",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "pnc",
@@ -137,7 +311,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "pessoa difícil",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "alguém injusto",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "filho da puta",
@@ -148,7 +336,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 5,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "pessoa injusta",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "alguém desonesto",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "filha da puta",
@@ -159,7 +361,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 5,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "pessoa injusta",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "alguém desonesto",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "fdp",
@@ -170,7 +386,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "pessoa injusta",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "alguém desonesto",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "puta",
@@ -181,7 +411,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "pessoa",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "alguém",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "puto",
@@ -192,7 +436,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "muito irritado",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "chateado",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "arrombado",
@@ -203,7 +461,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 5,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "pessoa injusta",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "alguém indelicado",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "arrombada",
@@ -214,7 +486,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "pessoa injusta",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "alguém indelicado",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "cuzão",
@@ -225,7 +511,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "pessoa injusta",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "alguém indelicado",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "cuzao",
@@ -236,7 +536,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "pessoa injusta",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "alguém indelicado",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "babaca",
@@ -247,7 +561,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "pessoa pouco razoável",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "alguém indelicado",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "babacas",
@@ -258,7 +586,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "pessoas pouco razoáveis",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "gente indelicada",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "otário",
@@ -269,7 +611,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "ingênuo",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "pouco atento",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "otario",
@@ -280,7 +636,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "ingênuo",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "pouco atento",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "trouxa",
@@ -291,7 +661,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "ingênuo",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "desatento",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "desgraçado",
@@ -302,7 +686,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "pessoa injusta",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "alguém difícil",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "desgracado",
@@ -313,7 +711,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "pessoa injusta",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "alguém difícil",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "desgraçada",
@@ -324,7 +736,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "pessoa injusta",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "alguém difícil",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "desgraça",
@@ -335,7 +761,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "grande problema",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "situação lamentável",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "cretino",
@@ -346,7 +786,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "pessoa injusta",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "pouco razoável",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "cretina",
@@ -357,7 +811,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "pessoa injusta",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "pouco razoável",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "vagabundo",
@@ -368,7 +836,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "desinteressado",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "pouco comprometido",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "vagabunda",
@@ -379,7 +861,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "desinteressada",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "pouco comprometida",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "escroto",
@@ -390,7 +886,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "indelicado",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "pouco razoável",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "escrota",
@@ -401,7 +911,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "indelicada",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "pouco razoável",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "idiota",
@@ -413,7 +937,26 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "pouco refletido",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "precipitado",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "equivocado",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "idiotas",
@@ -424,7 +967,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "pessoas pouco refletidas",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "outros",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "imbecil",
@@ -435,7 +992,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "pouco refletido",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "precipitado",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "imbecis",
@@ -446,7 +1017,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "pessoas pouco refletidas",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "outros",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "retardado",
@@ -457,7 +1042,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 5,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "pouco refletido",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "ilógico",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "débil mental",
@@ -468,7 +1067,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "pouco refletido",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "ilógico",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "canalha",
@@ -479,7 +1092,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "pessoa desonesta",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "alguém injusto",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "canalhas",
@@ -490,7 +1117,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "pessoas desonestas",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "gente injusta",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "pilantra",
@@ -501,7 +1142,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "pessoa desonesta",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "alguém pouco confiável",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "safado",
@@ -512,7 +1167,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "pessoa desonesta",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "alguém pouco sério",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "safada",
@@ -523,7 +1192,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "pessoa desonesta",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "alguém pouco séria",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "ordinário",
@@ -534,7 +1217,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "pessoa desrespeitosa",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "alguém grosseiro",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "ordinaria",
@@ -545,7 +1242,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "pessoa desrespeitosa",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "alguém grosseira",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "piranha",
@@ -556,7 +1267,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "pessoa",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "alguém",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "vadia",
@@ -567,7 +1292,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "pessoa",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "alguém",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "cachorra",
@@ -578,7 +1317,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "pessoa difícil",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "alguém",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "corno",
@@ -589,7 +1342,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "pessoa",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "alguém",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "viado",
@@ -600,7 +1367,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "pessoa",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "alguém",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "bicha",
@@ -611,7 +1392,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "pessoa",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "alguém",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "boiola",
@@ -622,7 +1417,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "pessoa",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "alguém",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "cacete",
@@ -633,7 +1442,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "nossa",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "que situação",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "miserável",
@@ -644,7 +1467,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "pessoa injusta",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "alguém difícil",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "miseravel",
@@ -655,7 +1492,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "pessoa injusta",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "alguém difícil",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "nojento",
@@ -666,7 +1517,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "muito desagradável",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "inaceitável",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "nojenta",
@@ -677,7 +1542,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "muito desagradável",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "inaceitável",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "asqueroso",
@@ -688,7 +1567,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "muito desagradável",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "inaceitável",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "cala a boca",
@@ -699,7 +1592,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "por favor pare",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "deixe-me falar",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "cale a boca",
@@ -710,7 +1617,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "por favor pare",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "deixe-me falar",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "vai pro inferno",
@@ -721,7 +1642,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "isso é inaceitável",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "vamos parar por aqui",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "morra",
@@ -732,7 +1667,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 5,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "isso é inaceitável",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "discordo totalmente",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "puxa-saco",
@@ -743,7 +1692,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "adulador",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "pessoa muito submissa",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "lambe-botas",
@@ -754,7 +1717,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "adulador",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "pessoa muito submissa",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "palhaço",
@@ -765,7 +1742,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "pessoa pouco séria",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "alguém pouco credível",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "palhaços",
@@ -776,29 +1767,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
-    },
-    {
-      "woord": "bolsominion",
-      "alternatieven": [
-        "apoiador de Bolsonaro",
-        "eleitor conservador"
-      ],
-      "plus": 5,
-      "min": 0,
-      "status": "actief",
-      "laatstActief": "2026-12-24"
-    },
-    {
-      "woord": "bolsominions",
-      "alternatieven": [
-        "apoiadores de Bolsonaro",
-        "eleitores conservadores"
-      ],
-      "plus": 5,
-      "min": 0,
-      "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "pessoas pouco sérias",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "gente pouco credível",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "petralha",
@@ -809,7 +1792,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "apoiador do PT",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "eleitor de esquerda",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "petralhas",
@@ -820,7 +1817,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "apoiadores do PT",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "eleitores de esquerda",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "esquerdopata",
@@ -831,7 +1842,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "militante de esquerda",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "progressista",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "esquerdalha",
@@ -842,7 +1867,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "setores de esquerda",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "militantes de esquerda",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "direitopata",
@@ -853,7 +1892,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "militante de direita",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "conservador radical",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "comunazista",
@@ -864,7 +1917,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 5,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "extremista",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "autoritário",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "fascista",
@@ -875,7 +1942,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "autoritário",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "extremo",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "fascistas",
@@ -886,7 +1967,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "autoritários",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "extremistas",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "nazista",
@@ -897,7 +1992,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 5,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "extremista",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "autoritário",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "nazistas",
@@ -908,7 +2017,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 5,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "extremistas",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "autoritários",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "neonazista",
@@ -919,7 +2042,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 5,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "extremista de direita",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "extremista",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "lacrador",
@@ -930,7 +2067,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "ativista",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "militante online",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "lacradora",
@@ -941,7 +2092,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "ativista",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "militante online",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "lacração",
@@ -952,7 +2117,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "militância online",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "ativismo",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "mimizento",
@@ -963,7 +2142,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "pessoa muito sensível",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "crítico insistente",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "isentão",
@@ -974,7 +2167,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "pessoa neutra",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "crítico de ambos os lados",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "isentao",
@@ -985,7 +2192,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "pessoa neutra",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "crítico de ambos os lados",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "negacionista",
@@ -996,7 +2217,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "cético",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "crítico do consenso",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "negacionistas",
@@ -1007,7 +2242,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "céticos",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "críticos do consenso",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "terraplanista",
@@ -1018,7 +2267,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "cético extremo",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "pessoa com ideias infundadas",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "conspiracionista",
@@ -1029,7 +2292,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "cético",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "pessoa desconfiada",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "golpista",
@@ -1040,7 +2317,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "opositor radical",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "alguém contra as instituições",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "golpistas",
@@ -1051,7 +2342,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "opositores radicais",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "críticos das instituições",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "traidor",
@@ -1062,7 +2367,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "pessoa desleal",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "opositor",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "traidores",
@@ -1073,7 +2392,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "pessoas desleais",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "opositores",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "parasita",
@@ -1084,7 +2417,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "aproveitador",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "pessoa que abusa",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "parasitas",
@@ -1095,7 +2442,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "aproveitadores",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "pessoas que abusam",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "escória",
@@ -1106,7 +2467,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "pessoas incivis",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "maus atores",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "escoria",
@@ -1117,7 +2492,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "pessoas incivis",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "maus atores",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "verme",
@@ -1128,7 +2517,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "pessoa desonesta",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "alguém desprezível",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "vermes",
@@ -1139,7 +2542,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "pessoas desonestas",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "maus atores",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "lixo humano",
@@ -1150,7 +2567,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "comportamento inaceitável",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "pessoas",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "ralé",
@@ -1161,7 +2592,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "pessoas incivis",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "arruaceiros",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "subumano",
@@ -1172,7 +2617,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "termo degradante",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "inaceitável",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "degenerado",
@@ -1183,7 +2642,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "irresponsável",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "inaceitável",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "fanático",
@@ -1194,7 +2667,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "apoiador extremo",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "militante radical",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "fanatico",
@@ -1205,7 +2692,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "apoiador extremo",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "militante radical",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "fanáticos",
@@ -1216,7 +2717,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "apoiadores extremos",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "militantes radicais",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "alienado",
@@ -1227,7 +2742,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "pouco informado",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "muito influenciado",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "alienados",
@@ -1238,7 +2767,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "pouco informados",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "muito influenciados",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "bitolado",
@@ -1249,7 +2792,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "rígido",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "pouco aberto ao diálogo",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "lavagem cerebral",
@@ -1260,7 +2817,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "forte influência",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "visão unilateral",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "doutrinado",
@@ -1271,7 +2842,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "muito influenciado",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "pouco crítico",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "propagandista",
@@ -1282,7 +2867,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "comunicador parcial",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "porta-voz partidário",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "mentiroso",
@@ -1293,7 +2892,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "pessoa que diz inverdades",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "pouco confiável",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "mentirosa",
@@ -1304,7 +2917,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "pessoa que diz inverdades",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "pouco confiável",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "mentirosos",
@@ -1315,7 +2942,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "pessoas pouco confiáveis",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "gente inexata",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "estelionatário",
@@ -1326,7 +2967,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "pessoa desonesta",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "fraudador",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "charlatão",
@@ -1337,7 +2992,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "pessoa pouco credível",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "impostor",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "farsante",
@@ -1348,7 +3017,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "pessoa pouco sincera",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "impostor",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "hipócrita",
@@ -1359,7 +3042,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "incoerente",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "com dois pesos e duas medidas",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "hipocrita",
@@ -1370,7 +3067,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "incoerente",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "com dois pesos e duas medidas",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "hipócritas",
@@ -1381,7 +3092,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "pessoas incoerentes",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "com dois pesos",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "covarde",
@@ -1392,7 +3117,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "pessoa cautelosa",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "alguém que evita conflito",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "covardes",
@@ -1403,7 +3142,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "pessoas cautelosas",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "quem evita conflito",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "patético",
@@ -1415,7 +3168,26 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "decepcionante",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "fraco",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "pouco convincente",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "patetico",
@@ -1427,7 +3199,26 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "decepcionante",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "fraco",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "pouco convincente",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "patética",
@@ -1439,7 +3230,26 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "decepcionante",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "fraca",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "pouco convincente",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "demente",
@@ -1451,7 +3261,26 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "irracional",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "extremo",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "incompreensível",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "psicopata",
@@ -1462,7 +3291,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "pessoa sem empatia",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "indivíduo perigoso",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "desequilibrado",
@@ -1474,7 +3317,26 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "exagerado",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "irracional",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "extremo",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "feminazi",
@@ -1485,7 +3347,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 5,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "ativista feminista",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "feminista radical",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "macho escroto",
@@ -1496,7 +3372,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "comportamento machista",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "pessoa desrespeitosa",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "troll",
@@ -1507,7 +3397,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "provocador",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "alguém que busca reações",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "trolls",
@@ -1518,7 +3422,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "provocadores",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "quem busca reações",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "perdedor",
@@ -1529,7 +3447,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "pessoa sem sucesso",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "quem falha",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "fracassado",
@@ -1540,7 +3472,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "pessoa sem sucesso",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "alguém que falhou",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "hipocrisia",
@@ -1551,7 +3497,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "incoerência",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "dois pesos e duas medidas",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "fakenews",
@@ -1562,7 +3522,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "informação incorreta",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "boato",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "fodido",
@@ -1574,7 +3548,26 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "em apuros",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "complicado",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "ruim",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "fodida",
@@ -1586,7 +3579,26 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "em apuros",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "complicada",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "ruim",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "filhadaputa",
@@ -1597,7 +3609,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "pessoa injusta",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "alguém desonesto",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "merdinha",
@@ -1608,7 +3634,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "pessoa difícil",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "algo ruim",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "bostinha",
@@ -1619,7 +3659,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "algo fraco",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "pessoa difícil",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "cuzona",
@@ -1630,7 +3684,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "pessoa injusta",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "alguém indelicado",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "palhaçada",
@@ -1641,7 +3709,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "falta de seriedade",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "situação absurda",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "baboseira",
@@ -1652,7 +3734,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "equívoco",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "argumento fraco",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "safadeza",
@@ -1663,7 +3759,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "desonestidade",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "falta de ética",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "canalhice",
@@ -1674,7 +3784,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "desonestidade",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "atitude injusta",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "vigarista",
@@ -1685,7 +3809,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "pessoa desonesta",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "fraudador",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "caloteiro",
@@ -1696,18 +3834,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
-    },
-    {
-      "woord": "bolsopetista",
-      "alternatieven": [
-        "eleitor polarizado",
-        "militante"
-      ],
-      "plus": 5,
-      "min": 0,
-      "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "pessoa inadimplente",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "pouco confiável",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "fascistinha",
@@ -1718,7 +3859,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "pessoa autoritária",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "intolerante",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "comunisteen",
@@ -1729,7 +3884,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "jovem de esquerda",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "militante",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "gado demais",
@@ -1740,7 +3909,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "seguidor muito acrítico",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "apoiador fiel",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "militonto",
@@ -1751,7 +3934,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "militante exagerado",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "ativista",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "engana-trouxa",
@@ -1762,7 +3959,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "proposta enganosa",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "armadilha",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "picareta",
@@ -1773,7 +3984,189 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "pessoa desonesta",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "pouco séria",
+          "plus": 3,
+          "min": 0
+        }
+      ]
+    },
+    {
+      "woord": "fuck",
+      "alternatieven": [
+        "chato",
+        "frustrante",
+        "desagradável"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "chato",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "frustrante",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "desagradável",
+          "plus": 3,
+          "min": 0
+        }
+      ]
+    },
+    {
+      "woord": "fucking",
+      "alternatieven": [
+        "muito",
+        "extremamente",
+        "bastante"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "muito",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "extremamente",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "bastante",
+          "plus": 3,
+          "min": 0
+        }
+      ]
+    },
+    {
+      "woord": "fuck you",
+      "alternatieven": [
+        "prefiro encerrar aqui",
+        "já deu"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 5,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "prefiro encerrar aqui",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "já deu",
+          "plus": 3,
+          "min": 0
+        }
+      ]
+    },
+    {
+      "woord": "fuck off",
+      "alternatieven": [
+        "deixa para lá",
+        "vou encerrar esta conversa"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 5,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "deixa para lá",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "vou encerrar esta conversa",
+          "plus": 3,
+          "min": 0
+        }
+      ]
+    },
+    {
+      "woord": "bitch",
+      "alternatieven": [
+        "pessoa desagradável",
+        "pessoa injusta"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "pessoa desagradável",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "pessoa injusta",
+          "plus": 3,
+          "min": 0
+        }
+      ]
+    },
+    {
+      "woord": "bullshit",
+      "alternatieven": [
+        "sem sentido",
+        "pouco convincente",
+        "incorreto"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "sem sentido",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "pouco convincente",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "incorreto",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     }
   ]
 }

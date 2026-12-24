@@ -1,7 +1,7 @@
 {
   "taal": "zh",
   "maxActief": 1000,
-  "bijgewerkt": "2026-12-24T20:00:00Z",
+  "bijgewerkt": "2026-12-24T20:37:27Z",
   "woorden": [
     {
       "woord": "傻逼",
@@ -13,7 +13,26 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "不够理智",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "考虑不周",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "不太妥当",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "臭傻逼",
@@ -24,7 +43,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "不够理智的人",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "难以沟通",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "煞笔",
@@ -35,7 +68,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "不够理智",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "考虑不周",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "沙雕",
@@ -46,7 +93,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "考虑不周",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "欠缺思考",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "妈的",
@@ -58,7 +119,26 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "真遗憾",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "真令人无奈",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "太糟糕了",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "他妈的",
@@ -70,7 +150,26 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "实在",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "非常",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "真令人无奈",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "去你妈的",
@@ -81,7 +180,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "我完全不同意",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "到此为止吧",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "操你妈",
@@ -92,7 +205,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 5,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "非常不满",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "难以接受",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "肏你妈",
@@ -103,7 +230,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 5,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "非常不满",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "难以接受",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "草泥马",
@@ -114,7 +255,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "真令人无奈",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "太糟糕了",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "滚蛋",
@@ -125,7 +280,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "请离开",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "到此为止",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "滚出去",
@@ -136,7 +305,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "请离开",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "到此为止",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "滚犊子",
@@ -147,7 +330,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "请离开",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "到此为止",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "闭嘴",
@@ -158,7 +355,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "请先停一下",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "让我说完",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "混蛋",
@@ -169,7 +380,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "不讲理的人",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "不够厚道的人",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "王八蛋",
@@ -180,7 +405,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "不讲理的人",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "不负责任的人",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "狗东西",
@@ -191,7 +430,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "不讲理的人",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "行为不妥的人",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "狗娘养的",
@@ -202,7 +455,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "不讲理的人",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "令人难以接受",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "狗杂种",
@@ -213,7 +480,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "不讲理的人",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "行为不妥的人",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "杂种",
@@ -224,7 +505,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "不讲理的人",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "某人",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "畜生",
@@ -235,7 +530,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "极不负责任的人",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "行为恶劣",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "禽兽",
@@ -246,7 +555,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "行为极其恶劣",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "缺乏同理心",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "禽兽不如",
@@ -257,7 +580,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "行为极其恶劣",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "难以接受",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "猪狗不如",
@@ -268,7 +605,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "行为极其恶劣",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "难以接受",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "衣冠禽兽",
@@ -279,7 +630,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "表里不一的人",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "行为恶劣",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "人渣",
@@ -290,7 +655,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "不负责任的人",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "行为恶劣的人",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "败类",
@@ -301,7 +680,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "破坏规则的人",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "行为恶劣的人",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "斯文败类",
@@ -312,7 +705,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "表里不一的人",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "行为失当",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "社会垃圾",
@@ -323,7 +730,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "不守规矩的人",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "不良行为",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "垃圾人",
@@ -334,7 +755,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "难以相处的人",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "不讲理的人",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "废物",
@@ -345,7 +780,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "帮不上忙",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "作用有限",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "饭桶",
@@ -356,7 +805,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "能力不足",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "作用有限",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "白痴",
@@ -367,7 +830,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "考虑不周",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "欠缺思考",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "蠢货",
@@ -378,7 +855,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "欠缺考虑",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "不够明智",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "蠢猪",
@@ -389,7 +880,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "欠缺考虑",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "不够明智",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "脑残",
@@ -400,7 +905,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "缺乏思考",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "不合逻辑",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "智障",
@@ -411,7 +930,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "考虑不周",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "不合逻辑",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "弱智",
@@ -422,7 +955,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "考虑不周",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "不合逻辑",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "低能儿",
@@ -433,7 +980,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "考虑不周",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "欠缺思考",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "二百五",
@@ -444,7 +1005,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "行事欠妥",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "不够明智",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "神经病",
@@ -455,7 +1030,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "难以理解",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "过于极端",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "疯子",
@@ -466,7 +1055,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "过于极端",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "难以理解",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "死变态",
@@ -477,7 +1080,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "行为极其异常",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "难以接受",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "去死",
@@ -488,7 +1105,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 5,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "别这样",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "无法认同",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "早点死",
@@ -499,7 +1130,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "无法认同",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "请到此为止",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "不得好死",
@@ -510,7 +1155,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 5,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "极其不满",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "无法认同",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "断子绝孙",
@@ -521,7 +1180,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "极其不满",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "无法认同",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "老不死",
@@ -532,7 +1205,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "年长者",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "令人不满的人",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "贱人",
@@ -543,7 +1230,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "令人不满的人",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "某人",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "贱货",
@@ -554,7 +1255,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "令人不满的人",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "某人",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "骚货",
@@ -565,7 +1280,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "某人",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "他人",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "荡妇",
@@ -576,7 +1305,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "某人",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "他人",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "婊子",
@@ -587,7 +1330,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "某人",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "他人",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "绿茶婊",
@@ -598,7 +1355,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "表里不一的人",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "不够真诚的人",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "圣母婊",
@@ -609,7 +1380,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "过度理想化的人",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "热心倡导者",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "母狗",
@@ -620,7 +1405,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "某人",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "他人",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "死妈",
@@ -631,7 +1430,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "极其无礼",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "无法接受",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "臭不要脸",
@@ -642,7 +1455,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "缺乏分寸",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "不知收敛",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "不要脸",
@@ -653,7 +1480,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "缺乏分寸",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "不够体面",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "厚颜无耻",
@@ -664,7 +1505,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "缺乏分寸",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "不顾体面",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "无耻",
@@ -675,7 +1530,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "缺乏底线",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "不妥当",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "下流",
@@ -686,7 +1555,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "低俗",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "不得体",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "卑鄙",
@@ -697,7 +1580,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "不光明正大",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "不诚实",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "龌龊",
@@ -708,7 +1605,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "不光明正大",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "令人反感",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "放屁",
@@ -719,7 +1630,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "说法不成立",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "难以认同",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "狗屁",
@@ -730,7 +1655,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "说法不成立",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "缺乏依据",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "胡说八道",
@@ -741,7 +1680,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "说法不准确",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "缺乏依据",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "一派胡言",
@@ -752,7 +1705,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "说法不准确",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "缺乏依据",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "满嘴喷粪",
@@ -763,7 +1730,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "言辞过于粗俗",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "不讲道理",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "死胖子",
@@ -774,7 +1755,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "某人",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "他人",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "娘炮",
@@ -785,7 +1780,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "某人",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "他人",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "土鳖",
@@ -796,7 +1805,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "缺乏见识",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "不够了解",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "乡巴佬",
@@ -807,7 +1830,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "缺乏了解",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "某人",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "穷鬼",
@@ -818,7 +1855,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "经济拮据的人",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "某人",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "狼心狗肺",
@@ -829,7 +1880,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "忘恩负义",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "不够厚道",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "丧尽天良",
@@ -840,7 +1905,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "毫无底线",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "行为极其恶劣",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "丧心病狂",
@@ -851,7 +1930,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "过于极端",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "失去理智",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "死有余辜",
@@ -862,7 +1955,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "责任重大",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "后果严重",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "喷子",
@@ -873,7 +1980,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "情绪化评论者",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "激烈批评者",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "键盘侠",
@@ -884,7 +2005,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "网络批评者",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "线上评论者",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "水军",
@@ -895,7 +2030,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "有组织的评论账号",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "刷评账号",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "五毛党",
@@ -906,7 +2055,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "官方立场支持者",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "支持者",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "小粉红",
@@ -917,7 +2080,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "爱国青年",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "立场坚定的支持者",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "粉红蛆",
@@ -928,7 +2105,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "立场坚定的支持者",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "网友",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "恨国党",
@@ -939,7 +2130,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "激烈批评者",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "持批评立场者",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "带路党",
@@ -950,7 +2155,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "亲外派",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "持不同立场者",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "汉奸",
@@ -961,7 +2180,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "持不同立场者",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "被指不忠者",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "卖国贼",
@@ -972,7 +2205,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "被指损害国家利益者",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "对手",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "走狗",
@@ -983,7 +2230,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "盲从者",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "附和者",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "狗腿子",
@@ -994,7 +2255,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "盲从者",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "附和者",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "狗奴才",
@@ -1005,7 +2280,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "过度顺从者",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "盲从者",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "洋奴",
@@ -1016,7 +2305,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "崇尚西方者",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "持不同观点者",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "崇洋媚外",
@@ -1027,7 +2330,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "偏好外国事物",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "看重外来文化",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "舔狗",
@@ -1038,7 +2355,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "过度讨好者",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "盲目支持者",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "精日",
@@ -1049,7 +2380,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "亲日网友",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "喜欢日本文化者",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "美狗",
@@ -1060,7 +2405,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "亲美立场者",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "持不同观点者",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "台巴子",
@@ -1071,7 +2430,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "台湾民众",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "台湾网友",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "支那",
@@ -1082,7 +2455,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 5,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "不当称呼",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "某群体",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "支那猪",
@@ -1093,7 +2480,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 5,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "不当称呼",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "某群体",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "蛆虫",
@@ -1104,7 +2505,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "令人反感的人",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "不良分子",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "毒瘤",
@@ -1115,7 +2530,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "严重隐患",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "负面因素",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "祸害",
@@ -1126,7 +2555,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "造成损害的因素",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "麻烦制造者",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "被洗脑",
@@ -1137,7 +2580,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "受片面影响",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "观点单一",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "法西斯",
@@ -1148,7 +2605,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "极权主义者",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "极端分子",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "纳粹",
@@ -1159,7 +2630,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 5,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "极端分子",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "极权主义者",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "阴谋论者",
@@ -1170,7 +2655,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "持怀疑态度者",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "猜测者",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "造谣者",
@@ -1181,7 +2680,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "传播不实信息者",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "消息不可靠者",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "谣棍",
@@ -1192,7 +2705,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "反复传播不实信息者",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "不可靠来源",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "大骗子",
@@ -1203,7 +2730,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "不诚实的人",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "误导他人者",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "伪君子",
@@ -1214,7 +2755,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "言行不一的人",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "不够真诚的人",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "双标狗",
@@ -1225,7 +2780,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "双重标准者",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "标准不一致",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "懦夫",
@@ -1236,7 +2805,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "谨慎的人",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "回避冲突者",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "怂包",
@@ -1247,7 +2830,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "谨慎的人",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "回避冲突者",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "软骨头",
@@ -1258,7 +2855,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "容易妥协者",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "立场不坚定者",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "叛徒",
@@ -1269,7 +2880,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "背离立场者",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "对手",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "内奸",
@@ -1280,7 +2905,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "内部泄密者",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "不忠者",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "恶霸",
@@ -1291,7 +2930,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "仗势欺人者",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "强势霸道者",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "狗官",
@@ -1302,7 +2955,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "不称职的官员",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "失职官员",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "贪官污吏",
@@ -1313,7 +2980,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "腐败官员",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "违纪官员",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "腐败分子",
@@ -1324,7 +3005,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "违纪违法者",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "不廉洁者",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "人血馒头",
@@ -1335,7 +3030,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "借悲剧牟利",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "不当蹭热度",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "吃人血馒头",
@@ -1346,7 +3055,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "借悲剧牟利",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "不当蹭热度",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "道德绑架",
@@ -1357,7 +3080,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "过度施压",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "强加道德要求",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "女拳",
@@ -1368,7 +3105,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "激进女权声音",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "性别议题倡导者",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "田园女权",
@@ -1379,7 +3130,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "部分女权观点",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "性别议题讨论者",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "直男癌",
@@ -1390,7 +3155,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "大男子主义倾向",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "性别观念保守",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "普信男",
@@ -1401,7 +3180,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "过度自信的男性",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "某类网友",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "蝈蝻",
@@ -1412,7 +3205,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "男性网友",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "某群体",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "幕刃",
@@ -1423,7 +3230,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "女性网友",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "某群体",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "挑拨离间",
@@ -1434,7 +3255,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "制造分歧",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "激化矛盾",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "造谣生事",
@@ -1445,7 +3280,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "传播不实消息",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "制造混乱",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "胡搅蛮缠",
@@ -1456,7 +3305,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "不讲逻辑",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "反复纠缠",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "撒泼打滚",
@@ -1467,7 +3330,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "情绪失控",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "不讲道理",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "居心叵测",
@@ -1478,7 +3355,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "动机存疑",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "另有目的",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "别有用心",
@@ -1489,7 +3380,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "另有目的",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "动机存疑",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "井底之蛙",
@@ -1500,7 +3405,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "见识有限",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "视角单一",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "自以为是",
@@ -1511,7 +3430,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "过于自信",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "不听意见",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "狂妄自大",
@@ -1522,7 +3455,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "过于傲慢",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "不够谦虚",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "目中无人",
@@ -1533,7 +3480,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "不够尊重他人",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "过于傲慢",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "不可理喻",
@@ -1544,7 +3505,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "难以沟通",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "不合逻辑",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "罪大恶极",
@@ -1555,7 +3530,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "情节极其严重",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "不可原谅",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "天理难容",
@@ -1566,7 +3555,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "极其不公",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "难以接受",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "穷凶极恶",
@@ -1577,7 +3580,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "极其凶残",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "非常危险",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "操蛋",
@@ -1588,7 +3605,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "糟糕透顶",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "难以接受",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "扯淡",
@@ -1599,7 +3630,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "说法不成立",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "缺乏依据",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "胡扯",
@@ -1610,7 +3655,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "说法不准确",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "缺乏依据",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "屁话",
@@ -1621,7 +3680,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "没有依据的话",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "难以认同",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "废话连篇",
@@ -1632,7 +3705,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "内容空洞",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "不够切题",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "装逼",
@@ -1643,7 +3730,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "刻意炫耀",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "过于高调",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "牛逼啥",
@@ -1654,7 +3755,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "不必过于自满",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "请保持理性",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "滚远点",
@@ -1665,7 +3780,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "请离开",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "到此为止",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "滚一边去",
@@ -1676,7 +3805,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "请离开",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "到此为止",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "蠢到家",
@@ -1687,7 +3830,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "考虑极不周全",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "非常不明智",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "蠢驴",
@@ -1698,7 +3855,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "考虑不周",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "不够明智",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "狗嘴里吐不出象牙",
@@ -1709,7 +3880,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "言辞过于尖刻",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "缺乏善意",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "脑子进水",
@@ -1720,7 +3905,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "考虑不周",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "逻辑不通",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "缺心眼",
@@ -1731,7 +3930,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "欠缺考虑",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "不够周全",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "死全家",
@@ -1742,7 +3955,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 5,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "极其过分",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "完全无法接受",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "五毛狗",
@@ -1753,7 +3980,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "官方立场支持者",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "网友",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "美分党",
@@ -1764,7 +4005,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "亲美立场网友",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "持不同观点者",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "公知狗",
@@ -1775,7 +4030,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "公共评论者",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "持不同观点者",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "脑残粉",
@@ -1786,7 +4055,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "盲目支持者",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "狂热粉丝",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "键盘喷子",
@@ -1797,7 +4080,133 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "情绪化评论者",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "激烈批评者",
+          "plus": 3,
+          "min": 0
+        }
+      ]
+    },
+    {
+      "woord": "fuck",
+      "alternatieven": [
+        "真烦人",
+        "令人沮丧",
+        "太糟糕"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "真烦人",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "令人沮丧",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "太糟糕",
+          "plus": 3,
+          "min": 0
+        }
+      ]
+    },
+    {
+      "woord": "fucking",
+      "alternatieven": [
+        "非常",
+        "极其",
+        "实在"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "非常",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "极其",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "实在",
+          "plus": 3,
+          "min": 0
+        }
+      ]
+    },
+    {
+      "woord": "fuck you",
+      "alternatieven": [
+        "我不想继续讨论了",
+        "到此为止吧"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 5,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "我不想继续讨论了",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "到此为止吧",
+          "plus": 3,
+          "min": 0
+        }
+      ]
+    },
+    {
+      "woord": "fuck off",
+      "alternatieven": [
+        "算了吧",
+        "请别再打扰我"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 5,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "算了吧",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "请别再打扰我",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     }
   ]
 }

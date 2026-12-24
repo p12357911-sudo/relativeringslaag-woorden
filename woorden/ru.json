@@ -1,7 +1,7 @@
 {
   "taal": "ru",
   "maxActief": 1000,
-  "bijgewerkt": "2026-12-24T20:00:00Z",
+  "bijgewerkt": "2026-12-24T20:37:27Z",
   "woorden": [
     {
       "woord": "блять",
@@ -13,7 +13,26 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 5,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "досадно",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "неприятно",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "жаль",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "блядь",
@@ -25,7 +44,26 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 5,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "досадно",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "неприятно",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "жаль",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "блядина",
@@ -36,7 +74,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 5,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "неприятный человек",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "грубый человек",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "блядство",
@@ -47,7 +99,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 5,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "беспорядок",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "неприемлемая ситуация",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "сука",
@@ -58,7 +124,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "неприятный человек",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "невежливо",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "сучка",
@@ -69,7 +149,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "неприятный человек",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "невежливо",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "сучара",
@@ -80,7 +174,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "неприятный человек",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "грубый человек",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "сукин сын",
@@ -91,7 +199,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "нечестный человек",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "грубый человек",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "пиздец",
@@ -103,7 +225,26 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 5,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "очень сложно",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "серьёзная проблема",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "неприятно",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "пизда",
@@ -114,7 +255,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 5,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "плохая ситуация",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "неприятно",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "пиздабол",
@@ -125,7 +280,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 5,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "человек, говорящий неправду",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "болтун",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "пиздеть",
@@ -136,7 +305,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 5,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "говорить неправду",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "преувеличивать",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "пиздюк",
@@ -147,7 +330,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 5,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "невоспитанный человек",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "грубиян",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "пиздатый",
@@ -158,7 +355,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 5,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "очень хороший",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "сильный",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "хуй",
@@ -169,7 +380,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 5,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "ничего",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "неприятно",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "хуйня",
@@ -181,7 +406,26 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 5,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "ерунда",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "сомнительно",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "неубедительно",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "хуесос",
@@ -192,7 +436,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 5,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "неприятный человек",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "грубый человек",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "хуёвый",
@@ -204,7 +462,26 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "плохой",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "неудачный",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "слабый",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "хуевый",
@@ -216,7 +493,26 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 5,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "плохой",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "неудачный",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "слабый",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "охуел",
@@ -227,7 +523,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 5,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "перешёл границы",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "слишком резко",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "ахуел",
@@ -238,7 +548,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 5,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "перешёл границы",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "слишком резко",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "нахуй",
@@ -249,7 +573,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 5,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "не нужно",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "хватит",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "похуй",
@@ -260,7 +598,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 5,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "безразлично",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "не имеет значения",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "пошел нахуй",
@@ -271,7 +623,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 5,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "я не согласен",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "давайте остановимся",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "пошёл нахуй",
@@ -282,7 +648,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 5,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "я не согласен",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "давайте остановимся",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "иди нахуй",
@@ -293,7 +673,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 5,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "я не согласен",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "давайте остановимся",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "пнх",
@@ -304,7 +698,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "я не согласен",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "давайте остановимся",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "ебать",
@@ -316,7 +724,26 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 5,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "удивительно",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "сильно",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "очень",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "ёбаный",
@@ -327,7 +754,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 5,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "очень неприятный",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "крайне плохой",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "ебаный",
@@ -338,7 +779,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 5,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "очень неприятный",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "крайне плохой",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "еблан",
@@ -349,7 +804,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "неразумный человек",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "грубый человек",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "ебланы",
@@ -360,7 +829,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "неразумные люди",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "другие",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "долбоеб",
@@ -371,7 +854,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "непродуманный поступок",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "неразумный человек",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "долбоёб",
@@ -382,7 +879,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "непродуманный поступок",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "неразумный человек",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "долбоёбы",
@@ -393,7 +904,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "неразумные люди",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "другие",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "уебок",
@@ -404,7 +929,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "неприятный человек",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "грубый человек",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "уёбок",
@@ -415,7 +954,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "неприятный человек",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "грубый человек",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "уебан",
@@ -426,7 +979,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 5,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "неприятный человек",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "грубый человек",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "заебал",
@@ -437,7 +1004,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "очень утомил",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "надоел",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "заебало",
@@ -448,7 +1029,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "очень утомило",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "надоело",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "мудак",
@@ -459,7 +1054,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "неразумный человек",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "грубый человек",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "мудаки",
@@ -470,7 +1079,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "неразумные люди",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "грубые люди",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "мудила",
@@ -481,7 +1104,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "неразумный человек",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "грубый человек",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "гандон",
@@ -492,7 +1129,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "нечестный человек",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "грубый человек",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "гондон",
@@ -503,7 +1154,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "нечестный человек",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "грубый человек",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "пидор",
@@ -514,7 +1179,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 5,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "человек",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "кто-то",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "пидорас",
@@ -525,7 +1204,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 5,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "человек",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "кто-то",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "пидорасы",
@@ -536,7 +1229,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 5,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "люди",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "другие",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "педик",
@@ -547,7 +1254,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "человек",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "кто-то",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "шлюха",
@@ -558,7 +1279,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "человек",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "кто-то",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "шалава",
@@ -569,7 +1304,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "человек",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "кто-то",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "дебил",
@@ -580,7 +1329,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "непродуманно",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "неудачно",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "дебилы",
@@ -591,7 +1354,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "недальновидные люди",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "другие",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "идиот",
@@ -602,7 +1379,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "недальновидно",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "непродуманно",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "идиоты",
@@ -613,7 +1404,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "недальновидные люди",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "другие",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "кретин",
@@ -624,7 +1429,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "недальновидно",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "непродуманно",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "имбецил",
@@ -635,7 +1454,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "недальновидно",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "непродуманно",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "придурок",
@@ -646,7 +1479,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "неосмотрительный человек",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "неудачно",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "тупица",
@@ -657,7 +1504,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "недальновидный человек",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "непродуманно",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "тупорылый",
@@ -668,7 +1529,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "непродуманный",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "нелогичный",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "даун",
@@ -679,7 +1554,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "непродуманно",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "человек",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "отсталый",
@@ -690,7 +1579,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "устаревший",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "непродуманный",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "херня",
@@ -702,7 +1605,26 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "сомнительно",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "слабый аргумент",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "неубедительно",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "дерьмо",
@@ -713,7 +1635,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "плохой результат",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "неудовлетворительно",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "говно",
@@ -724,7 +1660,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "плохой результат",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "неудовлетворительно",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "говнюк",
@@ -735,7 +1685,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "неприятный человек",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "нечестный человек",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "жополиз",
@@ -746,7 +1710,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "подхалим",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "чрезмерно угодливый человек",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "подстилка",
@@ -757,7 +1735,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "зависимый человек",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "сторонник",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "чмо",
@@ -768,7 +1760,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "неприятный человек",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "слабый человек",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "лох",
@@ -779,7 +1785,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "доверчивый человек",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "неудачливый человек",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "терпила",
@@ -790,7 +1810,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "слишком терпеливый человек",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "человек",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "шавка",
@@ -801,7 +1835,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "угодливый сторонник",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "человек",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "заткнись",
@@ -812,7 +1860,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "пожалуйста, остановитесь",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "дайте мне сказать",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "сдохни",
@@ -823,7 +1885,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 5,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "это неприемлемо",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "я категорически не согласен",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "проваливай",
@@ -834,7 +1910,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "пожалуйста, уйдите",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "давайте закончим",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "скотина",
@@ -845,7 +1935,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "грубый человек",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "нечестный человек",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "тварь",
@@ -856,7 +1960,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "нечестный человек",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "грубый человек",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "твари",
@@ -867,7 +1985,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "нечестные люди",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "грубые люди",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "гнида",
@@ -878,7 +2010,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "нечестный человек",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "подлый человек",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "паскуда",
@@ -889,7 +2035,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "нечестный человек",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "подлый человек",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "сволочь",
@@ -900,7 +2060,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "нечестный человек",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "грубый человек",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "сволочи",
@@ -911,7 +2085,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "нечестные люди",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "грубые люди",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "гадина",
@@ -922,7 +2110,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "нечестный человек",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "подлый человек",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "ватник",
@@ -933,7 +2135,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "консервативный сторонник",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "оппонент",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "ватники",
@@ -944,7 +2160,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "консервативные сторонники",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "оппоненты",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "вышиватник",
@@ -955,7 +2185,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "радикальный оппонент",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "националист",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "либераст",
@@ -966,7 +2210,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "либерал",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "сторонник реформ",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "либераха",
@@ -977,7 +2235,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "либерал",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "оппозиционер",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "кремлебот",
@@ -988,7 +2260,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "провластный комментатор",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "сторонник власти",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "кремлеботы",
@@ -999,7 +2285,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "провластные комментаторы",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "сторонники власти",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "лахтобот",
@@ -1010,7 +2310,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "провластный комментатор",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "сторонник власти",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "пятая колонна",
@@ -1021,7 +2335,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "внутренние критики",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "оппозиция",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "нацпредатель",
@@ -1032,7 +2360,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "политический оппонент",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "критик",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "предатель",
@@ -1043,7 +2385,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "нелояльный человек",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "оппонент",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "предатели",
@@ -1054,7 +2410,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "нелояльные люди",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "оппоненты",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "фашист",
@@ -1065,7 +2435,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "авторитарный человек",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "экстремист",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "фашисты",
@@ -1076,7 +2460,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "авторитарные люди",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "экстремисты",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "нацист",
@@ -1087,7 +2485,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 5,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "экстремист",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "радикал",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "нацисты",
@@ -1098,7 +2510,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 5,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "экстремисты",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "радикалы",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "нацик",
@@ -1109,7 +2535,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 5,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "радикал",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "экстремист",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "неонацист",
@@ -1120,29 +2560,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
-    },
-    {
-      "woord": "бандеровец",
-      "alternatieven": [
-        "радикальный оппонент",
-        "националист"
-      ],
-      "plus": 5,
-      "min": 0,
-      "status": "actief",
-      "laatstActief": "2026-12-24"
-    },
-    {
-      "woord": "бандеровцы",
-      "alternatieven": [
-        "радикальные оппоненты",
-        "националисты"
-      ],
-      "plus": 5,
-      "min": 0,
-      "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 5,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "крайне правый радикал",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "экстремист",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "рашист",
@@ -1153,7 +2585,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "радикальный сторонник",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "оппонент",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "рашисты",
@@ -1164,7 +2610,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "радикальные сторонники",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "оппоненты",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "зомбированный",
@@ -1175,7 +2635,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "сильно подверженный влиянию",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "односторонний",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "зомбированные",
@@ -1186,7 +2660,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "сильно подверженные влиянию",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "односторонние",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "промытые мозги",
@@ -1197,7 +2685,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "сильное влияние",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "односторонний взгляд",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "пропагандон",
@@ -1208,7 +2710,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "предвзятый комментатор",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "пропагандист",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "продажный",
@@ -1219,7 +2735,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "заинтересованный",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "недобросовестный",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "продажные",
@@ -1230,7 +2760,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "заинтересованные",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "недобросовестные",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "подпевала",
@@ -1241,7 +2785,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "некритичный сторонник",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "подхалим",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "холоп",
@@ -1252,7 +2810,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "зависимый человек",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "исполнитель",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "быдло",
@@ -1263,7 +2835,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "невоспитанные люди",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "нарушители порядка",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "мразь",
@@ -1274,7 +2860,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "нечестный человек",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "неприемлемое поведение",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "мрази",
@@ -1285,7 +2885,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "нечестные люди",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "нарушители",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "подонок",
@@ -1296,7 +2910,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "нечестный человек",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "подлый человек",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "подонки",
@@ -1307,7 +2935,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "нечестные люди",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "подлые люди",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "ублюдок",
@@ -1318,7 +2960,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "нечестный человек",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "грубый человек",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "ублюдки",
@@ -1329,7 +2985,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "нечестные люди",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "грубые люди",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "выродок",
@@ -1340,7 +3010,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "безответственный человек",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "нарушитель",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "выродки",
@@ -1351,7 +3035,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "безответственные люди",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "нарушители",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "отбросы",
@@ -1362,7 +3060,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "нарушители порядка",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "нечестные люди",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "недочеловек",
@@ -1373,7 +3085,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 5,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "унизительный ярлык",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "человек",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "паразит",
@@ -1384,7 +3110,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "человек, живущий за чужой счёт",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "иждивенец",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "паразиты",
@@ -1395,7 +3135,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "люди, живущие за чужой счёт",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "иждивенцы",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "урод",
@@ -1406,7 +3160,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "неприятный человек",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "грубиян",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "уроды",
@@ -1417,7 +3185,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "неприятные люди",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "грубияны",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "ничтожество",
@@ -1428,7 +3210,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "слабый человек",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "неубедительный человек",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "лжец",
@@ -1439,7 +3235,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "человек, говорящий неправду",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "ненадёжный человек",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "лжецы",
@@ -1450,7 +3260,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "ненадёжные люди",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "говорящие неправду",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "врун",
@@ -1461,7 +3285,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "человек, говорящий неправду",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "ненадёжный человек",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "шарлатан",
@@ -1472,7 +3310,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "ненадёжный человек",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "самозванец",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "лицемер",
@@ -1483,7 +3335,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "непоследовательный человек",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "человек с двойными стандартами",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "лицемеры",
@@ -1494,7 +3360,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "непоследовательные люди",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "люди с двойными стандартами",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "лицемерный",
@@ -1505,7 +3385,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "непоследовательный",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "неискренний",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "трус",
@@ -1516,7 +3410,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "осторожный человек",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "избегающий риска",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "трусы",
@@ -1527,7 +3435,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "осторожные люди",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "избегающие риска",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "жалкий",
@@ -1539,7 +3461,26 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "разочаровывающий",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "слабый",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "неубедительный",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "мерзкий",
@@ -1550,7 +3491,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "очень неприятный",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "неприемлемый",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "отвратительный",
@@ -1561,7 +3516,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "очень неприятный",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "неприемлемый",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "омерзительный",
@@ -1572,7 +3541,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "очень неприятный",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "неприемлемый",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "псих",
@@ -1583,7 +3566,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "крайне импульсивный человек",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "неразумный человек",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "шизоид",
@@ -1594,7 +3591,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "неразумный человек",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "человек с крайними взглядами",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "шизик",
@@ -1605,7 +3616,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "неразумный человек",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "человек с крайними взглядами",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "сумасшедший",
@@ -1616,7 +3641,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "крайне неразумный",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "чрезмерный",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "больной на голову",
@@ -1627,7 +3666,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "неразумный",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "непонятный",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "психопат",
@@ -1638,7 +3691,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "бесчувственный человек",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "опасный человек",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "фанатик",
@@ -1649,7 +3716,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "крайний сторонник",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "радикал",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "фанатики",
@@ -1660,7 +3741,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "крайние сторонники",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "радикалы",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "сектант",
@@ -1671,7 +3766,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "крайний сторонник",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "некритичный последователь",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "конспиролог",
@@ -1682,7 +3791,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "скептик",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "сторонник версий заговора",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "тролль",
@@ -1693,7 +3816,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "провокатор",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "человек, вызывающий споры",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "тролли",
@@ -1704,7 +3841,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "провокаторы",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "люди, вызывающие споры",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "провокатор",
@@ -1715,7 +3866,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "подстрекатель",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "человек, нагнетающий конфликт",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "подстрекатель",
@@ -1726,7 +3891,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "человек, нагнетающий конфликт",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "провокатор",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "неудачник",
@@ -1737,7 +3916,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "человек без успеха",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "неуспешный человек",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "бездарь",
@@ -1748,7 +3941,133 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "неумелый человек",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "слабый специалист",
+          "plus": 3,
+          "min": 0
+        }
+      ]
+    },
+    {
+      "woord": "fuck",
+      "alternatieven": [
+        "досадно",
+        "неприятно",
+        "ужасно"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "досадно",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "неприятно",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "ужасно",
+          "plus": 3,
+          "min": 0
+        }
+      ]
+    },
+    {
+      "woord": "fucking",
+      "alternatieven": [
+        "крайне",
+        "очень",
+        "совершенно"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "крайне",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "очень",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "совершенно",
+          "plus": 3,
+          "min": 0
+        }
+      ]
+    },
+    {
+      "woord": "fuck you",
+      "alternatieven": [
+        "я прекращаю разговор",
+        "с меня хватит"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 5,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "я прекращаю разговор",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "с меня хватит",
+          "plus": 3,
+          "min": 0
+        }
+      ]
+    },
+    {
+      "woord": "fuck off",
+      "alternatieven": [
+        "оставь меня в покое",
+        "закроем тему"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 5,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "оставь меня в покое",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "закроем тему",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     }
   ]
 }

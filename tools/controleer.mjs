@@ -25,34 +25,35 @@ const klopt = (taal, code) => (ALIAS[taal] || [taal]).includes(code) || code.spl
 
 async function strikteCheck(taal, woord, alternatieven) {
   const tl = taal === 'en' ? 'nl' : 'en';
-  const alts = alternatieven.join(', ');
+  const heeftAlts = Array.isArray(alternatieven) && alternatieven.length > 0;
+  const alts = heeftAlts ? alternatieven.join(', ') : '';
   const [losAuto, losTaal, altAuto, altTaal, samen] = await Promise.all([
     google(woord, 'auto', tl),
     google(woord, taal, tl),
-    google(alts, 'auto', tl),
-    google(alts, taal, tl),
-    google(woord + ', ' + alts, 'auto', tl)
+    heeftAlts ? google(alts, 'auto', tl) : null,
+    heeftAlts ? google(alts, taal, tl) : null,
+    heeftAlts ? google(woord + ', ' + alts, 'auto', tl) : null
   ]);
 
   // 1. Spelcheck: Google stelt een andere schrijfwijze voor.
   const anders = (c, bron) => c && laag(c) !== laag(bron) ? c : '';
   const bedoeld = anders(losTaal.correctie, woord) || (klopt(taal, losAuto.taal) ? anders(losAuto.correctie, woord) : '');
   if (bedoeld) return 'Spelling lijkt niet te kloppen. Bedoelde je: ' + bedoeld + '?';
-  const altBedoeld = anders(altTaal.correctie, alts) || (klopt(taal, altAuto.taal) ? anders(altAuto.correctie, alts) : '');
-  if (altBedoeld) return 'Spelling van de alternatieven lijkt niet te kloppen. Bedoelde je: ' + altBedoeld + '?';
+  if (heeftAlts) {
+    const altBedoeld = anders(altTaal.correctie, alts) || (klopt(taal, altAuto.taal) ? anders(altAuto.correctie, alts) : '');
+    if (altBedoeld) return 'Spelling van de alternatieven lijkt niet te kloppen. Bedoelde je: ' + altBedoeld + '?';
+  }
 
   // 2. Taalcheck: het geheel, de alternatieven en het woord moeten in de gekozen taal staan.
-  //    Losse korte woorden worden pas afgewezen als Google ze ook vanuit de gekozen taal niet kan vertalen.
   const onvertaald = (g, bron) => laag(g.vertaling).replace(/[.,!?]/g, '') === laag(bron).replace(/[.,!?]/g, '');
   if (onvertaald(losTaal, woord) && onvertaald(losAuto, woord) && losAuto.taal !== tl && !klopt(taal, losAuto.taal)) return 'Niet te volgen of onbekend woord.';
-  // Korte teksten herkent Google soms als een verwante taal; dan telt of Google het vanuit de gekozen taal kan vertalen.
-  if (!klopt(taal, samen.taal) && (samen.zeker >= 0.95 || onvertaald(losTaal, woord) || onvertaald(altTaal, alts))) return 'Dit lijkt geen ' + NAAM[taal] + ' te zijn.';
-  if (!klopt(taal, altAuto.taal) && (altAuto.zeker >= 0.98 || onvertaald(altTaal, alts))) return 'De alternatieven lijken geen ' + NAAM[taal] + ' te zijn.';
+  if (heeftAlts && !klopt(taal, samen.taal) && (samen.zeker >= 0.95 || onvertaald(losTaal, woord) || onvertaald(altTaal, alts))) return 'Dit lijkt geen ' + NAAM[taal] + ' te zijn.';
+  if (heeftAlts && !klopt(taal, altAuto.taal) && (altAuto.zeker >= 0.98 || onvertaald(altTaal, alts))) return 'De alternatieven lijken geen ' + NAAM[taal] + ' te zijn.';
   if (!klopt(taal, losAuto.taal) && (losAuto.zeker >= 0.98 || (losAuto.zeker >= 0.9 && onvertaald(losTaal, woord)))) return 'Dit woord lijkt geen ' + NAAM[taal] + ' te zijn.';
 
   // 3. Begrijpelijkheid: Google herkent het niet en kan het niet vertalen.
   if (onvertaald(losTaal, woord) && !(klopt(taal, losAuto.taal) && losAuto.zeker >= 0.8)) return 'Niet te volgen of onbekend woord.';
-  if (onvertaald(altTaal, alts) && !(klopt(taal, altAuto.taal) && altAuto.zeker >= 0.8)) return 'De alternatieven zijn niet te volgen.';
+  if (heeftAlts && onvertaald(altTaal, alts) && !(klopt(taal, altAuto.taal) && altAuto.zeker >= 0.8)) return 'De alternatieven zijn niet te volgen.';
   return null;
 }
 

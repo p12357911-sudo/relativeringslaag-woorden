@@ -1,7 +1,7 @@
 {
   "taal": "ar",
   "maxActief": 1000,
-  "bijgewerkt": "2026-12-24T20:00:00Z",
+  "bijgewerkt": "2026-12-24T20:37:27Z",
   "woorden": [
     {
       "woord": "غبي",
@@ -13,7 +13,26 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "غير مدروس",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "متسرع",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "غير موفق",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "أغبياء",
@@ -24,7 +43,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "أشخاص غير متأنين",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "آخرون",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "اغبياء",
@@ -35,7 +68,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "أشخاص غير متأنين",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "آخرون",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "أحمق",
@@ -46,7 +93,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "غير حكيم",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "متسرع",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "احمق",
@@ -57,7 +118,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "غير حكيم",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "متسرع",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "مغفل",
@@ -68,7 +143,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "غير منتبه",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "متسرع",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "معتوه",
@@ -79,7 +168,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "غير منطقي",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "متطرف في رأيه",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "متخلف",
@@ -90,7 +193,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "غير مواكب",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "غير مدروس",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "متخلفين",
@@ -101,7 +218,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "أشخاص غير مواكبين",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "آخرون",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "أبله",
@@ -112,7 +243,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "غير منتبه",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "متسرع",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "ابله",
@@ -123,7 +268,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "غير منتبه",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "متسرع",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "مجنون",
@@ -134,7 +293,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "غير منطقي",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "مبالغ فيه",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "مختل",
@@ -145,7 +318,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "غير متزن",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "متطرف",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "مريض نفسي",
@@ -156,7 +343,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "شخص غير متزن",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "تصرف غير مفهوم",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "حمار",
@@ -167,7 +368,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "غير منتبه",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "متسرع",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "كلب",
@@ -178,7 +393,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "شخص غير منصف",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "شخص فظ",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "ابن كلب",
@@ -189,7 +418,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "شخص غير منصف",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "شخص فظ",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "ابن الكلب",
@@ -200,7 +443,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "شخص غير منصف",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "شخص فظ",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "ولاد الكلب",
@@ -211,7 +468,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "أشخاص غير منصفين",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "سلوك غير مقبول",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "خنزير",
@@ -222,7 +493,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "شخص غير منصف",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "شخص فظ",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "خنازير",
@@ -233,7 +518,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 5,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "أشخاص غير منصفين",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "آخرون",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "تيس",
@@ -244,7 +543,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "شخص عنيد",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "غير منتبه",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "بهيمة",
@@ -255,7 +568,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "شخص غير منتبه",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "سلوك غير لائق",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "وقح",
@@ -266,7 +593,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "غير لائق",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "حاد الأسلوب",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "قليل الأدب",
@@ -277,7 +618,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "غير لائق",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "فظ الأسلوب",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "عديم الأخلاق",
@@ -288,7 +643,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "غير ملتزم بالأخلاق",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "سلوك سيئ",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "عديم الشرف",
@@ -299,7 +668,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "غير أمين",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "سلوك غير لائق",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "بلا شرف",
@@ -310,7 +693,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "غير أمين",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "سلوك غير لائق",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "حقير",
@@ -321,7 +718,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "شخص غير منصف",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "سلوك دنيء",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "وضيع",
@@ -332,7 +743,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "سلوك غير لائق",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "دنيء",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "سافل",
@@ -343,7 +768,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "سلوك غير لائق",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "شخص فظ",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "منحط",
@@ -354,7 +793,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "غير لائق",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "متدني المستوى",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "حثالة",
@@ -365,7 +818,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "أشخاص غير منصفين",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "سلوك سيئ",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "نذل",
@@ -376,7 +843,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "شخص غير أمين",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "غير منصف",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "خسيس",
@@ -387,7 +868,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "شخص غير منصف",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "سلوك دنيء",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "دنيء",
@@ -398,7 +893,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "سلوك غير لائق",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "غير مقبول",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "وسخ",
@@ -409,7 +918,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "سلوك غير لائق",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "غير مقبول",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "قذر",
@@ -420,7 +943,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "سلوك غير لائق",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "غير مقبول",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "نجس",
@@ -431,7 +968,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "سلوك غير مقبول",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "مرفوض",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "ملعون",
@@ -442,7 +993,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "مرفوض",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "أمر مؤسف",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "اللعنة",
@@ -453,7 +1018,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "للأسف",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "أمر مؤسف",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "لعنة",
@@ -464,7 +1043,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "أمر مؤسف",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "للأسف",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "يلعن",
@@ -475,7 +1068,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "أمر مؤسف",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "مرفوض",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "تبا لك",
@@ -486,7 +1093,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "لا أوافقك مطلقا",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "هذا غير مقبول",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "تباً لك",
@@ -497,7 +1118,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "لا أوافقك مطلقاً",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "هذا غير مقبول",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "اخرس",
@@ -508,7 +1143,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "من فضلك توقف",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "دعني أكمل",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "انقلع",
@@ -519,7 +1168,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "ابتعد من فضلك",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "لننهِ النقاش",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "اغلق فمك",
@@ -530,7 +1193,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "من فضلك توقف",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "دعني أتكلم",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "طز",
@@ -541,7 +1218,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "لا يهمني",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "غير مهم",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "خرا",
@@ -552,7 +1243,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "أمر سيئ",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "نتيجة سيئة",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "زق",
@@ -563,7 +1268,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "أمر سيئ",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "نتيجة سيئة",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "طيز",
@@ -574,7 +1293,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "أمر غير لائق",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "مرفوض",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "عرص",
@@ -585,7 +1318,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "شخص غير أمين",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "شخص فظ",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "ديوث",
@@ -596,7 +1343,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "شخص",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "إنسان",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "قواد",
@@ -607,7 +1368,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "شخص غير أمين",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "شخص",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "عاهرة",
@@ -618,7 +1393,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "شخص",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "إنسان",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "عاهر",
@@ -629,7 +1418,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "شخص",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "إنسان",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "شرموطة",
@@ -640,7 +1443,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 5,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "شخص",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "إنسان",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "قحبة",
@@ -651,7 +1468,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 5,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "شخص",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "إنسان",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "زانية",
@@ -662,7 +1493,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "شخص",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "إنسان",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "ابن شرموطة",
@@ -673,7 +1518,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 5,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "شخص غير منصف",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "سلوك مرفوض",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "ابن قحبة",
@@ -684,7 +1543,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 5,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "شخص غير منصف",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "سلوك مرفوض",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "ابن حرام",
@@ -695,7 +1568,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "شخص غير منصف",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "شخص فظ",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "كس أمك",
@@ -706,7 +1593,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 5,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "هذا غير مقبول إطلاقا",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "لنوقف النقاش",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "خول",
@@ -717,7 +1618,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "شخص",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "إنسان",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "منيوك",
@@ -728,7 +1643,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 5,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "شخص",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "إنسان",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "متناك",
@@ -739,7 +1668,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 5,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "شخص",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "إنسان",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "هراء",
@@ -751,7 +1694,26 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "كلام غير دقيق",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "غير مقنع",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "موضع شك",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "كلام فاضي",
@@ -762,7 +1724,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "كلام غير دقيق",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "غير مقنع",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "زبالة",
@@ -773,7 +1749,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "مستوى ضعيف",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "غير مقبول",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "قمامة",
@@ -784,7 +1774,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "مستوى ضعيف",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "غير مقبول",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "مقرف",
@@ -795,7 +1799,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "غير مقبول",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "مزعج جدا",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "مقزز",
@@ -806,7 +1824,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "غير مقبول",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "مزعج جدا",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "بليد",
@@ -817,7 +1849,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "غير منتبه",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "بطيء الاستجابة",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "غشيم",
@@ -828,7 +1874,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "قليل الخبرة",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "غير متمرس",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "ذباب إلكتروني",
@@ -839,7 +1899,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "حسابات موجهة",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "معلقون مؤيدون",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "ذباب الكتروني",
@@ -850,7 +1924,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "حسابات موجهة",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "معلقون مؤيدون",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "مطبل",
@@ -861,7 +1949,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "مؤيد غير ناقد",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "متحيز",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "مطبلين",
@@ -872,7 +1974,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "مؤيدون غير ناقدين",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "متحيزون",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "مطبلة",
@@ -883,7 +1999,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "مؤيدة غير ناقدة",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "متحيزة",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "مرتزق",
@@ -894,7 +2024,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "شخص مأجور",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "متحيز لمصلحة",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "مرتزقة",
@@ -905,7 +2049,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "أشخاص مأجورون",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "متحيزون",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "مأجور",
@@ -916,7 +2074,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "متحيز لمصلحة",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "غير مستقل",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "ماجور",
@@ -927,7 +2099,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "متحيز لمصلحة",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "غير مستقل",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "عميل",
@@ -938,7 +2124,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "موالٍ لجهة أخرى",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "خصم",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "عملاء",
@@ -949,7 +2149,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "موالون لجهات أخرى",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "خصوم",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "خائن",
@@ -960,7 +2174,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "غير مخلص",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "خصم",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "خاين",
@@ -971,7 +2199,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "غير مخلص",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "خصم",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "خونة",
@@ -982,7 +2224,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "غير مخلصين",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "خصوم",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "متآمر",
@@ -993,7 +2249,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "مشكوك في نواياه",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "خصم",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "متصهين",
@@ -1004,7 +2274,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "مؤيد لإسرائيل",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "خصم سياسي",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "داعشي",
@@ -1015,7 +2299,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "متشدد",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "متطرف",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "تكفيري",
@@ -1026,7 +2324,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "متشدد دينيا",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "متطرف",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "طائفي",
@@ -1037,7 +2349,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "متحيز طائفيا",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "مثير للانقسام",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "طائفيين",
@@ -1048,7 +2374,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "متحيزون طائفيا",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "مثيرون للانقسام",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "عنصري",
@@ -1059,7 +2399,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "متحيز",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "تمييزي",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "عنصريين",
@@ -1070,7 +2424,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "متحيزون",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "تمييزيون",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "فاشي",
@@ -1081,7 +2449,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "استبدادي",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "متطرف",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "فاشيين",
@@ -1092,7 +2474,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "استبداديون",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "متطرفون",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "نازي",
@@ -1103,7 +2499,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 5,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "متطرف",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "استبدادي",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "متطرف",
@@ -1114,7 +2524,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "متشدد",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "صاحب موقف حاد",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "متطرفين",
@@ -1125,7 +2549,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "متشددون",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "أصحاب مواقف حادة",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "مغسول الدماغ",
@@ -1136,7 +2574,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "شديد التأثر",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "أحادي الرؤية",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "قطيع",
@@ -1147,7 +2599,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "مقلدون",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "تابعون بلا نقد",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "أبواق",
@@ -1158,7 +2624,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "أصوات موجهة",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "مؤيدون",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "بوق إعلامي",
@@ -1169,7 +2649,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "صوت موجه",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "إعلامي منحاز",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "مضلل",
@@ -1180,7 +2674,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "غير دقيق",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "يقدم معلومات خاطئة",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "محرض",
@@ -1191,7 +2699,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "مثير للتوتر",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "داعٍ للتصعيد",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "مثير للفتنة",
@@ -1202,7 +2724,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "مثير للانقسام",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "مؤجج للخلاف",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "مخرب",
@@ -1213,7 +2749,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "مثير للشغب",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "مسيء",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "مخربين",
@@ -1224,7 +2774,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "مثيرو شغب",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "مسيئون",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "طفيلي",
@@ -1235,7 +2799,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "مستغل",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "شخص يستفيد دون عطاء",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "طفيليات",
@@ -1246,7 +2824,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "مستغلون",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "متطفلون",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "كذاب",
@@ -1257,7 +2849,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "غير صادق",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "غير موثوق",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "كذابين",
@@ -1268,7 +2874,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "غير صادقين",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "غير موثوقين",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "دجال",
@@ -1279,7 +2899,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "غير صادق",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "محتال",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "محتال",
@@ -1290,7 +2924,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "غير أمين",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "مخادع",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "نصاب",
@@ -1301,7 +2949,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "غير أمين",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "مخادع",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "نصابين",
@@ -1312,7 +2974,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "غير أمناء",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "مخادعون",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "منافق",
@@ -1323,7 +2999,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "غير متسق",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "ذو معايير مزدوجة",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "منافقين",
@@ -1334,7 +3024,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "غير متسقين",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "ذوو معايير مزدوجة",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "جبان",
@@ -1345,7 +3049,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "حذر",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "يتجنب المواجهة",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "جبناء",
@@ -1356,7 +3074,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "حذرون",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "يتجنبون المواجهة",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "حرامي",
@@ -1367,7 +3099,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "غير أمين",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "سارق",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "حرامية",
@@ -1378,7 +3124,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "غير أمناء",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "سارقون",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "سفاح",
@@ -1389,7 +3149,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "مرتكب عنف شديد",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "معتدٍ",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "طاغية",
@@ -1400,7 +3174,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "حاكم مستبد",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "متسلط",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "متعصب",
@@ -1411,7 +3199,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "متشدد",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "غير منفتح للحوار",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "متعصبين",
@@ -1422,7 +3224,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "متشددون",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "غير منفتحين للحوار",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "همجي",
@@ -1433,7 +3249,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "غير متحضر",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "عنيف",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "همج",
@@ -1444,7 +3274,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "غير متحضرين",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "عنيفون",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "بربري",
@@ -1455,7 +3299,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "عنيف",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "غير متحضر",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "مثير للشفقة",
@@ -1466,7 +3324,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "مخيب للآمال",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "ضعيف",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "مهرج",
@@ -1477,7 +3349,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "غير جاد",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "ضعيف المصداقية",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "متصنع",
@@ -1488,7 +3374,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "غير صادق",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "متكلف",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "متنمر",
@@ -1499,7 +3399,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "مسيء للآخرين",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "عدواني",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "إمعة",
@@ -1510,7 +3424,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "تابع بلا رأي مستقل",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "مقلد",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "منافقون",
@@ -1521,7 +3449,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "غير متسقين",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "ذوو معايير مزدوجة",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "تافهة",
@@ -1532,7 +3474,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "غير مقنعة",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "سطحية",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "سافلة",
@@ -1543,7 +3499,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "سلوك غير لائق",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "شخص فظ",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "حقيرة",
@@ -1554,7 +3524,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "سلوك دنيء",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "غير منصفة",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "ملعونة",
@@ -1565,7 +3549,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "مرفوضة",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "أمر مؤسف",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "كلاب",
@@ -1576,7 +3574,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "أشخاص غير منصفين",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "آخرون",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "حمير",
@@ -1587,7 +3599,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "أشخاص غير منتبهين",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "آخرون",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "متخلفة",
@@ -1598,7 +3624,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "غير مواكبة",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "غير مدروسة",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "غبية",
@@ -1609,7 +3649,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "غير مدروسة",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "متسرعة",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "وقحة",
@@ -1620,7 +3674,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "غير لائقة",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "حادة الأسلوب",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "بذيء",
@@ -1631,7 +3699,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "غير لائق",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "سيئ الألفاظ",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "منحطة",
@@ -1642,7 +3724,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "متدنية المستوى",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "غير لائقة",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "يا كلب",
@@ -1653,7 +3749,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "هذا غير مقبول",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "توقف عن ذلك",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "يا حمار",
@@ -1664,7 +3774,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "فكر جيدا",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "هذا غير دقيق",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "يا غبي",
@@ -1675,7 +3799,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "هذا غير مدروس",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "أعد التفكير",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "لجان إلكترونية",
@@ -1686,7 +3824,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "حسابات موجهة",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "معلقون مؤيدون",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "لجان الكترونية",
@@ -1697,7 +3849,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "حسابات موجهة",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "معلقون مؤيدون",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "أرزقي",
@@ -1708,7 +3874,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "شخص مأجور",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "متحيز لمصلحة",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "طبال",
@@ -1719,7 +3899,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "مؤيد غير ناقد",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "متحيز",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "طبالين",
@@ -1730,7 +3924,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "مؤيدون غير ناقدين",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "متحيزون",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "مرتزقين",
@@ -1741,7 +3949,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "أشخاص مأجورون",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "متحيزون",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "متطرفون",
@@ -1752,7 +3974,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "متشددون",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "أصحاب مواقف حادة",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "كذابون",
@@ -1763,7 +3999,133 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "غير صادقين",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "غير موثوقين",
+          "plus": 3,
+          "min": 0
+        }
+      ]
+    },
+    {
+      "woord": "fuck",
+      "alternatieven": [
+        "مزعج",
+        "محبط",
+        "مؤسف"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "مزعج",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "محبط",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "مؤسف",
+          "plus": 3,
+          "min": 0
+        }
+      ]
+    },
+    {
+      "woord": "fucking",
+      "alternatieven": [
+        "للغاية",
+        "جداً",
+        "بشدة"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "للغاية",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "جداً",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "بشدة",
+          "plus": 3,
+          "min": 0
+        }
+      ]
+    },
+    {
+      "woord": "fuck you",
+      "alternatieven": [
+        "أفضل إنهاء النقاش",
+        "هذا يكفي"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 5,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "أفضل إنهاء النقاش",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "هذا يكفي",
+          "plus": 3,
+          "min": 0
+        }
+      ]
+    },
+    {
+      "woord": "fuck off",
+      "alternatieven": [
+        "دعنا ننهي الحديث",
+        "اتركني وشأني"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 5,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "دعنا ننهي الحديث",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "اتركني وشأني",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     }
   ]
 }

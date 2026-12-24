@@ -1,7 +1,7 @@
 {
   "taal": "hi",
   "maxActief": 1000,
-  "bijgewerkt": "2026-12-24T20:00:00Z",
+  "bijgewerkt": "2026-12-24T20:37:27Z",
   "woorden": [
     {
       "woord": "मादरचोद",
@@ -12,7 +12,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 5,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "अत्यंत अनुचित",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "अस्वीकार्य व्यवहार",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "बहनचोद",
@@ -23,7 +37,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 5,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "अत्यंत अनुचित",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "अस्वीकार्य व्यवहार",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "भोसड़ीके",
@@ -34,7 +62,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 5,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "अशिष्ट व्यक्ति",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "अनुचित व्यवहार",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "भोसड़ीवाला",
@@ -45,7 +87,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 5,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "अशिष्ट व्यक्ति",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "अनुचित व्यक्ति",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "चूतिया",
@@ -56,7 +112,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "अविवेकी व्यक्ति",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "गलत सोच",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "चूतिये",
@@ -67,7 +137,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "अविवेकी लोग",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "अन्य लोग",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "चूतियापा",
@@ -78,7 +162,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "अतार्किक बात",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "बेतुकी हरकत",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "गांडू",
@@ -89,7 +187,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "अशिष्ट व्यक्ति",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "अनुचित व्यक्ति",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "गांड",
@@ -100,7 +212,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "अनुचित शब्द",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "अस्वीकार्य",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "लौड़ा",
@@ -111,7 +237,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "अनुचित शब्द",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "अस्वीकार्य",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "लंड",
@@ -122,7 +262,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "अनुचित शब्द",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "अस्वीकार्य",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "चूत",
@@ -133,7 +287,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "अनुचित शब्द",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "अस्वीकार्य",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "चूतड़",
@@ -144,7 +312,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "अनुचित शब्द",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "अस्वीकार्य",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "झांटू",
@@ -155,7 +337,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "अशिष्ट व्यक्ति",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "अनुचित व्यक्ति",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "बकचोद",
@@ -166,7 +362,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "व्यर्थ बोलने वाला",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "बेतुका व्यक्ति",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "बकचोदी",
@@ -177,7 +387,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "व्यर्थ की बात",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "अतार्किक चर्चा",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "हरामी",
@@ -188,7 +412,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "अनुचित व्यक्ति",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "असभ्य व्यक्ति",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "हरामजादा",
@@ -199,7 +437,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "अनुचित व्यक्ति",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "असभ्य व्यक्ति",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "हरामजादी",
@@ -210,7 +462,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "अनुचित व्यक्ति",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "असभ्य व्यक्ति",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "हरामखोर",
@@ -221,7 +487,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "बेईमान व्यक्ति",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "अनुचित व्यक्ति",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "कमीना",
@@ -232,7 +512,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "अनुचित व्यक्ति",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "अशिष्ट व्यक्ति",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "कमीनी",
@@ -243,7 +537,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "अनुचित व्यक्ति",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "अशिष्ट व्यक्ति",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "कमीने",
@@ -254,7 +562,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "अनुचित लोग",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "अशिष्ट लोग",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "रंडी",
@@ -265,7 +587,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 5,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "व्यक्ति",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "कोई",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "रंडीबाज़",
@@ -276,7 +612,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 5,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "अनैतिक व्यक्ति",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "अनुचित व्यक्ति",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "वेश्या",
@@ -287,7 +637,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "व्यक्ति",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "कोई",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "भड़वा",
@@ -298,7 +662,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "बेईमान व्यक्ति",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "दलाल",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "भड़वे",
@@ -309,7 +687,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "बेईमान लोग",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "दलाल",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "छक्का",
@@ -320,7 +712,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "व्यक्ति",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "कोई",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "हिजड़ा",
@@ -331,7 +737,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "व्यक्ति",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "कोई",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "साला",
@@ -342,7 +762,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "अजीब",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "परेशान करने वाला",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "साली",
@@ -353,7 +787,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "परेशान करने वाली",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "अजीब",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "कुतिया",
@@ -364,7 +812,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "अशिष्ट व्यक्ति",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "कठिन व्यक्ति",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "गधा",
@@ -375,7 +837,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "लापरवाह",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "बिना सोचे-समझे",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "उल्लू का पट्ठा",
@@ -386,7 +862,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "नासमझ व्यक्ति",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "लापरवाह व्यक्ति",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "मूर्ख",
@@ -397,7 +887,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "अविवेकी",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "बिना सोचे-समझे",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "महामूर्ख",
@@ -408,7 +912,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "अत्यंत अविवेकी",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "बिना सोचे-समझे",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "बेवकूफ",
@@ -419,7 +937,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "नासमझ",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "बिना सोचे-समझे",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "बेवक़ूफ़",
@@ -430,7 +962,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "नासमझ",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "बिना सोचे-समझे",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "मंदबुद्धि",
@@ -441,7 +987,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "अतार्किक",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "बिना सोचे-समझे",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "पागल",
@@ -452,7 +1012,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "अतार्किक",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "अत्यधिक",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "सनकी",
@@ -463,7 +1037,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "अतार्किक",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "अजीब",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "दिमाग खराब",
@@ -474,7 +1062,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "अतार्किक बात",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "समझ से बाहर",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "मानसिक रोगी",
@@ -485,7 +1087,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "असंतुलित व्यवहार",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "अतार्किक",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "नालायक",
@@ -496,7 +1112,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "अयोग्य",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "गैर-जिम्मेदार",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "निकम्मा",
@@ -507,7 +1137,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "अप्रभावी",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "गैर-जिम्मेदार",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "बदतमीज",
@@ -518,7 +1162,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "अशिष्ट",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "अमर्यादित",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "बदमाश",
@@ -529,7 +1187,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "उपद्रवी",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "अनुचित व्यक्ति",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "गुंडा",
@@ -540,7 +1212,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "उपद्रवी",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "हिंसक व्यक्ति",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "लफंगा",
@@ -551,7 +1237,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "गैर-जिम्मेदार व्यक्ति",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "उपद्रवी",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "आवारा",
@@ -562,7 +1262,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "गैर-जिम्मेदार",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "लापरवाह",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "नीच",
@@ -573,7 +1287,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "अनैतिक",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "अस्वीकार्य",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "घटिया",
@@ -584,7 +1312,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "निम्न स्तर का",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "अस्वीकार्य",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "तुच्छ",
@@ -595,7 +1337,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "अमहत्वपूर्ण",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "निम्न स्तर का",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "बेशर्म",
@@ -606,7 +1362,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "अमर्यादित",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "संकोचहीन",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "निर्लज्ज",
@@ -617,7 +1387,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "अमर्यादित",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "संकोचहीन",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "बकवास",
@@ -629,7 +1413,26 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "अतार्किक",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "असंबद्ध",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "संदिग्ध",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "टट्टी",
@@ -640,7 +1443,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "खराब स्तर",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "असंतोषजनक",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "कचरा",
@@ -651,7 +1468,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "खराब स्तर",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "बेकार",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "गंदगी",
@@ -662,7 +1493,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "अस्वीकार्य व्यवहार",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "खराब स्थिति",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "चुप कर",
@@ -673,7 +1518,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "कृपया रुकें",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "मुझे बोलने दें",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "बकवास बंद कर",
@@ -684,7 +1543,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "कृपया रुकें",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "तर्क से बात करें",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "भाड़ में जा",
@@ -695,7 +1568,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "मैं असहमत हूँ",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "चर्चा यहीं रोकते हैं",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "दफा हो",
@@ -706,7 +1593,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "कृपया जाएं",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "चर्चा यहीं रोकते हैं",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "मर जा",
@@ -717,7 +1618,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 5,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "यह अस्वीकार्य है",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "मैं पूरी तरह असहमत हूँ",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "जाहिल",
@@ -728,7 +1643,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "अशिक्षित",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "अज्ञानतापूर्ण",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "गंवार",
@@ -739,7 +1668,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "असभ्य",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "जानकारी का अभाव",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "असभ्य",
@@ -750,7 +1693,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "अशिष्ट",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "अमर्यादित",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "राक्षस",
@@ -761,7 +1718,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "क्रूर व्यक्ति",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "अमानवीय व्यवहार",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "हैवान",
@@ -772,7 +1743,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "क्रूर व्यक्ति",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "अमानवीय व्यवहार",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "अंधभक्त",
@@ -783,7 +1768,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "कट्टर समर्थक",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "आलोचना न करने वाला समर्थक",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "अंधभक्तों",
@@ -794,7 +1793,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "कट्टर समर्थक",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "आलोचना न करने वाले समर्थक",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "चमचा",
@@ -805,7 +1818,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "अत्यधिक समर्थक",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "चापलूस",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "चमचे",
@@ -816,18 +1843,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
-    },
-    {
-      "woord": "गोदी मीडिया",
-      "alternatieven": [
-        "मुख्यधारा मीडिया",
-        "सरकार समर्थक मीडिया"
-      ],
-      "plus": 5,
-      "min": 0,
-      "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "अत्यधिक समर्थक",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "चापलूस",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "देशद्रोही",
@@ -838,7 +1868,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "विरोधी",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "अलग विचार रखने वाला",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "गद्दार",
@@ -849,7 +1893,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "विश्वासघाती",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "विरोधी",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "गद्दारों",
@@ -860,7 +1918,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "विश्वासघाती लोग",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "विरोधी",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "टुकड़े टुकड़े",
@@ -871,7 +1943,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "विरोधी समूह",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "आलोचक",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "संघी",
@@ -882,7 +1968,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "दक्षिणपंथी समर्थक",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "आरएसएस समर्थक",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "लिब्रांडू",
@@ -893,7 +1993,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "उदारवादी",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "प्रगतिशील विचारक",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "अर्बन नक्सल",
@@ -904,7 +2018,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "वामपंथी कार्यकर्ता",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "सरकार आलोचक",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "जिहादी",
@@ -915,7 +2043,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "कट्टरपंथी",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "उग्रवादी",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "कट्टरपंथी",
@@ -926,7 +2068,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "अतिवादी",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "सख्त विचार वाला",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "फासीवादी",
@@ -937,7 +2093,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "तानाशाही समर्थक",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "अतिवादी",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "नाज़ी",
@@ -948,7 +2118,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "अतिवादी",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "तानाशाही समर्थक",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "तानाशाह",
@@ -959,7 +2143,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "सख्त शासक",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "अधिनायकवादी",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "प्रोपेगेंडा",
@@ -970,7 +2168,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "एकतरफा प्रचार",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "पक्षपाती जानकारी",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "फेक न्यूज़",
@@ -981,7 +2193,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "गलत जानकारी",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "अफवाह",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "बिकाऊ",
@@ -992,7 +2218,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "पक्षपाती",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "स्वार्थी",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "दलाल",
@@ -1003,7 +2243,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "पक्षपाती मध्यस्थ",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "स्वार्थी समर्थक",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "दलाली",
@@ -1014,7 +2268,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "पक्षपाती समर्थन",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "स्वार्थी प्रचार",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "चापलूस",
@@ -1025,7 +2293,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "खुशामदी",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "अत्यधिक समर्थक",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "तलवे चाटना",
@@ -1036,7 +2318,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "अत्यधिक खुशामद करना",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "बिना सोचे समर्थन करना",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "ब्रेनवॉश",
@@ -1047,7 +2343,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "अत्यधिक प्रभावित",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "एकतरफा सोच",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "परजीवी",
@@ -1058,7 +2368,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "दूसरों पर निर्भर",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "लाभ उठाने वाला",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "झूठा",
@@ -1069,7 +2393,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "गलत जानकारी देने वाला",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "अविश्वसनीय",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "झूठे",
@@ -1080,7 +2418,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "गलत जानकारी देने वाले",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "अविश्वसनीय",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "मक्कार",
@@ -1091,7 +2443,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "चालाक",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "बेईमान",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "धोखेबाज",
@@ -1102,7 +2468,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "बेईमान",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "छल करने वाला",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "फरेबी",
@@ -1113,7 +2493,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "बेईमान",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "छल करने वाला",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "ढोंगी",
@@ -1124,7 +2518,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "दिखावा करने वाला",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "असंगत",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "पाखंडी",
@@ -1135,7 +2543,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "दोहरे मापदंड वाला",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "असंगत",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "दोगला",
@@ -1146,7 +2568,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "दोहरे मापदंड वाला",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "असंगत",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "दोगले",
@@ -1157,7 +2593,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "दोहरे मापदंड वाले",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "असंगत",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "कायर",
@@ -1168,7 +2618,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "सतर्क व्यक्ति",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "टकराव से बचने वाला",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "डरपोक",
@@ -1179,7 +2643,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "सतर्क व्यक्ति",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "जोखिम से बचने वाला",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "लुटेरा",
@@ -1190,7 +2668,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "शोषण करने वाला",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "बेईमान",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "ठग",
@@ -1201,7 +2693,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "धोखेबाज",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "बेईमान",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "अराजकतावादी",
@@ -1212,7 +2718,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "नियम तोड़ने वाला",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "उग्र विरोधी",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "उपद्रवी",
@@ -1223,7 +2743,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "अशांति फैलाने वाला",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "नियम तोड़ने वाला",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "दंगाई",
@@ -1234,7 +2768,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "हिंसा फैलाने वाला",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "उपद्रवी",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "भड़काऊ",
@@ -1245,7 +2793,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "उत्तेजक",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "तनाव बढ़ाने वाला",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "नफरती",
@@ -1256,7 +2818,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "शत्रुतापूर्ण",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "असहिष्णु",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "नफरत फैलाने वाला",
@@ -1267,7 +2843,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "तनाव बढ़ाने वाला",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "ध्रुवीकरण करने वाला",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "सांप्रदायिक",
@@ -1278,7 +2868,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "पक्षपाती",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "विभाजनकारी",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "जातिवादी",
@@ -1289,7 +2893,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "भेदभाव करने वाला",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "पक्षपाती",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "नस्लवादी",
@@ -1300,7 +2918,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "भेदभाव करने वाला",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "पक्षपाती",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "कुकर्मी",
@@ -1311,7 +2943,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "गलत काम करने वाला",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "अनैतिक",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "दुष्ट",
@@ -1322,7 +2968,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "क्रूर",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "अनैतिक",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "पापी",
@@ -1333,7 +2993,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "गलत काम करने वाला",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "अनैतिक",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "षड्यंत्रकारी",
@@ -1344,7 +3018,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "साजिश करने वाला",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "अविश्वसनीय",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "अफवाहबाज",
@@ -1355,7 +3043,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "गलत खबर फैलाने वाला",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "अविश्वसनीय",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "ट्रोल",
@@ -1366,7 +3068,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "उकसाने वाला",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "विवाद खड़ा करने वाला",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "ट्रोल्स",
@@ -1377,7 +3093,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "उकसाने वाले",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "विवाद खड़ा करने वाले",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "बौखलाया",
@@ -1388,7 +3118,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "अत्यधिक उत्तेजित",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "नाराज़",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "तिलमिलाया",
@@ -1399,7 +3143,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "नाराज़",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "असहज",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "अविवेकी",
@@ -1410,7 +3168,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "बिना सोचे-समझे",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "अतार्किक",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "बकवासबाज़ी",
@@ -1421,7 +3193,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "व्यर्थ की बात",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "अतार्किक तर्क",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "झूठा प्रचार",
@@ -1432,7 +3218,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "गलत जानकारी",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "एकतरफा प्रचार",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "दलाल मीडिया",
@@ -1443,7 +3243,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "पक्षपाती मीडिया",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "मुख्यधारा मीडिया",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "अंधविरोधी",
@@ -1454,7 +3268,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "कट्टर आलोचक",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "बिना तर्क विरोध करने वाला",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "चूतिए",
@@ -1465,7 +3293,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "अविवेकी लोग",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "अन्य लोग",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "मादरचोदों",
@@ -1476,7 +3318,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 5,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "अत्यंत अनुचित लोग",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "अस्वीकार्य",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "बहनचोदों",
@@ -1487,7 +3343,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 5,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "अत्यंत अनुचित लोग",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "अस्वीकार्य",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "भोसड़ीवाले",
@@ -1498,7 +3368,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 5,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "अशिष्ट लोग",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "अनुचित लोग",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "लौड़े",
@@ -1509,7 +3393,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "अनुचित शब्द",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "अस्वीकार्य",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "गधे",
@@ -1520,7 +3418,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "लापरवाह लोग",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "बिना सोचे-समझे",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "मूर्खों",
@@ -1531,7 +3443,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "अविवेकी लोग",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "अन्य लोग",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "बेवकूफों",
@@ -1542,7 +3468,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "नासमझ लोग",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "अन्य लोग",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "हरामीपन",
@@ -1553,7 +3493,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "अनुचित व्यवहार",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "असभ्यता",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "कमीनापन",
@@ -1564,7 +3518,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "अनुचित व्यवहार",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "अशिष्टता",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "बेशर्मी",
@@ -1575,7 +3543,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "अमर्यादित व्यवहार",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "संकोचहीनता",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "घटियापन",
@@ -1586,7 +3568,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "निम्न स्तर का व्यवहार",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "अस्वीकार्य",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "नीचता",
@@ -1597,7 +3593,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "अनैतिक व्यवहार",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "अस्वीकार्य",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "पागलपन",
@@ -1608,7 +3618,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "अतार्किक व्यवहार",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "अत्यधिक",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "भोंदू",
@@ -1619,7 +3643,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "नासमझ",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "लापरवाह",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "उल्लू",
@@ -1630,7 +3668,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "नासमझ",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "लापरवाह",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "गोबरभक्त",
@@ -1641,7 +3693,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "कट्टर समर्थक",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "आलोचना न करने वाला समर्थक",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "भक्तों",
@@ -1652,29 +3718,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
-    },
-    {
-      "woord": "पप्पू",
-      "alternatieven": [
-        "राजनीतिक विरोधी",
-        "नेता"
-      ],
-      "plus": 5,
-      "min": 0,
-      "status": "actief",
-      "laatstActief": "2026-12-24"
-    },
-    {
-      "woord": "फेंकू",
-      "alternatieven": [
-        "बढ़ा-चढ़ाकर बोलने वाला",
-        "राजनीतिक विरोधी"
-      ],
-      "plus": 5,
-      "min": 0,
-      "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "कट्टर समर्थक",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "समर्थक",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "चमचागिरी",
@@ -1685,7 +3743,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "अत्यधिक चापलूसी",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "बिना सोचे समर्थन",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "दोगलापन",
@@ -1696,7 +3768,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "दोहरा मापदंड",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "असंगति",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "पाखंड",
@@ -1707,7 +3793,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "दोहरा मापदंड",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "दिखावा",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "अंधविश्वास",
@@ -1718,7 +3818,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "बिना तर्क का विश्वास",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "कट्टरता",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "गद्दारी",
@@ -1729,7 +3843,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "विश्वासघात",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "धोखा",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "देशद्रोह",
@@ -1740,7 +3868,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "गंभीर विरोध",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "राष्ट्र-विरोधी आरोप",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "नफरतबाज़",
@@ -1751,7 +3893,133 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "तनाव बढ़ाने वाला",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "असहिष्णु",
+          "plus": 3,
+          "min": 0
+        }
+      ]
+    },
+    {
+      "woord": "fuck",
+      "alternatieven": [
+        "निराशाजनक",
+        "परेशान करने वाला",
+        "दुखद"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "निराशाजनक",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "परेशान करने वाला",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "दुखद",
+          "plus": 3,
+          "min": 0
+        }
+      ]
+    },
+    {
+      "woord": "fucking",
+      "alternatieven": [
+        "बेहद",
+        "बहुत",
+        "अत्यधिक"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "बेहद",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "बहुत",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "अत्यधिक",
+          "plus": 3,
+          "min": 0
+        }
+      ]
+    },
+    {
+      "woord": "fuck you",
+      "alternatieven": [
+        "मैं यह चर्चा यहीं रोकता हूँ",
+        "बस बहुत हुआ"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 5,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "मैं यह चर्चा यहीं रोकता हूँ",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "बस बहुत हुआ",
+          "plus": 3,
+          "min": 0
+        }
+      ]
+    },
+    {
+      "woord": "fuck off",
+      "alternatieven": [
+        "रहने दो",
+        "यह बात यहीं खत्म करते हैं"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 5,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "रहने दो",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "यह बात यहीं खत्म करते हैं",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     }
   ]
 }

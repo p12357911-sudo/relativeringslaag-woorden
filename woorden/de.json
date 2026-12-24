@@ -1,7 +1,7 @@
 {
   "taal": "de",
   "maxActief": 1000,
-  "bijgewerkt": "2026-12-24T20:00:00Z",
+  "bijgewerkt": "2026-12-24T20:37:27Z",
   "woorden": [
     {
       "woord": "scheiße",
@@ -13,7 +13,26 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "ärgerlich",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "unangenehm",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "schade",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "scheisse",
@@ -25,7 +44,26 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "ärgerlich",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "unangenehm",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "schade",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "beschissen",
@@ -37,7 +75,26 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "sehr schlecht",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "ärgerlich",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "mangelhaft",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "scheißdreck",
@@ -49,7 +106,26 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "großer Ärger",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "wertlos",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "schlecht",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "scheissdreck",
@@ -61,7 +137,26 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "großer Ärger",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "wertlos",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "schlecht",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "scheißkerl",
@@ -72,7 +167,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "unfairer Mensch",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "unfreundliche Person",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "arschloch",
@@ -83,7 +192,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "unfairer Mensch",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "unfreundliche Person",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "arschlöcher",
@@ -94,7 +217,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "unfaire Menschen",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "unfreundliche Personen",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "arschgeige",
@@ -105,7 +242,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "unfreundliche Person",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "unangenehmer Mensch",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "arschkriecher",
@@ -116,7 +267,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "Mitläufer",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "übermäßig angepasste Person",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "leck mich",
@@ -127,7 +292,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "ich bin hier raus",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "das geht zu weit",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "wichser",
@@ -138,7 +317,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "unfreundliche Person",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "unfairer Mensch",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "fotze",
@@ -149,7 +342,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 5,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "unangenehme Person",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "unfairer Mensch",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "hurensohn",
@@ -160,7 +367,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 5,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "unfairer Mensch",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "unfreundliche Person",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "hurensöhne",
@@ -171,7 +392,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "unfaire Menschen",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "unfreundliche Personen",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "hure",
@@ -182,7 +417,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "Person",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "jemand",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "nutte",
@@ -193,7 +442,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "Person",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "jemand",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "schlampe",
@@ -204,7 +467,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "unangenehme Person",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "jemand",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "flittchen",
@@ -215,7 +492,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "Person",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "jemand",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "fick dich",
@@ -226,7 +517,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "das lehne ich ab",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "das geht zu weit",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "ficken",
@@ -237,7 +542,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "ärgerlich",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "schlimm",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "verfickt",
@@ -249,7 +568,26 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "sehr",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "extrem",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "ärgerlich",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "verfickte",
@@ -260,7 +598,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "sehr ärgerliche",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "extreme",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "bastard",
@@ -271,7 +623,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "unfairer Mensch",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "unfreundliche Person",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "bastarde",
@@ -282,7 +648,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "unfaire Menschen",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "unfreundliche Personen",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "drecksau",
@@ -293,7 +673,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "unfairer Mensch",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "rücksichtslose Person",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "drecksack",
@@ -304,7 +698,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "unfairer Mensch",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "unfreundliche Person",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "dreckschwein",
@@ -315,7 +723,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "rücksichtslose Person",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "unfairer Mensch",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "drecksstück",
@@ -326,7 +748,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "unfreundliche Person",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "unfairer Mensch",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "miststück",
@@ -337,7 +773,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "unfreundliche Person",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "unfairer Mensch",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "mistkerl",
@@ -348,7 +798,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "unfairer Mensch",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "unfreundliche Person",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "mistgeburt",
@@ -359,7 +823,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "unangenehme Person",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "unfairer Mensch",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "missgeburt",
@@ -370,7 +848,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "unangenehme Person",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "unfairer Mensch",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "spast",
@@ -381,7 +873,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "unüberlegte Person",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "ungeschickter Mensch",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "spasti",
@@ -392,7 +898,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "unüberlegte Person",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "ungeschickter Mensch",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "vollidiot",
@@ -403,7 +923,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "kurzsichtig",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "unüberlegt",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "vollidioten",
@@ -414,7 +948,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "kurzsichtige Menschen",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "andere",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "idiot",
@@ -425,7 +973,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "kurzsichtig",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "unüberlegt",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "idioten",
@@ -436,7 +998,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "kurzsichtige Menschen",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "andere",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "idiotisch",
@@ -448,7 +1024,26 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "unüberlegt",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "unlogisch",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "kurzsichtig",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "trottel",
@@ -459,7 +1054,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "ungeschickte Person",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "unüberlegter Mensch",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "volltrottel",
@@ -470,7 +1079,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "sehr unüberlegte Person",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "kurzsichtiger Mensch",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "depp",
@@ -481,7 +1104,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "unüberlegte Person",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "ungeschickter Mensch",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "volldepp",
@@ -492,7 +1129,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "unüberlegte Person",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "kurzsichtiger Mensch",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "schwachkopf",
@@ -503,7 +1154,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "kurzsichtige Person",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "unüberlegter Mensch",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "schwachsinn",
@@ -515,7 +1180,26 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "unzutreffend",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "nicht überzeugend",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "fragwürdig",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "schwachsinnig",
@@ -527,7 +1211,26 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "unlogisch",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "nicht überzeugend",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "unüberlegt",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "hirni",
@@ -538,7 +1241,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "unüberlegte Person",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "kurzsichtiger Mensch",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "hirnverbrannt",
@@ -549,7 +1266,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "völlig unlogisch",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "unüberlegt",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "bescheuert",
@@ -561,7 +1292,26 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "unlogisch",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "unüberlegt",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "unverständlich",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "bekloppt",
@@ -573,7 +1323,26 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "unverständlich",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "übertrieben",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "unüberlegt",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "verdammt",
@@ -585,7 +1354,26 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "ärgerlich",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "leider",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "sehr",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "verdammte",
@@ -596,7 +1384,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "ärgerliche",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "leider",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "verpiss dich",
@@ -607,7 +1409,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "geh bitte weg",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "lass es gut sein",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "verpisst euch",
@@ -618,7 +1434,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "geht bitte weg",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "lasst es gut sein",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "halt die fresse",
@@ -629,7 +1459,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "bitte hör auf",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "lass mich ausreden",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "halts maul",
@@ -640,7 +1484,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "bitte hör auf",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "lass mich ausreden",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "halt dein maul",
@@ -651,7 +1509,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "bitte hör auf",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "lass mich ausreden",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "fresse",
@@ -662,7 +1534,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "Mund",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "Stille",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "kotzbrocken",
@@ -673,7 +1559,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "sehr unangenehme Person",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "schwieriger Mensch",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "pimmel",
@@ -684,7 +1584,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "unhöfliche Person",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "unangenehmer Mensch",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "schwuchtel",
@@ -695,7 +1609,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 5,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "Person",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "jemand",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "kanake",
@@ -706,7 +1634,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 5,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "Person",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "jemand",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "kanaken",
@@ -717,7 +1659,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 5,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "Menschen",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "Personen",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "penner",
@@ -728,7 +1684,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "unfreundliche Person",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "rücksichtsloser Mensch",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "assi",
@@ -739,7 +1709,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "rücksichtslose Person",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "unhöflicher Mensch",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "asozialer",
@@ -750,7 +1734,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "rücksichtsloser Mensch",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "unhöfliche Person",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "schweinehund",
@@ -761,7 +1759,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "unfairer Mensch",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "rücksichtslose Person",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "sauhund",
@@ -772,7 +1784,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "unfairer Mensch",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "rücksichtslose Person",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "hurenkind",
@@ -783,7 +1809,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "unfairer Mensch",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "Person",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "kackbratze",
@@ -794,7 +1834,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "unfreundliche Person",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "unangenehmer Mensch",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "kacke",
@@ -806,7 +1860,26 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "ärgerlich",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "schlecht",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "misslungen",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "bullshit",
@@ -818,7 +1891,26 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "unzutreffend",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "fragwürdig",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "nicht überzeugend",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "zur hölle",
@@ -829,7 +1921,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "das reicht",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "das ist inakzeptabel",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "verrecke",
@@ -840,7 +1946,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 5,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "das geht zu weit",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "ich lehne das ab",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "querdenker",
@@ -851,7 +1971,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "Maßnahmenkritiker",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "Skeptiker",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "schwurbler",
@@ -862,7 +1996,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "Skeptiker",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "Verschwörungstheoretiker",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "schwurbelei",
@@ -873,7 +2021,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "unbelegte Behauptung",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "Spekulation",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "aluhut",
@@ -884,7 +2046,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "Skeptiker",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "Verschwörungstheoretiker",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "aluhüte",
@@ -895,7 +2071,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "Skeptiker",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "Verschwörungstheoretiker",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "schlafschaf",
@@ -906,7 +2096,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "angepasste Person",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "Mitläufer",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "schlafschafe",
@@ -917,7 +2121,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "angepasste Menschen",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "Mitläufer",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "gutmensch",
@@ -928,7 +2146,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "Idealist",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "Befürworter",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "gutmenschen",
@@ -939,7 +2171,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "Idealisten",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "Befürworter",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "lügenpresse",
@@ -950,7 +2196,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "etablierte Medien",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "Journalismus",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "systemmedien",
@@ -961,7 +2221,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "etablierte Medien",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "öffentlich-rechtliche Medien",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "systemling",
@@ -972,7 +2246,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "Befürworter des Status quo",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "Regierungstreuer",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "systemlinge",
@@ -983,7 +2271,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "Befürworter des Status quo",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "Regierungstreue",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "volksverräter",
@@ -994,7 +2296,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "politischer Gegner",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "Andersdenkender",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "volksverraeter",
@@ -1005,7 +2321,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "politischer Gegner",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "Andersdenkender",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "linksgrünversifft",
@@ -1016,7 +2346,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "links-grün orientiert",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "progressiv",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "linksgrün",
@@ -1027,7 +2371,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "links-grün orientiert",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "progressiv",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "ökofaschist",
@@ -1038,7 +2396,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "strenger Umweltaktivist",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "radikaler Klimaschützer",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "öko-faschist",
@@ -1049,7 +2421,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "strenger Umweltaktivist",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "radikaler Klimaschützer",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "klimakleber",
@@ -1060,7 +2446,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "Klimaaktivist",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "Demonstrant",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "klimasekte",
@@ -1071,7 +2471,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "strenge Klimabewegung",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "Klimaaktivisten",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "klimahysterie",
@@ -1082,7 +2496,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "starke Klimasorgen",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "Klimadebatte",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "impfnazi",
@@ -1093,7 +2521,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 5,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "strenger Impfbefürworter",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "Maßnahmenbefürworter",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "reichsbürger",
@@ -1104,7 +2546,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "Staatsverweigerer",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "Extremist",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "faschist",
@@ -1115,7 +2571,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "autoritärer Mensch",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "Extremist",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "faschisten",
@@ -1126,7 +2596,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "autoritäre Menschen",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "Extremisten",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "nazi",
@@ -1137,7 +2621,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 5,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "Extremist",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "Rechtsextremist",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "nazis",
@@ -1148,7 +2646,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 5,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "Extremisten",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "Rechtsextremisten",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "neonazi",
@@ -1159,7 +2671,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 5,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "Rechtsextremist",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "Extremist",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "hetzer",
@@ -1170,7 +2696,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "Scharfmacher",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "Provokateur",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "volkshetzer",
@@ -1181,7 +2721,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "Scharfmacher",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "Aufwiegler",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "hassprediger",
@@ -1192,7 +2746,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "radikaler Redner",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "Aufwiegler",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "propagandist",
@@ -1203,7 +2771,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "einseitiger Berichterstatter",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "Beeinflusser",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "sozialschmarotzer",
@@ -1214,7 +2796,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "Leistungsempfänger",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "Trittbrettfahrer",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "schmarotzer",
@@ -1225,7 +2821,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "Trittbrettfahrer",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "jemand, der profitiert",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "parasit",
@@ -1236,7 +2846,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "Trittbrettfahrer",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "jemand, der profitiert",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "parasiten",
@@ -1247,7 +2871,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "Trittbrettfahrer",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "Ausnutzer",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "abschaum",
@@ -1258,7 +2896,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "rücksichtslose Menschen",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "Störenfriede",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "gesindel",
@@ -1269,7 +2921,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "Störenfriede",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "Unruhestifter",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "ungeziefer",
@@ -1280,7 +2946,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "Störenfriede",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "Menschen",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "untermensch",
@@ -1291,7 +2971,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 5,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "abwertender Begriff",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "Mensch",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "drecksgesindel",
@@ -1302,7 +2996,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "Störenfriede",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "Unruhestifter",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "hirngewaschen",
@@ -1313,7 +3021,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "stark beeinflusst",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "einseitig informiert",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "gehirngewaschen",
@@ -1324,7 +3046,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "stark beeinflusst",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "einseitig informiert",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "verblendet",
@@ -1336,7 +3072,26 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "einseitig",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "unrealistisch",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "voreingenommen",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "hirnlos",
@@ -1347,7 +3102,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "unüberlegt",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "gedankenlos",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "geisteskrank",
@@ -1359,7 +3128,26 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "völlig unverständlich",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "extrem",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "unverhältnismäßig",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "durchgeknallt",
@@ -1371,7 +3159,26 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "übertrieben",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "unverständlich",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "extrem",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "psychopath",
@@ -1382,7 +3189,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "rücksichtslose Person",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "gefühlloser Mensch",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "lügner",
@@ -1393,7 +3214,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "jemand, der Unwahres sagt",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "unzuverlässige Person",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "lügnerin",
@@ -1404,7 +3239,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "jemand, die Unwahres sagt",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "unzuverlässige Person",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "betrüger",
@@ -1415,7 +3264,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "unehrliche Person",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "jemand, der täuscht",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "heuchler",
@@ -1426,7 +3289,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "inkonsequente Person",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "jemand mit Doppelmoral",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "heuchlerisch",
@@ -1437,7 +3314,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "inkonsequent",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "mit zweierlei Maß",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "feigling",
@@ -1448,7 +3339,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "zurückhaltende Person",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "jemand, der Risiko meidet",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "verräter",
@@ -1459,7 +3364,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "untreue Person",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "Überläufer",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "erbärmlich",
@@ -1471,7 +3390,26 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "enttäuschend",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "schwach",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "unwürdig",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "jämmerlich",
@@ -1482,7 +3420,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "enttäuschend",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "sehr schwach",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "widerlich",
@@ -1494,7 +3446,26 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "sehr unangenehm",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "abstoßend",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "inakzeptabel",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "ekelhaft",
@@ -1505,7 +3476,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "sehr unangenehm",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "inakzeptabel",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "verabscheuungswürdig",
@@ -1516,7 +3501,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "völlig inakzeptabel",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "sehr verwerflich",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "troll",
@@ -1527,7 +3526,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "Provokateur",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "jemand, der Reaktionen sucht",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "trolle",
@@ -1538,7 +3551,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "Provokateure",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "Unruhestifter",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "woke-wahnsinn",
@@ -1549,7 +3576,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "strenge Diversitätsdebatte",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "Identitätspolitik",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "genderwahnsinn",
@@ -1560,7 +3601,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "Genderdebatte",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "geschlechtergerechte Sprache",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "gendergaga",
@@ -1571,7 +3626,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "Genderdebatte",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "geschlechtergerechte Sprache",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "wirtschaftsflüchtling",
@@ -1582,7 +3651,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "Arbeitsmigrant",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "Migrant",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "asyltourist",
@@ -1593,7 +3676,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "Migrant",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "Asylsuchender",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "umvolkung",
@@ -1604,7 +3701,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "demografischer Wandel",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "Einwanderung",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "gleichschaltung",
@@ -1615,7 +3726,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "starke Vereinheitlichung",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "Konformität",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "bananenrepublik",
@@ -1626,7 +3751,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "schlecht regierter Staat",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "dysfunktionales System",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "versager",
@@ -1637,7 +3776,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "jemand, der scheitert",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "erfolglose Person",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "loser",
@@ -1648,7 +3801,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "jemand, der scheitert",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "erfolglose Person",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "lumpenpack",
@@ -1659,7 +3826,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "rücksichtslose Menschen",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "Störenfriede",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "pöbel",
@@ -1670,7 +3851,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "aufgebrachte Menge",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "Unruhestifter",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "drecksblag",
@@ -1681,7 +3876,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "unangenehme Person",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "schwieriges Kind",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "sauerei",
@@ -1692,7 +3901,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "unfaire Sache",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "inakzeptabler Vorgang",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "rotzlöffel",
@@ -1703,7 +3926,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "unhöfliche Person",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "frecher Mensch",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "klugscheißer",
@@ -1714,7 +3951,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "besserwisserische Person",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "Belehrer",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "scheißegal",
@@ -1725,7 +3976,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "völlig gleichgültig",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "unwichtig",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "armleuchter",
@@ -1736,7 +4001,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "unüberlegte Person",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "unfairer Mensch",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "kackhaufen",
@@ -1747,7 +4026,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "schlechtes Ergebnis",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "großer Ärger",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "vaterlandsverräter",
@@ -1758,7 +4051,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "politischer Gegner",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "Andersdenkender",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "meinungsdiktatur",
@@ -1769,7 +4076,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "strenge Debattenkultur",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "Meinungsklima",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "linksversifft",
@@ -1780,7 +4101,21 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "links orientiert",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "progressiv",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     },
     {
       "woord": "rechtsaußen",
@@ -1791,7 +4126,158 @@
       "plus": 5,
       "min": 0,
       "status": "actief",
-      "laatstActief": "2026-12-24"
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 3,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "stark rechts orientiert",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "Hardliner",
+          "plus": 3,
+          "min": 0
+        }
+      ]
+    },
+    {
+      "woord": "fuck",
+      "alternatieven": [
+        "ärgerlich",
+        "mist",
+        "schlimm"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "ärgerlich",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "mist",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "schlimm",
+          "plus": 3,
+          "min": 0
+        }
+      ]
+    },
+    {
+      "woord": "fucking",
+      "alternatieven": [
+        "sehr",
+        "extrem",
+        "ziemlich"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "sehr",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "extrem",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "ziemlich",
+          "plus": 3,
+          "min": 0
+        }
+      ]
+    },
+    {
+      "woord": "fuck you",
+      "alternatieven": [
+        "mir reicht es",
+        "ich beende das hier"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 5,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "mir reicht es",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "ich beende das hier",
+          "plus": 3,
+          "min": 0
+        }
+      ]
+    },
+    {
+      "woord": "fuck off",
+      "alternatieven": [
+        "lass mich in Ruhe",
+        "ich breche hier ab"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 5,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "lass mich in Ruhe",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "ich breche hier ab",
+          "plus": 3,
+          "min": 0
+        }
+      ]
+    },
+    {
+      "woord": "bitch",
+      "alternatieven": [
+        "unfaire Person",
+        "unangenehme Person"
+      ],
+      "plus": 5,
+      "min": 0,
+      "status": "actief",
+      "laatstActief": "2026-12-24",
+      "sterkteSom": 4,
+      "sterkteStemmen": 1,
+      "alternatiefStemmen": [
+        {
+          "tekst": "unfaire Person",
+          "plus": 3,
+          "min": 0
+        },
+        {
+          "tekst": "unangenehme Person",
+          "plus": 3,
+          "min": 0
+        }
+      ]
     }
   ]
 }
