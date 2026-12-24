@@ -1,6 +1,6 @@
 {
-  "name": "10 — Rustiger typen, zelfde mening",
-  "short_name": "10",
+  "name": "10 seconds — Rustiger typen, zelfde mening",
+  "short_name": "10s",
   "description": "Lokale tooncheck in je browser en AI-hulp pas na jouw klik.",
   "start_url": "./app.html",
   "scope": "./",

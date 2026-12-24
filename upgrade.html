@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>10: AI-strippenkaart</title>
+<title>10 seconds: AI-strippenkaart</title>
 <style>
 body { font: 16px/1.5 Arial, sans-serif; color: #111111; background: #ffffff; margin: 0; padding: 24px 16px; }
 main { max-width: 560px; margin: 0 auto; }
@@ -27,7 +27,7 @@ a { color: inherit; }
 <body>
 <main>
   <div class="boven">
-    <h1><span class="logo">10</span> <span data-nl>AI-strippenkaart</span><span data-en hidden>AI credit bundle</span></h1>
+    <h1><span class="logo">10 seconds</span> <span data-nl>AI-strippenkaart</span><span data-en hidden>AI credit bundle</span></h1>
     <div class="taal-groep" role="group" aria-label="Taal / Language">
       <button type="button" class="taal-btn actief" data-lang="nl">NL</button>
       <button type="button" class="taal-btn" data-lang="en">EN</button>
@@ -40,8 +40,8 @@ a { color: inherit; }
     <h2>Wat is gratis?</h2>
     <ul>
       <li>De lokale woordenbank is altijd gratis. Die werkt op je eigen apparaat en stuurt niets weg.</li>
-      <li>10 AI (tooncheck + 3 herschrijfsuggesties) kun je gratis testen zolang het gratis tegoed loopt.</li>
-      <li>10 AI stuurt alleen tekst als jij zelf op de knop <strong>10 AI</strong> klikt.</li>
+      <li>10s AI (tooncheck + 3 herschrijfsuggesties) kun je gratis testen zolang het gratis tegoed loopt.</li>
+      <li>10s AI stuurt alleen tekst als jij zelf op de knop <strong>10s AI</strong> klikt.</li>
     </ul>
 
     <div class="prijs">
@@ -49,7 +49,7 @@ a { color: inherit; }
       <ul>
         <li>Eenmalig, geen abonnement</li>
         <li>Onbeperkt geldig</li>
-        <li>1 strip per klik op 10 AI</li>
+        <li>1 strip per klik op 10s AI</li>
       </ul>
 
       <h3>Betalen met iDEAL / Bancontact (via bunq.me)</h3>
@@ -60,12 +60,12 @@ a { color: inherit; }
 
     <h2>Code in de extensie plakken</h2>
     <ol>
-      <li>Klik in je browser op het <strong>10</strong>-icoon.</li>
+      <li>Klik in je browser op het <strong>10 seconds</strong>-icoon.</li>
       <li>Open <strong>Strippenkaart-code</strong>.</li>
       <li>Plak je code en klik op <strong>Opslaan</strong>. Je ziet meteen hoeveel strippen je nog hebt.</li>
     </ol>
 
-    <p><small>10 is een los pakket, los van Power Braintrainer. <a href="./">Startpagina</a> · <a href="woordenlijst.html">Openbare woordenlijst &amp; stemmen</a> · <a href="privacy.html">Privacy</a></small></p>
+    <p><small>10 seconds is een los pakket, los van Power Braintrainer. <a href="./">Startpagina</a> · <a href="woordenlijst.html">Openbare woordenlijst &amp; stemmen</a> · <a href="privacy.html">Privacy</a></small></p>
   </div>
 
   <div data-en hidden>
@@ -74,8 +74,8 @@ a { color: inherit; }
     <h2>What is free?</h2>
     <ul>
       <li>The local word list is always free. It runs on your own device and sends nothing away.</li>
-      <li>You can try 10 AI (tone check + 3 rewrite suggestions) for free while the free quota lasts.</li>
-      <li>10 AI only sends text when you click the <strong>10 AI</strong> button yourself.</li>
+      <li>You can try 10s AI (tone check + 3 rewrite suggestions) for free while the free quota lasts.</li>
+      <li>10s AI only sends text when you click the <strong>10s AI</strong> button yourself.</li>
     </ul>
 
     <div class="prijs">
@@ -83,7 +83,7 @@ a { color: inherit; }
       <ul>
         <li>One-time payment, no subscription</li>
         <li>Valid indefinitely</li>
-        <li>1 credit per click on 10 AI</li>
+        <li>1 credit per click on 10s AI</li>
       </ul>
 
       <h3>Pay with iDEAL / Bancontact (via bunq.me)</h3>
@@ -94,12 +94,12 @@ a { color: inherit; }
 
     <h2>Paste the code in the extension</h2>
     <ol>
-      <li>Click the <strong>10</strong> icon in your browser.</li>
+      <li>Click the <strong>10 seconds</strong> icon in your browser.</li>
       <li>Open <strong>Credit-bundle code</strong>.</li>
       <li>Paste your code and click <strong>Save</strong>. You immediately see how many credits you have left.</li>
     </ol>
 
-    <p><small>10 is a separate package, separate from Power Braintrainer. <a href="./">Home page</a> · <a href="woordenlijst.html">Public word list &amp; voting</a> · <a href="privacy.html">Privacy</a></small></p>
+    <p><small>10 seconds is a separate package, separate from Power Braintrainer. <a href="./">Home page</a> · <a href="woordenlijst.html">Public word list &amp; voting</a> · <a href="privacy.html">Privacy</a></small></p>
   </div>
 </main>
 <script>
@@ -114,7 +114,7 @@ a { color: inherit; }
     taal = l === 'en' ? 'en' : 'nl';
     try { localStorage.setItem('tien_site_taal', taal); } catch (_) {}
     document.documentElement.lang = taal;
-    document.title = taal === 'en' ? '10: AI credit bundle' : '10: AI-strippenkaart';
+    document.title = taal === 'en' ? '10 seconds: AI credit bundle' : '10 seconds: AI-strippenkaart';
     document.querySelectorAll('[data-nl]').forEach(function (e) { e.hidden = taal !== 'nl'; });
     document.querySelectorAll('[data-en]').forEach(function (e) { e.hidden = taal !== 'en'; });
     document.querySelectorAll('.taal-btn').forEach(function (b) { b.classList.toggle('actief', b.dataset.lang === taal); });

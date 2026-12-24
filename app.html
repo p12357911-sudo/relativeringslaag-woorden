@@ -3,13 +3,13 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>10 · Mobiele web-app</title>
-<meta name="description" content="10 op je telefoon: tekst plakken, lokaal checken op felle woorden, en alleen na jouw klik een AI-tooncheck met 3 herschrijfsuggesties.">
+<title>10 seconds · Mobiele web-app</title>
+<meta name="description" content="10 seconds op je telefoon: tekst plakken, lokaal checken op felle woorden, en alleen na jouw klik een AI-tooncheck met 3 herschrijfsuggesties.">
 <meta name="theme-color" content="#111111">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="default">
-<meta name="apple-mobile-web-app-title" content="10">
+<meta name="apple-mobile-web-app-title" content="10 seconds">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" type="image/png" sizes="128x128" href="icons/icon-128.png">
 <link rel="apple-touch-icon" sizes="192x192" href="icons/icon-192.png">
@@ -69,7 +69,7 @@ footer { margin-top: 22px; padding-top: 12px; border-top: 1px solid var(--line);
     <div class="brand">
       <img src="icons/icon-128.png" width="38" height="38" alt="">
       <div>
-        <h1>10</h1>
+        <h1>10 seconds</h1>
         <p data-i18n="sub">Mobiele web-app · plakken, checken, kopiëren</p>
       </div>
     </div>
@@ -90,7 +90,7 @@ footer { margin-top: 22px; padding-top: 12px; border-top: 1px solid var(--line);
 
     <div class="rij">
       <button type="button" id="btnKopieer" class="btn primair" data-i18n="kopieerTekst">Kopieer tekst</button>
-      <button type="button" id="btnAi" class="btn" data-i18n="ai">10 AI: tooncheck + 3 suggesties</button>
+      <button type="button" id="btnAi" class="btn" data-i18n="ai">10s AI: tooncheck + 3 suggesties</button>
     </div>
 
     <div id="status" class="status" aria-live="polite"></div>
@@ -113,7 +113,7 @@ footer { margin-top: 22px; padding-top: 12px; border-top: 1px solid var(--line);
       <ol>
         <li data-i18n="homeIos">iPhone (Safari): tik op het Deel-icoon en kies "Zet op beginscherm".</li>
         <li data-i18n="homeAndroid">Android (Chrome): tik op het menu (⋮) en kies "Toevoegen aan startscherm".</li>
-        <li data-i18n="homeGebruik">Gebruik: kopieer een bericht in WhatsApp, X of Instagram, open 10, tik op Plakken, pas zo nodig aan en tik op Kopieer tekst. Plak het daarna terug in de app.</li>
+        <li data-i18n="homeGebruik">Gebruik: kopieer een bericht in WhatsApp, X of Instagram, open 10 seconds, tik op Plakken, pas zo nodig aan en tik op Kopieer tekst. Plak het daarna terug in de app.</li>
       </ol>
     </details>
   </main>
@@ -122,6 +122,7 @@ footer { margin-top: 22px; padding-top: 12px; border-top: 1px solid var(--line);
     <a href="index.html" data-i18n="navStart">Startpagina</a>
     <a href="instructie.html" data-i18n="navInstructie">Instructie</a>
     <a href="upgrade.html" data-i18n="navStrip">Strippenkaart</a>
+    <a href="woordenlijst.html" data-i18n="navWoorden">Openbare woordenlijst &amp; stemmen</a>
     <a href="privacy.html" data-i18n="navPrivacy">Privacy</a>
   </footer>
 </div>
@@ -137,10 +138,10 @@ window.normTaal = function (t) { return t === 'en' ? 'en' : 'nl'; };
   const CODE_KEY = 'tien_ai_code';
   const T = {
     nl: {
-      title: '10 · Mobiele web-app', sub: 'Mobiele web-app · plakken, checken, kopiëren',
+      title: '10 seconds · Mobiele web-app', sub: 'Mobiele web-app · plakken, checken, kopiëren',
       plak: 'Plakken', wis: 'Wissen', lblTekst: 'Jouw tekst', placeholder: 'Plak of typ hier je bericht…',
       kopieerTekst: 'Kopieer tekst', kopieer: 'Kopiëren', gekopieerd: 'Gekopieerd', overnemen: 'Overnemen',
-      ai: '10 AI: tooncheck + 3 suggesties', aiBezig: 'AI is bezig…', tooncheckKop: 'Tooncheck',
+      ai: '10s AI: tooncheck + 3 suggesties', aiBezig: 'AI is bezig…', tooncheckKop: 'Tooncheck',
       leeg: 'Nog geen tekst.', schoon: 'Geen felle woorden gevonden.', gevonden: n => n + (n === 1 ? ' fel woord gevonden.' : ' felle woorden gevonden.') + ' Tik op een alternatief om het te vervangen.',
       reflectie: 'Dit is een grof scheldwoord. Wil je het zo laten staan?',
       plakLeeg: 'Het klembord is leeg.', plakFout: 'Plakken lukt niet in deze browser. Houd je vinger in het tekstveld en kies "Plak".',
@@ -153,14 +154,14 @@ window.normTaal = function (t) { return t === 'en' ? 'en' : 'nl'; };
       homeKop: 'Op beginscherm zetten (iPhone / Android)',
       homeIos: 'iPhone (Safari): tik op het Deel-icoon en kies "Zet op beginscherm".',
       homeAndroid: 'Android (Chrome): tik op het menu (⋮) en kies "Toevoegen aan startscherm".',
-      homeGebruik: 'Gebruik: kopieer een bericht in WhatsApp, X of Instagram, open 10, tik op Plakken, pas zo nodig aan en tik op Kopieer tekst. Plak het daarna terug in de app.',
-      navStart: 'Startpagina', navInstructie: 'Instructie', navStrip: 'Strippenkaart', navPrivacy: 'Privacy', resterend: n => 'Nog ' + n + ' strippen.'
+      homeGebruik: 'Gebruik: kopieer een bericht in WhatsApp, X of Instagram, open 10 seconds, tik op Plakken, pas zo nodig aan en tik op Kopieer tekst. Plak het daarna terug in de app.',
+      navStart: 'Startpagina', navInstructie: 'Instructie', navStrip: 'Strippenkaart', navWoorden: 'Openbare woordenlijst & stemmen', navPrivacy: 'Privacy', resterend: n => 'Nog ' + n + ' strippen.'
     },
     en: {
-      title: '10 · Mobile web app', sub: 'Mobile web app · paste, check, copy',
+      title: '10 seconds · Mobile web app', sub: 'Mobile web app · paste, check, copy',
       plak: 'Paste', wis: 'Clear', lblTekst: 'Your text', placeholder: 'Paste or type your message here…',
       kopieerTekst: 'Copy text', kopieer: 'Copy', gekopieerd: 'Copied', overnemen: 'Use this',
-      ai: '10 AI: tone check + 3 suggestions', aiBezig: 'AI is working…', tooncheckKop: 'Tone check',
+      ai: '10s AI: tone check + 3 suggestions', aiBezig: 'AI is working…', tooncheckKop: 'Tone check',
       leeg: 'No text yet.', schoon: 'No harsh words found.', gevonden: n => n + (n === 1 ? ' harsh word found.' : ' harsh words found.') + ' Tap an alternative to replace it.',
       reflectie: 'This is strong profanity. Do you want to keep it?',
       plakLeeg: 'The clipboard is empty.', plakFout: 'Pasting is not allowed in this browser. Press and hold in the text field and choose "Paste".',
@@ -173,8 +174,8 @@ window.normTaal = function (t) { return t === 'en' ? 'en' : 'nl'; };
       homeKop: 'Add to home screen (iPhone / Android)',
       homeIos: 'iPhone (Safari): tap the Share icon and choose "Add to Home Screen".',
       homeAndroid: 'Android (Chrome): tap the menu (⋮) and choose "Add to Home screen".',
-      homeGebruik: 'How to use: copy a message in WhatsApp, X or Instagram, open 10, tap Paste, edit if needed and tap Copy text. Then paste it back into the app.',
-      navStart: 'Home', navInstructie: 'Instructions', navStrip: 'Credit bundle', navPrivacy: 'Privacy', resterend: n => n + ' credits left.'
+      homeGebruik: 'How to use: copy a message in WhatsApp, X or Instagram, open 10 seconds, tap Paste, edit if needed and tap Copy text. Then paste it back into the app.',
+      navStart: 'Home', navInstructie: 'Instructions', navStrip: 'Credit bundle', navWoorden: 'Public word list & voting', navPrivacy: 'Privacy', resterend: n => n + ' credits left.'
     }
   };
 
