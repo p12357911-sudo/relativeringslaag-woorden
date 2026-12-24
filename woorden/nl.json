@@ -1,7 +1,7 @@
 {
   "taal": "nl",
   "maxActief": 1000,
-  "bijgewerkt": "2026-12-24T23:08:14Z",
+  "bijgewerkt": "2026-12-24T23:09:03Z",
   "woorden": [
     {
       "woord": "kut",
@@ -2027,7 +2027,7 @@
         "gedoe"
       ],
       "plus": 5,
-      "min": 0,
+      "min": 1,
       "status": "actief",
       "laatstActief": "2026-12-24",
       "sterkteSom": 4,
@@ -2043,6 +2043,10 @@
           "plus": 3,
           "min": 0
         }
+      ],
+      "stemmers": [
+        "a60feb75083",
+        "i7bee0aab32"
       ]
     },
     {
