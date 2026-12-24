@@ -1,7 +1,7 @@
 {
   "taal": "nl",
   "maxActief": 1000,
-  "bijgewerkt": "2026-12-24T23:04:16Z",
+  "bijgewerkt": "2026-12-24T23:04:25Z",
   "woorden": [
     {
       "woord": "kut",
@@ -2439,7 +2439,11 @@
           "plus": 3,
           "min": 0
         }
-      ]
+      ],
+      "explosiefStemmers": [
+        "a3a1b946c63"
+      ],
+      "explosief": 1
     },
     {
       "woord": "landverraders",
