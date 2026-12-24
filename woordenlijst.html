@@ -4,78 +4,103 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>10 seconds (10s): openbare woordenlijst</title>
-<meta name="description" content="Openbare woordenbank met stevige scheldwoorden, polariserende termen, sterktescore (1-5) en rustige alternatieven voor de 10 seconds (10s) extensie.">
+<meta name="description" content="Openbare woordenbank met stevige scheldwoorden, polariserende termen en rustige alternatieven voor de 10 seconds (10s) extensie.">
 <style>
+:root { --fg: #111111; --bg: #ffffff; --zacht: #f2f2f2; --lijn: #111111; --explosief: #e8590c; --ja: #1b7a32; --nee: #b42318; }
+@media (prefers-color-scheme: dark) {
+  :root { --fg: #f2f2f2; --bg: #141414; --zacht: #242424; --lijn: #f2f2f2; --explosief: #ff922b; --ja: #6ce9a6; --nee: #fda29b; }
+}
 *, *::before, *::after { box-sizing: border-box; }
-body { margin: 0; font: 15px/1.45 Arial, sans-serif; color: #111111; background: #ffffff; }
+body { margin: 0; font: 15px/1.45 Arial, sans-serif; color: var(--fg); background: var(--bg); }
 .wrap { max-width: 820px; margin: 0 auto; padding: 20px 16px 56px; }
 h1 { font-size: 24px; margin: 0 0 6px; }
-h2 { font-size: 18px; margin: 28px 0 8px; padding-top: 14px; border-top: 1.3px solid #111111; }
+h2 { font-size: 18px; margin: 28px 0 8px; padding-top: 14px; border-top: 1.3px solid var(--lijn); }
 p { margin: 0 0 10px; }
-a { color: #111111; }
+a { color: var(--fg); }
 .nav { display: flex; flex-wrap: wrap; gap: 14px; margin: 0 0 12px; font-size: 14px; }
-.uitleg { font-size: 14px; }
+.uitleg, .klein, .leeg { font-size: 14px; }
 .taalrij { display: flex; align-items: center; gap: 8px; margin: 14px 0 4px; }
-.taalrij svg { flex-shrink: 0; }
-select, input { font: inherit; color: #111111; background: #ffffff; border: 1.3px solid #111111; border-radius: 4px; padding: 6px 8px; min-width: 0; }
-select { max-width: 100%; }
-button { font: inherit; color: #111111; background: #ffffff; cursor: pointer; border-radius: 4px; border: 1.3px solid #111111; }
-button:disabled { opacity: .45; cursor: default; }
+.taalrij svg { flex-shrink: 0; stroke: var(--fg); }
+select, input { font: inherit; color: var(--fg); background: var(--bg); border: 1.3px solid var(--lijn); border-radius: 4px; padding: 6px 8px; min-width: 0; }
+button { font: inherit; color: var(--fg); background: var(--bg); cursor: pointer; border-radius: 4px; border: 1.3px solid var(--lijn); }
+button:disabled { opacity: .4; cursor: default; }
+button:focus-visible, input:focus-visible, select:focus-visible { outline: 2px solid var(--fg); outline-offset: 2px; }
 
 .filterbalk { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin: 8px 0 12px; }
 .zoek { flex: 1 1 220px; }
 .filters { display: flex; flex-wrap: wrap; gap: 6px; }
-.filterbtn { padding: 6px 10px; font-size: 13px; background: #ffffff; }
-.filterbtn.actief { background: #111111; color: #ffffff; }
+.filterbtn { padding: 6px 10px; font-size: 13px; }
+.filterbtn.actief, button.stem.gekozen { background: var(--fg); color: var(--bg); }
 
 ul.lijst { list-style: none; margin: 0; padding: 0; }
-ul.lijst > li { padding: 12px 0; border-bottom: 1px solid #111111; }
-.rij-kop { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
-.woord { font-size: 16px; font-weight: 700; flex: 1; min-width: 120px; overflow-wrap: anywhere; }
+ul.lijst > li { border-bottom: 1px solid var(--lijn); }
+
+/* Openstaande voorstellen */
+.voorstel { padding: 10px 0; }
+.rij-kop { display: flex; align-items: center; gap: 10px; }
+.rij-kop .woord { flex: 1; min-width: 0; }
 .score { font-size: 13px; min-width: 34px; text-align: center; font-weight: 700; }
-.knoppen { display: flex; gap: 5px; flex-shrink: 0; align-items: center; }
+.knoppen { display: flex; gap: 5px; }
+button.stem { min-width: 34px; height: 30px; padding: 0 7px; font-weight: 700; }
 
-button.stem { min-width: 34px; height: 30px; padding: 0 7px; font-size: 13px; font-weight: 700; }
-button.stem.plus:hover:not(:disabled), button.stem.plus.gekozen { background: #111111; color: #ffffff; }
-button.stem.min:hover:not(:disabled), button.stem.min.gekozen { background: #111111; color: #ffffff; }
+/* Actieve woorden: één regel per woord */
+.rij { position: relative; overflow: hidden; touch-action: pan-y; }
+.hint { position: absolute; top: 0; bottom: 0; display: flex; align-items: center; padding: 0 18px; font-weight: 700; font-size: 20px; opacity: 0; }
+.hint.ja { inset-inline-start: 0; color: var(--ja); }
+.hint.nee { inset-inline-end: 0; color: var(--nee); }
+.regel { position: relative; z-index: 1; display: flex; align-items: center; gap: 6px; min-height: 46px; padding: 4px 0; background: var(--bg); }
+.rij.sleept .regel { transition: none; }
+.rij:not(.sleept) .regel { transition: transform .18s ease; }
+.woord { font-size: 16px; font-weight: 700; overflow-wrap: anywhere; }
+.regel .woord { flex: 1; min-width: 0; }
+.regel button { flex-shrink: 0; height: 34px; padding: 0; display: inline-flex; align-items: center; justify-content: center; }
+button.pijl { display: none; width: 34px; font-size: 18px; }
+button.explosief { width: 36px; border-color: transparent; background: transparent; }
+button.explosief svg { width: 24px; height: 24px; fill: none; stroke: var(--fg); stroke-width: 1.4; stroke-linejoin: round; stroke-linecap: round; }
+button.explosief.aan svg { fill: var(--explosief); stroke: var(--explosief); }
+button.a-knop { width: 34px; font-weight: 700; font-size: 16px; touch-action: manipulation; -webkit-touch-callout: none; user-select: none; -webkit-user-select: none; }
+.rij.gestemd-plus .regel { box-shadow: inset 4px 0 0 var(--ja); }
+.rij.gestemd-min .regel { box-shadow: inset -4px 0 0 var(--nee); }
+.rij.weg .regel { transform: translateX(110%) !important; opacity: 0; transition: transform .25s ease, opacity .25s ease; }
+.rij.weg.links .regel { transform: translateX(-110%) !important; }
+@media (pointer: fine) { button.pijl { display: inline-flex; } }
 
-.sterkte-rij { display: flex; align-items: center; flex-wrap: wrap; gap: 6px; margin-top: 7px; font-size: 13px; }
-.sterkte-label { margin-right: 4px; }
-.sterkte-knoppen { display: inline-flex; gap: 4px; }
-button.st-btn { width: 28px; height: 26px; padding: 0; font-size: 13px; font-weight: 700; border: 1px solid #111111; }
-button.st-btn:hover:not(:disabled), button.st-btn.gekozen { background: #111111; color: #ffffff; }
+/* Pop-ups */
+dialog { color: var(--fg); background: var(--bg); border: 1.3px solid var(--lijn); border-radius: 6px; padding: 14px; }
+dialog::backdrop { background: rgba(0, 0, 0, .45); }
+dialog.bevestig { width: min(280px, calc(100vw - 32px)); }
+dialog.alts { width: min(460px, calc(100vw - 24px)); padding: 18px; }
+dialog p { margin: 0 0 10px; }
+.dlg-knoppen { display: flex; justify-content: flex-end; gap: 8px; }
+.dlg-knoppen button { min-width: 44px; height: 36px; padding: 0 12px; font-weight: 700; }
+.dlg-kop { display: flex; align-items: flex-start; gap: 10px; margin-bottom: 10px; }
+.dlg-kop h3 { flex: 1; margin: 0; font-size: 18px; overflow-wrap: anywhere; }
+button.sluit { width: 32px; height: 32px; padding: 0; font-size: 18px; line-height: 1; flex-shrink: 0; }
+.alt-lijst { list-style: none; margin: 0 0 10px; padding: 0; }
+.alt-lijst li { display: flex; align-items: center; gap: 6px; padding: 6px 0; border-bottom: 1px solid var(--lijn); }
+.alt-lijst .alt-tekst { flex: 1; min-width: 0; font-size: 16px; overflow-wrap: anywhere; }
+.alt-lijst button { width: 34px; height: 34px; padding: 0; font-size: 18px; font-weight: 700; flex-shrink: 0; }
+.alt-lijst button.gekozen { background: var(--fg); color: var(--bg); }
+.geen-alt { font-style: italic; }
+.toevoeg-rij { display: flex; align-items: center; gap: 6px; }
+button.plus-klein { width: 28px; height: 28px; padding: 0; font-size: 18px; line-height: 1; flex-shrink: 0; }
+.toevoeg-form { display: flex; gap: 6px; flex: 1; min-width: 0; }
+.toevoeg-form input { flex: 1; }
+.toevoeg-form button { width: 36px; height: 36px; padding: 0; font-size: 18px; flex-shrink: 0; }
+.dlg-melding { min-height: 20px; margin: 8px 0 0; font-size: 14px; font-weight: 700; }
 
-.alts-blok { margin-top: 8px; display: grid; gap: 6px; }
-.alts-groep { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
-.alts-kop { font-size: 12px; font-weight: 700; text-transform: uppercase; letter-spacing: .03em; margin-right: 2px; }
-.alt-chip { display: inline-flex; align-items: center; gap: 5px; border: 1px solid #111111; border-radius: 4px; padding: 3px 6px; font-size: 13px; background: #ffffff; }
-.alt-chip.kandidaat { border-style: dashed; }
-.alt-sc { font-size: 12px; font-weight: 700; }
-button.alt-stem { width: 24px; height: 22px; padding: 0; font-size: 12px; font-weight: 700; border: 1px solid #111111; line-height: 1; }
-button.alt-stem:hover:not(:disabled), button.alt-stem.gekozen { background: #111111; color: #ffffff; }
-.geen-alt { font-size: 13px; font-style: italic; }
-
-.nieuw-alt-wrap { margin-top: 6px; display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
-button.klein-btn { padding: 3px 8px; font-size: 12px; border: 1px solid #111111; }
-.nieuw-alt-form { display: inline-flex; flex-wrap: wrap; gap: 6px; align-items: center; }
-.nieuw-alt-form input { padding: 4px 7px; font-size: 13px; width: 200px; max-width: 100%; }
-
-.leeg, .klein { font-size: 14px; }
 form.voorstel-form { display: grid; gap: 10px; }
 form.voorstel-form label { display: grid; gap: 4px; font-size: 14px; }
 .altrij { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; }
-button.verstuur { justify-self: start; padding: 8px 16px; background: #111111; color: #ffffff; font-weight: 700; }
-
+button.verstuur { justify-self: start; padding: 8px 16px; background: var(--fg); color: var(--bg); font-weight: 700; }
 .melding { min-height: 22px; font-size: 14px; font-weight: 700; }
 .melding.fout { text-decoration: underline; }
-.lijst-melding { position: sticky; top: 8px; z-index: 5; background: #111111; color: #ffffff; padding: 8px 12px; border-radius: 4px; font-size: 14px; margin-bottom: 8px; display: none; }
+.lijst-melding { position: sticky; top: 8px; z-index: 5; background: var(--fg); color: var(--bg); padding: 8px 12px; border-radius: 4px; font-size: 14px; margin-bottom: 8px; display: none; }
 .lijst-melding.zichtbaar { display: block; }
-
-footer { margin-top: 36px; padding-top: 12px; border-top: 1px solid #111111; font-size: 13px; }
+footer { margin-top: 36px; padding-top: 12px; border-top: 1px solid var(--lijn); font-size: 13px; }
 @media (max-width: 560px) {
   .altrij { grid-template-columns: minmax(0, 1fr); }
   h1 { font-size: 21px; }
-  .nieuw-alt-form input { width: 160px; }
 }
 </style>
 </head>
@@ -89,10 +114,10 @@ footer { margin-top: 36px; padding-top: 12px; border-top: 1px solid #111111; fon
     <a href="upgrade.html">10s AI-strippenkaart</a>
     <a href="privacy.html">Privacy</a>
   </nav>
-  <p class="uitleg">Platte woordenbank voor <strong>10 seconds (10s)</strong> met stevige scheldwoorden en polariserende termen per taal. Gebruikers stemmen woorden in of uit (+3 / -3), beoordelen de sterkte (1 t/m 5), en stemmen op alternatieven: de top 3 op score wordt voorgesteld in de extensie, met ruimte voor 3 extra kandidaat-alternatieven (max. 6). Zwakke alternatieven (-3) verdwijnen automatisch. Sterke termen zonder alternatief geven een korte 10-seconden-pauze.</p>
+  <p class="uitleg">Platte woordenbank voor <strong>10 seconds (10s)</strong> met stevige scheldwoorden en polariserende termen per taal. Per woord: swipe op mobiel naar rechts (of <strong>→</strong> op de laptop) als het een sterk woord is, naar links (of <strong>←</strong>) als het geen sterk woord is. Met het explosief-teken markeer je een woord als explosief. Met <strong>A</strong> bekijk je de rustige alternatieven (op mobiel: <strong>A</strong> ingedrukt houden) en kun je met <strong>+</strong> een alternatief toevoegen. Woorden die vaak worden weggestemd verdwijnen. Sterke termen zonder alternatief geven een korte 10-seconden-pauze.</p>
 
   <div class="taalrij">
-    <svg id="wereldbol" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#111111" stroke-width="1.6" role="img" aria-label="Taal kiezen"><circle cx="12" cy="12" r="9.5"/><ellipse cx="12" cy="12" rx="4.2" ry="9.5"/><path d="M2.5 12h19M4.2 7h15.6M4.2 17h15.6"/></svg>
+    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke-width="1.6" role="img" aria-label="Taal kiezen"><circle cx="12" cy="12" r="9.5"/><ellipse cx="12" cy="12" rx="4.2" ry="9.5"/><path d="M2.5 12h19M4.2 7h15.6M4.2 17h15.6"/></svg>
     <select id="taal" aria-label="Taal kiezen">
       <option value="nl">Nederlands (NL)</option>
       <option value="en">English (EN)</option>
@@ -131,7 +156,7 @@ footer { margin-top: 36px; padding-top: 12px; border-top: 1px solid #111111; fon
       <input class="zoek" id="zoek" type="search" placeholder="Zoek op woord of alternatief..." aria-label="Zoeken in actieve woorden">
       <div class="filters" role="group" aria-label="Filter actieve woorden">
         <button type="button" class="filterbtn actief" data-filter="alle">Alle</button>
-        <button type="button" class="filterbtn" data-filter="sterk">Sterkste (4–5)</button>
+        <button type="button" class="filterbtn" data-filter="explosief">Explosief</button>
         <button type="button" class="filterbtn" data-filter="zonder">Zonder alternatief</button>
       </div>
     </div>
@@ -140,15 +165,38 @@ footer { margin-top: 36px; padding-top: 12px; border-top: 1px solid #111111; fon
 
   <footer>Broncode en volledige JSON-bestanden: <a href="https://github.com/p12357911-sudo/relativeringslaag-woorden">github.com/p12357911-sudo/relativeringslaag-woorden</a>. Alleen losse woorden en stemtellers worden opgeslagen; nooit getypte teksten en nooit IP-adressen.</footer>
 </div>
+
+<dialog class="bevestig" id="bevestig" aria-labelledby="bevestigTekst">
+  <p id="bevestigTekst">Alternatieven bekijken?</p>
+  <div class="dlg-knoppen">
+    <button type="button" id="bevestigNee" aria-label="Sluiten">×</button>
+    <button type="button" id="bevestigJa">Ja</button>
+  </div>
+</dialog>
+
+<dialog class="alts" id="altsDlg" aria-labelledby="altsTitel">
+  <div class="dlg-kop">
+    <h3 id="altsTitel"></h3>
+    <button type="button" class="sluit" id="altsSluit" aria-label="Sluiten">×</button>
+  </div>
+  <ul class="alt-lijst" id="altsLijst"></ul>
+  <div class="toevoeg-rij" id="toevoegRij"></div>
+  <p class="dlg-melding" id="altsMelding" role="status" aria-live="polite"></p>
+</dialog>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="bom" viewBox="0 0 24 24"><path d="M12 2.2 14.1 7.4 19.2 4.8 16.6 9.9 21.8 12 16.6 14.1 19.2 19.2 14.1 16.6 12 21.8 9.9 16.6 4.8 19.2 7.4 14.1 2.2 12 7.4 9.9 4.8 4.8 9.9 7.4Z"/></symbol></svg>
+
 <script>
 const API = 'https://relativeringslaag-woordenbank.scheikunde-oefenen.workers.dev';
 const RAW = 'https://raw.githubusercontent.com/p12357911-sudo/relativeringslaag-woorden/main/';
 const TALEN = ['nl', 'en', 'de', 'fr', 'es', 'pt', 'ru', 'zh', 'hi', 'ar', 'id'];
 const $ = id => document.getElementById(id);
+const fijn = matchMedia('(pointer: fine)');
 let taal = 'nl';
 let actief = [];
 let filter = 'alle';
 let toastTimer = null;
+let openWoord = null;
 
 function apparaat() {
   let id = localStorage.getItem('rl-apparaat');
@@ -159,7 +207,9 @@ function gestemd() {
   try { return JSON.parse(localStorage.getItem('rl-gestemd') || '{}'); } catch { return {}; }
 }
 function bewaarStem(sleutel, waarde) {
-  const g = gestemd(); g[sleutel] = waarde; localStorage.setItem('rl-gestemd', JSON.stringify(g));
+  const g = gestemd();
+  if (waarde === null) delete g[sleutel]; else g[sleutel] = waarde;
+  localStorage.setItem('rl-gestemd', JSON.stringify(g));
 }
 function el(tag, cls, tekst) {
   const n = document.createElement(tag);
@@ -167,14 +217,15 @@ function el(tag, cls, tekst) {
   if (tekst !== undefined) n.textContent = tekst;
   return n;
 }
+function knop(cls, tekst, label) {
+  const b = el('button', cls, tekst);
+  b.type = 'button';
+  if (label) { b.title = label; b.setAttribute('aria-label', label); }
+  return b;
+}
 const score = w => (w.plus || 0) - (w.min || 0);
 const fmtScore = n => (n > 0 ? '+' : '') + n;
-
-function gemSterkte(w) {
-  const n = Number(w.sterkteStemmen) || 0;
-  const s = Number(w.sterkteSom) || 0;
-  return n > 0 ? s / n : 0;
-}
+const sleutelVan = (soort, w, extra) => taal + '|' + soort + '|' + w.woord.toLowerCase() + (extra ? '|' + extra.toLowerCase() : '');
 
 function lijstAlts(w) {
   if (Array.isArray(w.alternatiefStemmen)) {
@@ -191,13 +242,22 @@ function toonLijstMelding(tekst) {
   toastTimer = setTimeout(() => m.classList.remove('zichtbaar'), 3500);
 }
 
+async function post(pad, data) {
+  const r = await fetch(API + pad, {
+    method: 'POST', headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify({ taal, ...data, apparaat: apparaat() })
+  });
+  let d = {};
+  try { d = await r.json(); } catch {}
+  return { status: r.status, ...d };
+}
+
 async function laad() {
   $('actief').replaceChildren(el('li', 'leeg', 'Laden...'));
   $('voorstellen').replaceChildren();
   let woorden, voorstellen;
   try {
-    const r = await fetch(API + '/lijst?taal=' + taal);
-    const d = await r.json();
+    const d = await (await fetch(API + '/lijst?taal=' + taal)).json();
     if (!d.ok) throw new Error();
     woorden = d.woorden; voorstellen = d.voorstellen.items;
   } catch {
@@ -210,162 +270,94 @@ async function laad() {
   actief = (woorden.woorden || []).filter(w => w.status === 'actief').sort((a, b) => a.woord.localeCompare(b.woord, taal));
   toonActief();
   toonVoorstellen(voorstellen || []);
+  if (openWoord && $('altsDlg').open) {
+    const nieuw = actief.find(w => w.woord === openWoord.woord);
+    if (nieuw) { openWoord = nieuw; vulAlts(); }
+  }
 }
 
+// ---------- Openstaande voorstellen ----------
 function voorstelRij(item) {
-  const li = el('li');
+  const li = el('li', 'voorstel');
   const kop = el('div', 'rij-kop');
   kop.append(el('div', 'woord', item.woord));
   const sc = el('div', 'score', fmtScore(score(item)));
   sc.title = (item.plus || 0) + ' voor, ' + (item.min || 0) + ' tegen';
   const knoppen = el('div', 'knoppen');
-  const sleutel = taal + '|voorstel|' + item.woord.toLowerCase();
+  const sleutel = sleutelVan('voorstel', item);
   const eerder = gestemd()[sleutel];
   for (const [richting, teken, label] of [['plus', '+', 'Steunen'], ['min', '−', 'Wegstemmen']]) {
-    const b = el('button', 'stem ' + richting + (eerder === richting ? ' gekozen' : ''), teken);
-    b.type = 'button';
-    b.title = label;
-    b.setAttribute('aria-label', label + ': ' + item.woord);
+    const b = knop('stem ' + richting + (eerder === richting ? ' gekozen' : ''), teken, label + ': ' + item.woord);
     b.disabled = Boolean(eerder);
-    b.addEventListener('click', () => stemWoord(item, 'voorstel', richting, sleutel, knoppen));
+    b.addEventListener('click', async () => {
+      knoppen.querySelectorAll('button').forEach(x => { x.disabled = true; });
+      try {
+        const d = await post('/stem', { woord: item.woord, richting, bron: 'voorstel' });
+        if (d.ok || d.status === 409) bewaarStem(sleutel, richting);
+        toonLijstMelding(d.ok ? 'Stem op "' + item.woord + '" geteld.' : d.reden);
+        await laad();
+      } catch {
+        toonLijstMelding('Stemmen lukt nu niet. Probeer het later opnieuw.');
+        knoppen.querySelectorAll('button').forEach(x => { x.disabled = false; });
+      }
+    });
     knoppen.append(b);
   }
   kop.append(sc, knoppen);
   li.append(kop);
-  const alts = Array.isArray(item.alternatieven) && item.alternatieven.length
-    ? item.alternatieven.join(', ')
-    : 'Alleen 10s-pauze (geen vervanging)';
-  li.append(el('div', 'klein', alts));
+  li.append(el('div', 'klein', Array.isArray(item.alternatieven) && item.alternatieven.length ? item.alternatieven.join(', ') : 'Alleen 10s-pauze (geen vervanging)'));
   return li;
 }
 
-function maakAltChip(w, a, isKandidaat) {
-  const chip = el('span', 'alt-chip' + (isKandidaat ? ' kandidaat' : ''));
-  chip.append(el('span', '', a.tekst));
-  const sc = el('span', 'alt-sc', fmtScore(score(a)));
-  sc.title = (a.plus || 0) + ' voor, ' + (a.min || 0) + ' tegen';
-  chip.append(sc);
-  const sleutel = taal + '|alt|' + w.woord.toLowerCase() + '|' + a.tekst.toLowerCase();
-  const eerder = gestemd()[sleutel];
-  for (const [richting, teken, label] of [['plus', '+', 'Goed alternatief'], ['min', '−', 'Slecht alternatief']]) {
-    const b = el('button', 'alt-stem' + (eerder === richting ? ' gekozen' : ''), teken);
-    b.type = 'button';
-    b.title = label;
-    b.setAttribute('aria-label', label + ' "' + a.tekst + '" voor ' + w.woord);
-    b.disabled = Boolean(eerder);
-    b.addEventListener('click', () => stemAlternatief(w, a, richting, sleutel, chip));
-    chip.append(b);
-  }
-  return chip;
+function toonVoorstellen(items) {
+  $('voorstellen').replaceChildren(...(items.length ? items.map(voorstelRij) : [el('li', 'leeg', 'Er staan nu geen voorstellen open.')]));
+}
+
+// ---------- Actieve woorden: één regel ----------
+function bomIcoon() {
+  const svg = document.createElementNS('http://www.w3.org/2000/svg', 'svg');
+  const use = document.createElementNS('http://www.w3.org/2000/svg', 'use');
+  use.setAttribute('href', '#bom');
+  svg.append(use);
+  svg.setAttribute('aria-hidden', 'true');
+  return svg;
 }
 
 function actiefRij(w) {
-  const li = el('li');
+  const li = el('li', 'rij');
   const g = gestemd();
+  const eerder = g[sleutelVan('actief', w)];
+  if (eerder) li.classList.add('gestemd-' + eerder);
+  li.append(el('span', 'hint ja', '+1'), el('span', 'hint nee', '−1'));
 
-  // 1. Woord + in/uit stemmen
-  const kop = el('div', 'rij-kop');
-  kop.append(el('div', 'woord', w.woord));
-  const sc = el('div', 'score', fmtScore(score(w)));
-  sc.title = (w.plus || 0) + ' erin, ' + (w.min || 0) + ' eruit';
-  const knoppen = el('div', 'knoppen');
-  const sleutel = taal + '|actief|' + w.woord.toLowerCase();
-  const eerder = g[sleutel];
-  for (const [richting, teken, label] of [['plus', '+' + (w.plus || 0), 'Erin houden'], ['min', '−' + (w.min || 0), 'Eruit stemmen']]) {
-    const b = el('button', 'stem ' + richting + (eerder === richting ? ' gekozen' : ''), teken);
-    b.type = 'button';
-    b.title = label;
-    b.setAttribute('aria-label', label + ': ' + w.woord);
-    b.disabled = Boolean(eerder);
-    b.addEventListener('click', () => stemWoord(w, 'actief', richting, sleutel, knoppen));
-    knoppen.append(b);
-  }
-  kop.append(sc, knoppen);
-  li.append(kop);
+  const regel = el('div', 'regel');
+  const links = knop('pijl', '←', 'Geen sterk woord (−1): ' + w.woord);
+  const rechts = knop('pijl', '→', 'Wel sterk woord (+1): ' + w.woord);
+  links.addEventListener('click', () => stemSterk(w, 'min', li));
+  rechts.addEventListener('click', () => stemSterk(w, 'plus', li));
+  if (eerder) { links.disabled = true; rechts.disabled = true; }
 
-  // 2. Sterkte 1-5 gemiddelde + knoppen
-  const stRij = el('div', 'sterkte-rij');
-  const gem = gemSterkte(w);
-  const nSt = Number(w.sterkteStemmen) || 0;
-  const gemTekst = nSt ? gem.toFixed(1).replace('.', ',') + ' / 5 (' + nSt + ')' : 'nog geen stem';
-  stRij.append(el('span', 'sterkte-label', 'Sterkte: ' + gemTekst));
-  const stKnoppen = el('span', 'sterkte-knoppen');
-  const stSleutel = taal + '|sterkte|' + w.woord.toLowerCase();
-  const stEerder = g[stSleutel];
-  for (let v = 1; v <= 5; v++) {
-    const b = el('button', 'st-btn' + (Number(stEerder) === v ? ' gekozen' : ''), String(v));
-    b.type = 'button';
-    b.title = 'Beoordeel sterkte ' + v + ' van 5';
-    b.setAttribute('aria-label', 'Sterkte ' + v + ' voor ' + w.woord);
-    b.disabled = Boolean(stEerder);
-    b.addEventListener('click', () => stemSterkte(w, v, stSleutel, stKnoppen));
-    stKnoppen.append(b);
-  }
-  stRij.append(stKnoppen);
-  li.append(stRij);
+  const bom = knop('explosief', null, 'Explosief: ' + w.woord);
+  bom.append(bomIcoon());
+  const aan = g[sleutelVan('explosief', w)] === 'aan';
+  bom.classList.toggle('aan', aan);
+  bom.setAttribute('aria-pressed', String(aan));
+  bom.addEventListener('click', () => wisselExplosief(w, bom));
 
-  // 3. Alternatieven (top 3 actief + tot 3 kandidaten)
-  const altsBlok = el('div', 'alts-blok');
-  const alleAlts = lijstAlts(w);
-  const top3 = alleAlts.slice(0, 3);
-  const kandidaten = alleAlts.slice(3, 6);
+  const a = knop('a-knop', 'A', 'Alternatieven voor ' + w.woord);
+  koppelA(a, w);
 
-  if (!top3.length) {
-    altsBlok.append(el('div', 'geen-alt', 'Alleen 10s-pauze (geen vervanging)'));
-  } else {
-    const topGroep = el('div', 'alts-groep');
-    topGroep.append(el('span', 'alts-kop', 'Top 3:'));
-    for (const a of top3) topGroep.append(maakAltChip(w, a, false));
-    altsBlok.append(topGroep);
-  }
-
-  if (kandidaten.length) {
-    const kandGroep = el('div', 'alts-groep');
-    kandGroep.append(el('span', 'alts-kop', 'Kandidaten:'));
-    for (const a of kandidaten) kandGroep.append(maakAltChip(w, a, true));
-    altsBlok.append(kandGroep);
-  }
-
-  if (alleAlts.length < 6) {
-    const wrap = el('div', 'nieuw-alt-wrap');
-    const toggle = el('button', 'klein-btn', '+ Alternatief voorstellen');
-    toggle.type = 'button';
-    toggle.addEventListener('click', () => {
-      const form = el('form', 'nieuw-alt-form');
-      const inp = el('input');
-      inp.type = 'text';
-      inp.maxLength = 40;
-      inp.required = true;
-      inp.placeholder = 'Rustig alternatief...';
-      inp.setAttribute('aria-label', 'Nieuw alternatief voor ' + w.woord);
-      const ok = el('button', 'klein-btn', 'Toevoegen');
-      ok.type = 'submit';
-      const ann = el('button', 'klein-btn', 'Annuleren');
-      ann.type = 'button';
-      ann.addEventListener('click', () => wrap.replaceChildren(toggle));
-      form.addEventListener('submit', async e => {
-        e.preventDefault();
-        const tekst = inp.value.trim();
-        if (!tekst) return;
-        ok.disabled = true;
-        await stelAlternatiefVoor(w, tekst, wrap, toggle);
-      });
-      form.append(inp, ok, ann);
-      wrap.replaceChildren(form);
-      inp.focus();
-    });
-    wrap.append(toggle);
-    altsBlok.append(wrap);
-  }
-
-  li.append(altsBlok);
+  regel.append(links, el('div', 'woord', w.woord), bom, a, rechts);
+  li.append(regel);
+  koppelSwipe(li, regel, w);
   return li;
 }
 
 function toonActief() {
   const q = $('zoek').value.trim().toLowerCase();
+  const g = gestemd();
   const lijst = actief.filter(w => {
-    if (filter === 'sterk' && gemSterkte(w) < 4) return false;
+    if (filter === 'explosief' && !(w.explosief > 0 || g[sleutelVan('explosief', w)] === 'aan')) return false;
     if (filter === 'zonder' && lijstAlts(w).length > 0) return false;
     if (!q) return true;
     return w.woord.toLowerCase().includes(q) || lijstAlts(w).some(a => a.tekst.toLowerCase().includes(q));
@@ -374,77 +366,235 @@ function toonActief() {
   $('actief').replaceChildren(...(lijst.length ? lijst.map(actiefRij) : [el('li', 'leeg', 'Geen woorden gevonden.')]));
 }
 
-function toonVoorstellen(items) {
-  $('voorstellen').replaceChildren(...(items.length ? items.map(voorstelRij) : [el('li', 'leeg', 'Er staan nu geen voorstellen open.')]));
-}
-
-async function stemWoord(item, bron, richting, sleutel, knoppen) {
-  knoppen.querySelectorAll('button').forEach(b => { b.disabled = true; });
+// Stem: rechts / → = plus (+1, wel sterk woord), links / ← = min (−1, geen sterk woord).
+async function stemSterk(w, richting, li) {
+  const sleutel = sleutelVan('actief', w);
+  if (gestemd()[sleutel] || li.dataset.bezig) return;
+  li.dataset.bezig = '1';
+  li.querySelectorAll('.pijl').forEach(b => { b.disabled = true; });
+  li.classList.add('gestemd-' + richting);
   try {
-    const r = await fetch(API + '/stem', {
-      method: 'POST', headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify({ taal, woord: item.woord, richting, bron, apparaat: apparaat() })
-    });
-    const d = await r.json();
-    if (d.ok || r.status === 409) bewaarStem(sleutel, richting);
-    toonLijstMelding(d.ok ? 'Stem op "' + item.woord + '" geteld.' : d.reden);
-    await laad();
+    const d = await post('/stem', { woord: w.woord, richting, bron: 'actief' });
+    if (d.ok || d.status === 409) bewaarStem(sleutel, richting);
+    if (d.ok) {
+      w[richting] = (w[richting] || 0) + 1;
+      toonLijstMelding((richting === 'plus' ? '+1 (wel sterk woord)' : '−1 (geen sterk woord)') + ' geteld voor "' + w.woord + '".');
+      li.classList.add('weg');
+      if (richting === 'min') li.classList.add('links');
+      setTimeout(() => li.remove(), 260);
+    } else {
+      toonLijstMelding(d.reden || 'Stemmen lukt nu niet.');
+      if (d.status !== 409) { li.classList.remove('gestemd-' + richting); li.querySelectorAll('.pijl').forEach(b => { b.disabled = false; }); }
+    }
   } catch {
     toonLijstMelding('Stemmen lukt nu niet. Probeer het later opnieuw.');
-    knoppen.querySelectorAll('button').forEach(b => { b.disabled = false; });
+    li.classList.remove('gestemd-' + richting);
+    li.querySelectorAll('.pijl').forEach(b => { b.disabled = false; });
   }
+  delete li.dataset.bezig;
 }
 
-async function stemSterkte(w, waarde, sleutel, knoppen) {
-  knoppen.querySelectorAll('button').forEach(b => { b.disabled = true; });
+async function wisselExplosief(w, bom) {
+  const sleutel = sleutelVan('explosief', w);
+  const aan = gestemd()[sleutel] !== 'aan';
+  bom.disabled = true;
+  bom.classList.toggle('aan', aan);
   try {
-    const r = await fetch(API + '/sterkte', {
-      method: 'POST', headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify({ taal, woord: w.woord, waarde, apparaat: apparaat() })
-    });
-    const d = await r.json();
-    if (d.ok || r.status === 409) bewaarStem(sleutel, waarde);
-    toonLijstMelding(d.ok ? 'Sterkte ' + waarde + '/5 opgeslagen voor "' + w.woord + '".' : d.reden);
-    await laad();
+    const d = await post('/explosief', { woord: w.woord, aan });
+    if (d.ok) {
+      bewaarStem(sleutel, aan ? 'aan' : null);
+      w.explosief = d.explosief;
+      bom.setAttribute('aria-pressed', String(aan));
+      toonLijstMelding('"' + w.woord + '" is ' + (aan ? 'gemarkeerd als explosief.' : 'niet meer explosief.'));
+    } else {
+      bom.classList.toggle('aan', !aan);
+      toonLijstMelding(d.reden || 'Opslaan lukt nu niet.');
+    }
   } catch {
-    toonLijstMelding('Sterkte opslaan lukt nu niet. Probeer het later opnieuw.');
-    knoppen.querySelectorAll('button').forEach(b => { b.disabled = false; });
+    bom.classList.toggle('aan', !aan);
+    toonLijstMelding('Opslaan lukt nu niet. Probeer het later opnieuw.');
+  }
+  bom.disabled = false;
+}
+
+// Swipen (touch): horizontaal = stem, verticaal = gewoon scrollen.
+function koppelSwipe(li, regel, w) {
+  let x0 = 0, y0 = 0, dx = 0, richting = null;
+  const drempel = () => Math.min(90, li.clientWidth * 0.28);
+  const hints = li.querySelectorAll('.hint');
+  const einde = () => {
+    li.classList.remove('sleept');
+    regel.style.transform = '';
+    hints.forEach(h => { h.style.opacity = 0; });
+  };
+  li.addEventListener('touchstart', e => {
+    if (e.touches.length !== 1 || e.target.closest('button')) { richting = 'nee'; return; }
+    x0 = e.touches[0].clientX; y0 = e.touches[0].clientY; dx = 0; richting = null;
+  }, { passive: true });
+  li.addEventListener('touchmove', e => {
+    if (richting === 'nee' || gestemd()[sleutelVan('actief', w)]) return;
+    const mx = e.touches[0].clientX - x0, my = e.touches[0].clientY - y0;
+    if (!richting) {
+      if (Math.abs(mx) < 8 && Math.abs(my) < 8) return;
+      richting = Math.abs(mx) > Math.abs(my) * 1.2 ? 'h' : 'nee';
+      if (richting === 'h') li.classList.add('sleept');
+    }
+    if (richting !== 'h') return;
+    e.preventDefault();
+    dx = mx;
+    regel.style.transform = 'translateX(' + dx + 'px)';
+    const deel = Math.min(1, Math.abs(dx) / drempel());
+    hints[0].style.opacity = dx > 0 ? deel : 0;
+    hints[1].style.opacity = dx < 0 ? deel : 0;
+  }, { passive: false });
+  li.addEventListener('touchend', () => {
+    if (richting === 'h' && Math.abs(dx) >= drempel()) stemSterk(w, dx > 0 ? 'plus' : 'min', li);
+    einde();
+    richting = 'nee';
+  });
+  li.addEventListener('touchcancel', () => { einde(); richting = 'nee'; });
+}
+
+// ---------- A-knop ----------
+let langTimer = null, langOpen = false, vraagWoord = null;
+let netOpen = false; // negeert de klik die hoort bij het loslaten na lang indrukken
+
+function koppelA(a, w) {
+  a.addEventListener('click', e => {
+    if (langOpen) { langOpen = false; e.preventDefault(); return; }
+    if (!fijn.matches && e.detail !== 0) return; // touch: alleen lang indrukken
+    openAlts(w);
+  });
+  a.addEventListener('contextmenu', e => { if (!fijn.matches) e.preventDefault(); });
+  a.addEventListener('pointerdown', e => {
+    if (fijn.matches || e.pointerType === 'mouse') return;
+    clearTimeout(langTimer);
+    langTimer = setTimeout(() => { langTimer = null; toonBevestiging(w, a); }, 350);
+  });
+  const stop = () => { clearTimeout(langTimer); langTimer = null; };
+  a.addEventListener('pointercancel', stop);
+  a.addEventListener('pointerleave', stop);
+}
+
+function toonBevestiging(w, a) {
+  vraagWoord = w;
+  langOpen = true;
+  const dlg = $('bevestig');
+  dlg.showModal();
+  netOpen = true;
+  setTimeout(() => { netOpen = false; }, 500);
+  const r = a.getBoundingClientRect();
+  dlg.style.position = 'fixed';
+  dlg.style.margin = '0';
+  dlg.style.left = Math.max(8, Math.min(innerWidth - dlg.offsetWidth - 8, r.right - dlg.offsetWidth)) + 'px';
+  dlg.style.top = Math.max(8, r.top - dlg.offsetHeight - 6) + 'px';
+  if (navigator.vibrate) navigator.vibrate(15);
+}
+
+// Na het loslaten blijft de vraag staan: tik op Ja opent de alternatieven, × of ernaast tikken sluit.
+$('bevestigJa').addEventListener('click', () => { $('bevestig').close(); openAlts(vraagWoord); });
+$('bevestigNee').addEventListener('click', () => $('bevestig').close());
+$('bevestig').addEventListener('click', e => { if (e.target === $('bevestig') && !netOpen) $('bevestig').close(); });
+$('bevestig').addEventListener('cancel', () => {});
+
+// ---------- Alternatieven-popup ----------
+function openAlts(w) {
+  if (!w) return;
+  openWoord = w;
+  $('altsMelding').textContent = '';
+  vulAlts();
+  if (!$('altsDlg').open) $('altsDlg').showModal();
+}
+
+function vulAlts(toonForm) {
+  const w = openWoord;
+  $('altsTitel').textContent = w.woord;
+  const alle = lijstAlts(w);
+  const top = alle.slice(0, 3);
+  const g = gestemd();
+  const rijen = top.map(alt => {
+    const li = el('li');
+    li.append(el('span', 'alt-tekst', alt.tekst));
+    const sleutel = sleutelVan('alt', w, alt.tekst);
+    const eerder = g[sleutel];
+    for (const [richting, teken, label] of [['min', '−', 'Slecht alternatief'], ['plus', '+', 'Goed alternatief']]) {
+      const b = knop(eerder === richting ? 'gekozen' : '', teken, label + ': ' + alt.tekst);
+      b.disabled = Boolean(eerder);
+      b.addEventListener('click', () => stemAlternatief(w, alt, richting, sleutel));
+      li.append(b);
+    }
+    return li;
+  });
+  if (!rijen.length) {
+    const li = el('li');
+    li.append(el('span', 'alt-tekst geen-alt', 'Geen alternatief: alleen een 10-seconden-pauze.'));
+    rijen.push(li);
+  }
+  $('altsLijst').replaceChildren(...rijen);
+
+  const rij = $('toevoegRij');
+  rij.replaceChildren();
+  if (alle.length >= 6) {
+    rij.append(el('span', 'klein', 'Er staan al 6 alternatieven bij dit woord.'));
+    return;
+  }
+  const plus = knop('plus-klein', '+', 'Alternatief toevoegen');
+  plus.addEventListener('click', () => vulAlts(true));
+  rij.append(plus);
+  if (toonForm) {
+    plus.hidden = true;
+    const form = el('form', 'toevoeg-form');
+    const inp = el('input');
+    inp.type = 'text'; inp.maxLength = 40; inp.required = true;
+    inp.placeholder = 'Rustig alternatief...';
+    inp.setAttribute('aria-label', 'Nieuw alternatief voor ' + w.woord);
+    const ok = knop('', '✓', 'Toevoegen');
+    ok.type = 'submit';
+    form.append(inp, ok);
+    form.addEventListener('submit', e => { e.preventDefault(); stelAlternatiefVoor(w, inp.value.trim(), ok); });
+    rij.append(form);
+    inp.focus();
   }
 }
 
-async function stemAlternatief(w, a, richting, sleutel, chip) {
-  chip.querySelectorAll('button').forEach(b => { b.disabled = true; });
+async function stemAlternatief(w, alt, richting, sleutel) {
   try {
-    const r = await fetch(API + '/alternatief-stem', {
-      method: 'POST', headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify({ taal, woord: w.woord, alternatief: a.tekst, richting, apparaat: apparaat() })
-    });
-    const d = await r.json();
-    if (d.ok || r.status === 409) bewaarStem(sleutel, richting);
-    toonLijstMelding(d.ok ? (d.uitkomst === 'verwijderd' ? 'Alternatief "' + a.tekst + '" is uitgefaseerd.' : 'Stem op alternatief "' + a.tekst + '" geteld.') : d.reden);
-    await laad();
+    const d = await post('/alternatief-stem', { woord: w.woord, alternatief: alt.tekst, richting });
+    if (d.ok || d.status === 409) bewaarStem(sleutel, richting);
+    if (d.ok) alt[richting] = (alt[richting] || 0) + 1;
+    vulAlts();
+    $('altsMelding').textContent = d.ok ? (d.uitkomst === 'verwijderd' ? 'Alternatief "' + alt.tekst + '" is uitgefaseerd.' : 'Stem op "' + alt.tekst + '" geteld.') : (d.reden || '');
+    if (d.ok && d.uitkomst === 'verwijderd') await laad();
   } catch {
-    toonLijstMelding('Stemmen op alternatief lukt nu niet.');
-    chip.querySelectorAll('button').forEach(b => { b.disabled = false; });
+    $('altsMelding').textContent = 'Stemmen op alternatief lukt nu niet.';
   }
 }
 
-async function stelAlternatiefVoor(w, alternatief, wrap, toggle) {
+async function stelAlternatiefVoor(w, alternatief, ok) {
+  if (!alternatief) return;
+  ok.disabled = true;
   try {
-    const r = await fetch(API + '/alternatief-voorstel', {
-      method: 'POST', headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify({ taal, woord: w.woord, alternatief, apparaat: apparaat() })
-    });
-    const d = await r.json();
-    toonLijstMelding(d.ok ? 'Alternatief "' + alternatief + '" toegevoegd.' : d.reden);
-    if (d.ok) await laad();
-    else wrap.replaceChildren(toggle);
+    const d = await post('/alternatief-voorstel', { woord: w.woord, alternatief });
+    if (d.ok) {
+      if (!Array.isArray(w.alternatiefStemmen)) w.alternatiefStemmen = lijstAlts(w);
+      w.alternatiefStemmen.push({ tekst: alternatief, plus: 1, min: 0 });
+      vulAlts();
+      $('altsMelding').textContent = 'Alternatief "' + alternatief + '" toegevoegd.';
+    } else {
+      ok.disabled = false;
+      $('altsMelding').textContent = d.reden || 'Toevoegen lukt nu niet.';
+    }
   } catch {
-    toonLijstMelding('Alternatief toevoegen lukt nu niet.');
-    wrap.replaceChildren(toggle);
+    ok.disabled = false;
+    $('altsMelding').textContent = 'Alternatief toevoegen lukt nu niet.';
   }
 }
 
+$('altsSluit').addEventListener('click', () => $('altsDlg').close());
+$('altsDlg').addEventListener('close', () => { openWoord = null; });
+$('altsDlg').addEventListener('click', e => { if (e.target === $('altsDlg')) $('altsDlg').close(); });
+
+// ---------- Nieuw woord voorstellen ----------
 async function wachtOpUitslag(id) {
   for (let i = 0; i < 60; i++) {
     await new Promise(r => setTimeout(r, 3000));
@@ -469,11 +619,7 @@ $('formulier').addEventListener('submit', async e => {
   $('fKnop').disabled = true;
   melding('Bezig met controleren...', true);
   try {
-    const r = await fetch(API + '/voorstel', {
-      method: 'POST', headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify({ taal, woord, alternatieven, apparaat: apparaat() })
-    });
-    let d = await r.json();
+    let d = await post('/voorstel', { woord, alternatieven });
     if (d.ok && d.wacht) {
       melding('Google controleert spelling en taal... (kan een halve minuut duren)', true);
       d = await wachtOpUitslag(d.id);
@@ -507,9 +653,8 @@ $('taal').addEventListener('change', () => {
 });
 
 function zetTaal() {
-  const inhoud = $('inhoud');
-  inhoud.lang = taal;
-  inhoud.dir = taal === 'ar' ? 'rtl' : 'ltr';
+  $('inhoud').lang = taal;
+  $('inhoud').dir = taal === 'ar' ? 'rtl' : 'ltr';
   localStorage.setItem('rl-taal', taal);
 }
 
