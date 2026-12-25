@@ -337,7 +337,7 @@
         "unfairer Mensch"
       ],
       "piep": "*piep*",
-      "tegenovergesteld": "sonnenschein",
+      "tegenovergesteld": "feiner Kerl",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -364,7 +364,7 @@
         "unfairer Mensch"
       ],
       "piep": "böses Wort",
-      "tegenovergesteld": "sonnenschein",
+      "tegenovergesteld": "Goldstück",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -391,7 +391,7 @@
         "unfreundliche Person"
       ],
       "piep": "...",
-      "tegenovergesteld": "sonnenschein",
+      "tegenovergesteld": "Ehrenmann",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -499,7 +499,7 @@
         "jemand"
       ],
       "piep": "schlimmes Wort",
-      "tegenovergesteld": "sonnenschein",
+      "tegenovergesteld": "Dame",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -526,7 +526,7 @@
         "jemand"
       ],
       "piep": ".....",
-      "tegenovergesteld": "sonnenschein",
+      "tegenovergesteld": "feine Dame",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -667,7 +667,7 @@
         "unfreundliche Person"
       ],
       "piep": "...",
-      "tegenovergesteld": "sonnenschein",
+      "tegenovergesteld": "Prachtkerl",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -721,7 +721,7 @@
         "rücksichtslose Person"
       ],
       "piep": "#!*%@",
-      "tegenovergesteld": "sonnenschein",
+      "tegenovergesteld": "herzensguter Mensch",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -748,7 +748,7 @@
         "unfreundliche Person"
       ],
       "piep": "*piep piep*",
-      "tegenovergesteld": "sonnenschein",
+      "tegenovergesteld": "guter Mensch",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -775,7 +775,7 @@
         "unfairer Mensch"
       ],
       "piep": "schlimmes Wort",
-      "tegenovergesteld": "sonnenschein",
+      "tegenovergesteld": "anständiger Mensch",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -802,7 +802,7 @@
         "unfairer Mensch"
       ],
       "piep": ".....",
-      "tegenovergesteld": "sonnenschein",
+      "tegenovergesteld": "Schatz",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -829,7 +829,7 @@
         "unfairer Mensch"
       ],
       "piep": "💣",
-      "tegenovergesteld": "sonnenschein",
+      "tegenovergesteld": "Engel",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -856,7 +856,7 @@
         "unfreundliche Person"
       ],
       "piep": "&$#*!",
-      "tegenovergesteld": "sonnenschein",
+      "tegenovergesteld": "Gentleman",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -883,7 +883,7 @@
         "unfairer Mensch"
       ],
       "piep": "*piep*",
-      "tegenovergesteld": "sonnenschein",
+      "tegenovergesteld": "Prachtmensch",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -910,7 +910,7 @@
         "unfairer Mensch"
       ],
       "piep": "böses Wort",
-      "tegenovergesteld": "sonnenschein",
+      "tegenovergesteld": "Goldkind",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -1675,7 +1675,7 @@
         "schwieriger Mensch"
       ],
       "piep": "🤬",
-      "tegenovergesteld": "sonnenschein",
+      "tegenovergesteld": "angenehmer Mensch",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -4174,7 +4174,7 @@
         "schwieriges Kind"
       ],
       "piep": "&$#*!",
-      "tegenovergesteld": "sonnenschein",
+      "tegenovergesteld": "braves Kind",
       "plus": 5,
       "min": 0,
       "status": "actief",

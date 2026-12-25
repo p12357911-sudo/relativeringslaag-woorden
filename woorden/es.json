@@ -1834,7 +1834,7 @@
         "persona demasiado sumisa"
       ],
       "piep": "*pip pip*",
-      "tegenovergesteld": "persona sincera",
+      "tegenovergesteld": "persona franca",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -1861,7 +1861,7 @@
         "persona demasiado sumisa"
       ],
       "piep": "mala palabra",
-      "tegenovergesteld": "persona sincera",
+      "tegenovergesteld": "persona directa",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -3481,7 +3481,7 @@
         "impostor"
       ],
       "piep": "mala palabra",
-      "tegenovergesteld": "persona sincera",
+      "tegenovergesteld": "persona honesta",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -3535,7 +3535,7 @@
         "con doble rasero"
       ],
       "piep": "💣",
-      "tegenovergesteld": "persona sincera",
+      "tegenovergesteld": "persona íntegra",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -3562,7 +3562,7 @@
         "con doble rasero"
       ],
       "piep": "&*!@#",
-      "tegenovergesteld": "persona sincera",
+      "tegenovergesteld": "persona auténtica",
       "plus": 5,
       "min": 0,
       "status": "actief",

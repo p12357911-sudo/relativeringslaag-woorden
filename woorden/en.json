@@ -196,7 +196,7 @@
         "unreasonable person"
       ],
       "piep": "*bleep bleep*",
-      "tegenovergesteld": "lovely person",
+      "tegenovergesteld": "kind person",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -652,7 +652,7 @@
         "rude person"
       ],
       "piep": "bad word",
-      "tegenovergesteld": "lovely person",
+      "tegenovergesteld": "good person",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -874,7 +874,7 @@
         "unreasonable person"
       ],
       "piep": "&$#*!",
-      "tegenovergesteld": "lovely person",
+      "tegenovergesteld": "dear person",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -1513,7 +1513,7 @@
         "unreasonable person"
       ],
       "piep": "...",
-      "tegenovergesteld": "lovely person",
+      "tegenovergesteld": "pleasant person",
       "plus": 5,
       "min": 0,
       "status": "actief",

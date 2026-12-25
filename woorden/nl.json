@@ -420,7 +420,7 @@
         "enorm gedoe"
       ],
       "piep": "🙊",
-      "tegenovergesteld": "feestje",
+      "tegenovergesteld": "paradijsje",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -507,7 +507,7 @@
         "ellende"
       ],
       "piep": "lelijk woord",
-      "tegenovergesteld": "feestje",
+      "tegenovergesteld": "pretje",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -535,7 +535,7 @@
         "lastig"
       ],
       "piep": ".....",
-      "tegenovergesteld": "feestje",
+      "tegenovergesteld": "genot",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -1158,7 +1158,7 @@
         "slordig iemand"
       ],
       "piep": "%!!;*",
-      "tegenovergesteld": "genie",
+      "tegenovergesteld": "slim persoon",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -1212,7 +1212,7 @@
         "bot iemand"
       ],
       "piep": "stout woord",
-      "tegenovergesteld": "engeltje",
+      "tegenovergesteld": "goedzak",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -1266,7 +1266,7 @@
         "onvriendelijk iemand"
       ],
       "piep": "🫧",
-      "tegenovergesteld": "engeltje",
+      "tegenovergesteld": "fijne vent",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -1320,7 +1320,7 @@
         "onredelijk iemand"
       ],
       "piep": "*piep piep*",
-      "tegenovergesteld": "engeltje",
+      "tegenovergesteld": "goudmens",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -1374,7 +1374,7 @@
         "bot iemand"
       ],
       "piep": ".....",
-      "tegenovergesteld": "engeltje",
+      "tegenovergesteld": "lief mens",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -1732,7 +1732,7 @@
         "vreemd"
       ],
       "piep": "*piep*",
-      "tegenovergesteld": "genie",
+      "tegenovergesteld": "briljant",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -1791,7 +1791,7 @@
         "niet doordacht"
       ],
       "piep": "...",
-      "tegenovergesteld": "genie",
+      "tegenovergesteld": "groot talent",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -1845,7 +1845,7 @@
         "niet doordacht"
       ],
       "piep": "#!*%@",
-      "tegenovergesteld": "genie",
+      "tegenovergesteld": "wijs mens",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -1872,7 +1872,7 @@
         "niet doordacht"
       ],
       "piep": "*piep piep*",
-      "tegenovergesteld": "genie",
+      "tegenovergesteld": "knappe kop",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -2181,7 +2181,7 @@
         "gedoe"
       ],
       "piep": "lelijk woord",
-      "tegenovergesteld": "feestje",
+      "tegenovergesteld": "lust voor het oog",
       "plus": 5,
       "min": 1,
       "status": "actief",
