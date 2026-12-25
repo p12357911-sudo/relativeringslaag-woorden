@@ -26,21 +26,14 @@ a { color: var(--fg); }
 .menupaneel a, .menupaneel button { display: inline-flex; align-items: center; padding: 5px 10px; border: 1.3px solid var(--lijn); border-radius: 4px; text-decoration: none; font-size: 14px; }
 .menupaneel button[aria-expanded="true"] { background: var(--fg); color: var(--bg); }
 /* Ruimte vrijhouden voor de toekomstige knop Game in de bovenbalk. */
-.game-ruimte { flex: 0 0 76px; min-width: 64px; height: 1px; }
+.game-ruimte { flex: 0 0 76px; min-width: 64px; height: 1px; margin-inline-start: auto; }
+@media (max-width: 340px) { .wrap { padding-left: 10px; padding-right: 10px; } .bovenbalk { gap: 6px; } .taalrij { gap: 4px; } }
 .uitleg, .klein, .leeg { font-size: 14px; }
-.bovenbalk { display: flex; align-items: center; flex-wrap: nowrap; gap: 8px; margin: 8px 0; }
+.bovenbalk { display: flex; align-items: center; flex-wrap: wrap; gap: 8px; margin: 8px 0; }
 .bovenbalk .taalrij { flex: 0 1 auto; min-width: 0; }
 .bovenbalk select { max-width: 100%; }
 .taalrij { display: flex; align-items: center; gap: 8px; margin: 0; }
 a.doneer { display: inline-flex; align-items: center; padding: 6px 12px; border: 1.3px solid var(--lijn); border-radius: 4px; font-size: 14px; font-weight: 700; text-decoration: none; white-space: nowrap; }
-@media (max-width: 380px) {
-  .bovenbalk { gap: 6px; }
-  .menuknop, a.doneer { padding: 6px 8px; }
-  .game-ruimte { flex-basis: 60px; min-width: 48px; }
-}
-@media (max-width: 330px) {
-  .game-ruimte { flex-basis: 40px; min-width: 32px; }
-}
 .klapdeel { margin: 4px 0 6px; padding: 2px 0 0; }
 .klapdeel h2 { margin: 4px 0 6px; padding-top: 0; border-top: 0; font-size: 16px; }
 h2.actiefkop { margin: 8px 0 6px; padding-top: 8px; }
