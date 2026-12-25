@@ -1,9 +1,9 @@
 <!doctype html>
-<!-- versie: woordenlijst 3.6.2 | database 3.6.1 | extensie 3.5+/3.6.1 -->
+<!-- versie: woordenlijst 3.6.3 | database 3.6.1 | extensie 3.5+/3.6.3 -->
 <html lang="nl" dir="ltr">
 <head>
 <meta charset="utf-8">
-<meta name="app-version" content="3.6.2">
+<meta name="app-version" content="3.6.3">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Ten Seconds (10s): openbare woordenlijst</title>
 <meta name="description" content="Openbare woordenbank met stevige scheldwoorden, polariserende termen en rustige alternatieven voor de Ten Seconds (10s) extensie.">
@@ -19,19 +19,26 @@ h1 { font-size: 24px; margin: 0 0 6px; }
 h2 { font-size: 18px; margin: 28px 0 8px; padding-top: 14px; border-top: 1.3px solid var(--lijn); }
 p { margin: 0 0 10px; }
 a { color: var(--fg); }
-.menuknop { padding: 6px 12px; font-size: 14px; font-weight: 700; white-space: nowrap; }
+.titelrij { display: flex; align-items: flex-start; justify-content: space-between; gap: 10px; }
+.titelrij h1 { flex: 1; min-width: 0; margin: 0; }
+.menuknop { flex: 0 0 auto; width: 40px; height: 36px; padding: 0; display: inline-flex; align-items: center; justify-content: center; }
+.menuknop svg { stroke: currentColor; }
 .menuknop[aria-expanded="true"] { background: var(--fg); color: var(--bg); }
 .menupaneel { display: flex; flex-wrap: wrap; gap: 6px 8px; margin: 0 0 8px; padding: 8px; border: 1.3px solid var(--lijn); border-radius: 4px; font-size: 14px; }
 .menupaneel[hidden] { display: none; }
 .menupaneel a, .menupaneel button { display: inline-flex; align-items: center; padding: 5px 10px; border: 1.3px solid var(--lijn); border-radius: 4px; text-decoration: none; font-size: 14px; }
 .menupaneel button[aria-expanded="true"] { background: var(--fg); color: var(--bg); }
 /* Knop Game in de bovenbalk (swipe-spel). */
-button.game-knop { padding: 6px 12px; font-size: 14px; font-weight: 700; white-space: nowrap; margin-inline-start: auto; }
-@media (max-width: 340px) { .wrap { padding-left: 10px; padding-right: 10px; } .bovenbalk { gap: 6px; } .taalrij { gap: 4px; } }
+button.game-knop { padding: 6px 12px; font-size: 14px; font-weight: 700; white-space: nowrap; }
+@media (max-width: 380px) { .bovenbalk { gap: 5px; } .taalrij { gap: 4px; } .bovenbalk select { padding: 6px 2px; font-size: 13px; } button.game-knop, a.doneer { padding: 6px 7px; font-size: 13px; } }
+@media (max-width: 340px) { .wrap { padding-left: 6px; padding-right: 6px; } .bovenbalk { gap: 4px; } .taalrij { gap: 3px; } .bovenbalk select { font-size: 12px; padding: 6px 0; } button.game-knop, a.doneer { padding: 6px 5px; font-size: 12px; } }
 .uitleg, .klein, .leeg { font-size: 14px; }
-.bovenbalk { display: flex; align-items: center; flex-wrap: wrap; gap: 8px; margin: 8px 0; }
+.bovenbalk { display: flex; align-items: center; flex-wrap: nowrap; gap: 8px; margin: 8px 0; }
 .bovenbalk .taalrij { flex: 0 1 auto; min-width: 0; }
 .bovenbalk select { max-width: 100%; }
+/* Taalkeuze krijgt de ruimte die overblijft, zodat ook lange taalnamen (Bahasa Indonesia) leesbaar blijven. */
+.bovenbalk .taalrij { flex: 1 1 auto; }
+.bovenbalk select { flex: 1 1 auto; }
 .taalrij { display: flex; align-items: center; gap: 8px; margin: 0; }
 a.doneer { display: inline-flex; align-items: center; padding: 6px 12px; border: 1.3px solid var(--lijn); border-radius: 4px; font-size: 14px; font-weight: 700; text-decoration: none; white-space: nowrap; }
 .klapdeel { margin: 4px 0 6px; padding: 2px 0 0; }
@@ -131,25 +138,28 @@ footer { margin-top: 36px; padding-top: 12px; border-top: 1px solid var(--lijn);
 body, button, dialog { user-select: none; -webkit-user-select: none; -webkit-touch-callout: none; }
 input, textarea, select { user-select: text; -webkit-user-select: text; -webkit-touch-callout: default; }
 
-/* ---------- Game: swipe-spel in 4 richtingen ---------- */
+/* ---------- Game: swipe-spel in 4 richtingen (versie 3.6.3): alleen woord + vier pijlkopjes ---------- */
 dialog.game { width: 100vw; max-width: 100vw; height: 100vh; height: 100dvh; max-height: 100dvh; margin: 0; padding: 0; border: 0; border-radius: 0; overflow: hidden; }
 dialog.game[open] { display: flex; flex-direction: column; }
 .game-kop { display: flex; align-items: center; gap: 10px; padding: 10px 14px; border-bottom: 1.3px solid var(--lijn); direction: ltr; }
 .game-kop .game-voortgang { flex: 1; font-size: 15px; font-weight: 700; font-variant-numeric: tabular-nums; }
 button.game-uitslag { padding: 5px 10px; font-size: 14px; }
 button.game-uitslag[hidden] { display: none; }
-.game-bord { flex: 1; min-height: 0; display: grid; grid-template-rows: auto minmax(0, 1fr) auto; justify-items: center; gap: 10px; padding: 12px 10px 16px; direction: ltr; }
+.game-bord { flex: 1; min-height: 0; display: grid; grid-template-rows: auto minmax(0, 1fr) auto; justify-items: center; gap: 6px; padding: 8px 14px 10px; direction: ltr; }
 .game-bord[hidden], .game-einde[hidden] { display: none; }
-.game-midden { display: grid; grid-template-columns: 76px minmax(0, 1fr) 76px; align-items: center; gap: 8px; width: min(560px, 100%); min-height: 0; }
-.game-kaart { position: relative; height: 100%; min-height: 220px; display: flex; align-items: center; justify-content: center; padding: 24px 14px; border: 1.3px solid var(--lijn); border-radius: 10px; background: var(--bg); touch-action: none; cursor: grab; transition: transform .2s ease; overflow: hidden; }
+.game-midden { display: flex; width: min(640px, 100%); min-height: 0; }
+.game-kaart { position: relative; flex: 1; min-width: 0; display: flex; align-items: center; justify-content: center; padding: 56px 40px; border: 1.3px solid var(--lijn); border-radius: 10px; background: var(--bg); touch-action: none; cursor: grab; transition: transform .2s ease; overflow: hidden; }
 .game-kaart.sleept { transition: none; cursor: grabbing; }
 .game-kaart.weg { transition: transform .22s ease, opacity .22s ease; opacity: 0; }
-.game-woord { font-size: clamp(26px, 8vw, 44px); font-weight: 700; text-align: center; overflow-wrap: anywhere; line-height: 1.2; }
-.game-hint { position: absolute; top: 10px; left: 50%; transform: translateX(-50%); max-width: calc(100% - 16px); padding: 3px 10px; border: 1.3px solid var(--lijn); border-radius: 4px; background: var(--fg); color: var(--bg); font-size: 14px; font-weight: 700; opacity: 0; white-space: nowrap; }
-.game-richting { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px; min-height: 56px; padding: 6px 6px; font-size: 13px; line-height: 1.2; text-align: center; }
-.game-richting .teken { font-size: 24px; font-weight: 700; line-height: 1; }
-.game-richting.zij { width: 76px; height: 120px; }
-.game-richting.vert { min-width: 170px; flex-direction: row; gap: 8px; }
+.game-woord { max-width: 100%; font-size: clamp(24px, 7vw, 44px); font-weight: 700; text-align: center; white-space: nowrap; line-height: 1.2; }
+.game-hint { position: absolute; top: 14px; left: 50%; transform: translateX(-50%); max-width: calc(100% - 16px); padding: 4px 14px; border: 1.3px solid var(--lijn); border-radius: 6px; background: var(--fg); color: var(--bg); font-size: clamp(18px, 5.5vw, 26px); font-weight: 700; opacity: 0; white-space: nowrap; pointer-events: none; }
+button.game-pijl { display: inline-flex; align-items: center; justify-content: center; padding: 0; border: 0; background: transparent; color: var(--fg); opacity: .75; }
+button.game-pijl:hover, button.game-pijl:focus-visible { opacity: 1; }
+button.game-pijl.vert { width: 64px; height: 34px; }
+button.game-pijl.zij { position: absolute; top: 50%; transform: translateY(-50%); width: 32px; height: 64px; z-index: 1; }
+button.game-pijl.zij.links { left: 2px; }
+button.game-pijl.zij.rechts { right: 2px; }
+button.game-pijl svg { stroke: currentColor; fill: none; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
 .game-einde { flex: 1; min-height: 0; overflow-y: auto; padding: 16px; }
 .game-einde-inhoud { max-width: 520px; margin: 0 auto; }
 .game-smiley { font-size: 56px; line-height: 1.1; text-align: center; margin: 4px 0; }
@@ -167,14 +177,16 @@ button.game-uitslag[hidden] { display: none; }
 .game-toevoegen button { padding: 6px 12px; font-weight: 700; }
 .game-melding { min-height: 22px; margin: 8px 0 0; font-size: 14px; font-weight: 700; }
 .game-status { position: absolute; bottom: 8px; left: 50%; transform: translateX(-50%); font-size: 12px; opacity: .8; }
-@media (max-width: 360px) { .game-midden { grid-template-columns: 64px minmax(0, 1fr) 64px; gap: 6px; } .game-richting.zij { width: 64px; } }
+@media (max-width: 420px) { .game-bord { padding-left: 12px; padding-right: 12px; } }
 </style>
 </head>
 <body>
 <div class="wrap">
-  <h1>Ten Seconds (10s): <span data-i18n="titel">openbare woordenlijst</span></h1>
+  <div class="titelrij">
+    <h1>Ten Seconds (10s): <span data-i18n="titel">openbare woordenlijst</span></h1>
+    <button type="button" class="menuknop" id="menuKnop" aria-expanded="false" aria-controls="menuPaneel" aria-label="Menu" data-i18n-aria="menu"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 6.5h16M4 12h16M4 17.5h16"/></svg></button>
+  </div>
   <div class="bovenbalk">
-    <button type="button" class="menuknop" id="menuKnop" aria-expanded="false" aria-controls="menuPaneel" data-i18n="menu">Menu</button>
     <div class="taalrij">
       <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke-width="1.6" role="img" aria-label="Taal kiezen" data-i18n-aria="taalKiezen"><circle cx="12" cy="12" r="9.5"/><ellipse cx="12" cy="12" rx="4.2" ry="9.5"/><path d="M2.5 12h19M4.2 7h15.6M4.2 17h15.6"/></svg>
       <select id="taal" aria-label="Taal kiezen" data-i18n-aria="taalKiezen">
@@ -191,8 +203,8 @@ button.game-uitslag[hidden] { display: none; }
         <option value="id">Bahasa Indonesia (ID)</option>
       </select>
     </div>
+    <button type="button" class="game-knop" id="gameKnop">Game</button>
     <a class="doneer" id="doneer" href="https://bunq.me/powerbraintrainer/0/10s-donatie" target="_blank" rel="noopener noreferrer" title="Vrijwillige donatie, zonder 10s credits." data-i18n="doneren" data-i18n-title="donatieUitleg">Doneren</a>
-      <button type="button" class="game-knop" id="gameKnop">Game</button>
   </div>
 
   <nav class="menupaneel" id="menuPaneel" hidden aria-label="Menu" data-i18n-aria="menu">
@@ -267,17 +279,17 @@ button.game-uitslag[hidden] { display: none; }
     <button type="button" class="sluit" id="gameSluit" aria-label="Sluiten" data-i18n-aria="sluiten">×</button>
   </div>
   <div class="game-bord" id="gameBord">
-    <button type="button" class="game-richting vert" id="gameBoven" data-keuze="explosief"><span class="teken" aria-hidden="true">↑</span><span data-i18n="gameExplosief">Explosief</span></button>
+    <button type="button" class="game-pijl vert" id="gameBoven" data-keuze="explosief" aria-label="Explosief" data-i18n-aria="gameExplosief"><svg width="30" height="30" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 15l7-7 7 7"/></svg></button>
     <div class="game-midden">
-      <button type="button" class="game-richting zij" id="gameLinks" data-keuze="op"><span class="teken" aria-hidden="true">+ ←</span><span data-i18n="gameOpwaarderen">Opwaarderen</span></button>
       <div class="game-kaart" id="gameKaart">
+        <button type="button" class="game-pijl zij links" id="gameLinks" data-keuze="af" aria-label="Afzwakken" data-i18n-aria="gameAfzwakken"><svg width="26" height="26" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
         <div class="game-hint" id="gameHint" aria-hidden="true"></div>
         <div class="game-woord" id="gameWoord"></div>
         <div class="game-status" id="gameStatus" role="status" aria-live="polite"></div>
+        <button type="button" class="game-pijl zij rechts" id="gameRechts" data-keuze="op" aria-label="Opwaarderen" data-i18n-aria="gameOpwaarderen"><svg width="26" height="26" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
       </div>
-      <button type="button" class="game-richting zij" id="gameRechts" data-keuze="af"><span class="teken" aria-hidden="true">→ −</span><span data-i18n="gameAfzwakken">Afzwakken</span></button>
     </div>
-    <button type="button" class="game-richting vert" id="gameOnder" data-keuze="neutraal"><span class="teken" aria-hidden="true">↓</span><span data-i18n="gameNeutraal">Neutraal</span></button>
+    <button type="button" class="game-pijl vert" id="gameOnder" data-keuze="neutraal" aria-label="Neutraal" data-i18n-aria="gameNeutraal"><svg width="30" height="30" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 9l7 7 7-7"/></svg></button>
   </div>
   <div class="game-einde" id="gameEinde" hidden>
     <div class="game-einde-inhoud">
@@ -304,8 +316,8 @@ button.game-uitslag[hidden] { display: none; }
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="bom" viewBox="0 0 24 24"><path d="M12 2.2 14.1 7.4 19.2 4.8 16.6 9.9 21.8 12 16.6 14.1 19.2 19.2 14.1 16.6 12 21.8 9.9 16.6 4.8 19.2 7.4 14.1 2.2 12 7.4 9.9 4.8 4.8 9.9 7.4Z"/></symbol></svg>
 
 <script>
-// versie: woordenlijst 3.6.2 | database 3.6.1 | extensie 3.5+/3.6.1
-const WOORDENLIJST_VERSIE = '3.6.2';
+// versie: woordenlijst 3.6.3 | database 3.6.1 | extensie 3.5+/3.6.3
+const WOORDENLIJST_VERSIE = '3.6.3';
 const API = 'https://relativeringslaag-woordenbank.scheikunde-oefenen.workers.dev';
 const RAW = 'https://raw.githubusercontent.com/p12357911-sudo/relativeringslaag-woorden/main/';
 const TALEN = ['nl', 'en', 'de', 'fr', 'es', 'pt', 'ru', 'zh', 'hi', 'ar', 'id'];
@@ -802,8 +814,8 @@ function zetTaal() {
   pasTekstenToe();
 }
 
-// ---------- Game: swipe-spel in 4 richtingen (versie 3.6.2) ----------
-// Boven = explosief (POST /explosief), links = opwaarderen +1, rechts = afzwakken −1, beneden = neutraal (geen stem).
+// ---------- Game: swipe-spel in 4 richtingen (versie 3.6.3) ----------
+// Boven = explosief (POST /explosief), links = afzwakken −1, rechts = opwaarderen +1, beneden = neutraal (geen stem).
 // POST /sterkte van de Worker verwacht een sterkte van 1 t/m 5: opwaarderen stuurt 5, afzwakken stuurt 1.
 const gameDlg = $('gameDlg');
 const gameKaart = $('gameKaart');
@@ -837,15 +849,38 @@ function gameStart() {
 }
 
 function gameToon() {
+  // Nieuwe kaart direct op zijn plek: niet terug laten glijden, anders ligt de kaart even over het onderste pijlkopje.
+  gameKaart.style.transition = 'none';
   gameKaart.classList.remove('weg', 'sleept');
   gameKaart.style.transform = '';
+  void gameKaart.offsetHeight;
+  gameKaart.style.transition = '';
   $('gameHint').style.opacity = 0;
   if (gamePos >= gameStapel.length) { gameToonEinde(); return; }
   const w = gameStapel[gamePos];
   $('gameWoord').textContent = w.woord;
+  pasWoordGrootte();
   $('gameWoord').dir = taal === 'ar' ? 'rtl' : 'ltr';
   $('gameVoortgang').textContent = (gamePos + 1) + ' / ' + gameStapel.length;
   $('gameUitslagKnop').hidden = gameAntwoorden.length < 10;
+}
+
+// Lange woorden of woordcombinaties: alleen als uiterste noodgreep de lettergrootte iets verkleinen zodat het op één regel past.
+function pasWoordGrootte() {
+  const el2 = $('gameWoord');
+  el2.style.fontSize = '';
+  const ruimte = el2.parentElement.clientWidth - 84;
+  let maat = parseFloat(getComputedStyle(el2).fontSize);
+  while (el2.scrollWidth > ruimte && maat > 14) { maat -= 1; el2.style.fontSize = maat + 'px'; }
+}
+window.addEventListener('resize', () => { if (gameDlg.open && !$('gameBord').hidden) pasWoordGrootte(); });
+
+const GAME_HINT = { op: '+ ', af: '− ', explosief: '💣 ', neutraal: '0 ' };
+const GAME_NAAM = { op: 'gameOpwaarderen', af: 'gameAfzwakken', explosief: 'gameExplosief', neutraal: 'gameNeutraal' };
+function toonHint(keuze, dekking = 1) {
+  const hint = $('gameHint');
+  hint.textContent = GAME_HINT[keuze] + t(GAME_NAAM[keuze]);
+  hint.style.opacity = dekking;
 }
 
 function gameKies(keuze) {
@@ -860,7 +895,8 @@ function gameKies(keuze) {
   } else if (keuze === 'op' || keuze === 'af') {
     post('/sterkte', { woord: w.woord, waarde: GAME_STERKTE[keuze] }).catch(() => gameFout());
   }
-  const uit = { op: 'translateX(-120%) rotate(-8deg)', af: 'translateX(120%) rotate(8deg)', explosief: 'translateY(-120%)', neutraal: 'translateY(120%)' }[keuze];
+  const uit = { op: 'translateX(120%) rotate(8deg)', af: 'translateX(-120%) rotate(-8deg)', explosief: 'translateY(-120%)', neutraal: 'translateY(120%)' }[keuze];
+  toonHint(keuze);
   gameKaart.classList.add('weg');
   gameKaart.style.transform = uit;
   setTimeout(() => { gamePos++; gameBezig = false; gameToon(); }, 200);
@@ -921,11 +957,11 @@ $('gameSluit').addEventListener('click', () => gameDlg.close());
 $('gameEindeSluit').addEventListener('click', () => gameDlg.close());
 $('gameOpnieuw').addEventListener('click', gameStart);
 $('gameUitslagKnop').addEventListener('click', () => { if (gameAntwoorden.length >= 10) gameToonEinde(); });
-document.querySelectorAll('#gameBord .game-richting').forEach(b => b.addEventListener('click', () => gameKies(b.dataset.keuze)));
+document.querySelectorAll('#gameBord .game-pijl').forEach(b => b.addEventListener('click', () => gameKies(b.dataset.keuze)));
 
 document.addEventListener('keydown', e => {
   if (!gameDlg.open || e.target.closest('input, textarea, select')) return;
-  const keuze = { ArrowLeft: 'op', ArrowRight: 'af', ArrowUp: 'explosief', ArrowDown: 'neutraal' }[e.key];
+  const keuze = { ArrowLeft: 'af', ArrowRight: 'op', ArrowUp: 'explosief', ArrowDown: 'neutraal' }[e.key];
   if (keuze) { e.preventDefault(); gameKies(keuze); }
 });
 
@@ -934,17 +970,16 @@ document.addEventListener('keydown', e => {
   let id = null, x0 = 0, y0 = 0, dx = 0, dy = 0;
   const hint = $('gameHint');
   const richtingVan = () => {
-    if (Math.abs(dx) > Math.abs(dy)) return dx < 0 ? 'op' : 'af';
+    if (Math.abs(dx) > Math.abs(dy)) return dx < 0 ? 'af' : 'op';
     return dy < 0 ? 'explosief' : 'neutraal';
   };
-  const label = { op: '+ ' , af: '− ', explosief: '↑ ', neutraal: '↓ ' };
-  const naam = { op: 'gameOpwaarderen', af: 'gameAfzwakken', explosief: 'gameExplosief', neutraal: 'gameNeutraal' };
   const terug = () => {
     gameKaart.classList.remove('sleept');
     gameKaart.style.transform = '';
     hint.style.opacity = 0;
   };
   gameKaart.addEventListener('pointerdown', e => {
+    if (e.target.closest('.game-pijl')) return;
     if (gameBezig || (e.pointerType === 'mouse' && e.button !== 0)) return;
     id = e.pointerId; x0 = e.clientX; y0 = e.clientY; dx = 0; dy = 0;
     gameKaart.setPointerCapture(id);
@@ -956,8 +991,7 @@ document.addEventListener('keydown', e => {
     gameKaart.style.transform = 'translate(' + dx + 'px, ' + dy + 'px) rotate(' + (dx / 25) + 'deg)';
     const ver = Math.max(Math.abs(dx), Math.abs(dy));
     const r = richtingVan();
-    hint.textContent = label[r] + t(naam[r]);
-    hint.style.opacity = ver > 8 ? Math.min(1, ver / 60) : 0;
+    if (ver > 8) toonHint(r, Math.min(1, ver / 60)); else hint.style.opacity = 0;
   });
   const einde = e => {
     if (id !== e.pointerId) return;
