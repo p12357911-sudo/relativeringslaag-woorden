@@ -2,7 +2,7 @@
   "taal": "nl",
   "versie": "3.6.1",
   "maxActief": 1000,
-  "bijgewerkt": "2026-12-24T23:09:03Z",
+  "bijgewerkt": "2026-12-25T12:32:43Z",
   "woorden": [
     {
       "woord": "kut",
@@ -4678,8 +4678,8 @@
       "min": 0,
       "status": "actief",
       "laatstActief": "2026-12-24",
-      "sterkteSom": 3,
-      "sterkteStemmen": 1,
+      "sterkteSom": 4,
+      "sterkteStemmen": 2,
       "alternatiefStemmen": [
         {
           "tekst": "eenzijdige verslaggever",
@@ -4691,6 +4691,10 @@
           "plus": 3,
           "min": 0
         }
+      ],
+      "sterkteStemmers": [
+        "a60feb75083",
+        "i98edb17b7d"
       ]
     },
     {
