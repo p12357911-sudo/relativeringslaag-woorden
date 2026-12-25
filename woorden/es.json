@@ -10,6 +10,8 @@
         "molesto",
         "desafortunado"
       ],
+      "piep": "%!!;*",
+      "tegenovergesteld": "tesoro",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -40,6 +42,8 @@
         "persona poco razonable",
         "alguien imprudente"
       ],
+      "piep": "*pip*",
+      "tegenovergesteld": "genio",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -65,6 +69,8 @@
         "persona injusta",
         "alguien poco amable"
       ],
+      "piep": "palabrota",
+      "tegenovergesteld": "encanto",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -90,6 +96,8 @@
         "persona injusta",
         "alguien poco amable"
       ],
+      "piep": "...",
+      "tegenovergesteld": "encanto",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -115,6 +123,8 @@
         "personas injustas",
         "gente poco amable"
       ],
+      "piep": "💣",
+      "tegenovergesteld": "encantos",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -140,6 +150,8 @@
         "persona injusta",
         "alguien poco amable"
       ],
+      "piep": "#@!$%",
+      "tegenovergesteld": "sol de persona",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -165,6 +177,8 @@
         "persona injusta",
         "alguien poco amable"
       ],
+      "piep": "*pip pip*",
+      "tegenovergesteld": "sol de persona",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -190,6 +204,8 @@
         "persona injusta",
         "alguien poco amable"
       ],
+      "piep": "mala palabra",
+      "tegenovergesteld": "sol de persona",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -215,6 +231,8 @@
         "persona injusta",
         "alguien poco amable"
       ],
+      "piep": ".....",
+      "tegenovergesteld": "sol",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -240,6 +258,8 @@
         "persona",
         "alguien"
       ],
+      "piep": "🤬",
+      "tegenovergesteld": "joya",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -266,6 +286,8 @@
         "molesto",
         "desagradable"
       ],
+      "piep": "&*!@#",
+      "tegenovergesteld": "maravilloso",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -296,6 +318,8 @@
         "situación injusta",
         "problema serio"
       ],
+      "piep": "*pip*",
+      "tegenovergesteld": "bendición",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -322,6 +346,8 @@
         "qué pena",
         "molesto"
       ],
+      "piep": "palabrota",
+      "tegenovergesteld": "genial",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -353,6 +379,8 @@
         "difícil",
         "malo"
       ],
+      "piep": "...",
+      "tegenovergesteld": "estupendo",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -383,6 +411,8 @@
         "no estoy de acuerdo",
         "dejémoslo aquí"
       ],
+      "piep": "🙊",
+      "tegenovergesteld": "estamos de acuerdo",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -408,6 +438,8 @@
         "vaya",
         "qué lástima"
       ],
+      "piep": "$#%!",
+      "tegenovergesteld": "maravilla",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -433,6 +465,8 @@
         "vaya",
         "qué problema"
       ],
+      "piep": "*pip pip*",
+      "tegenovergesteld": "alegrías",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -458,6 +492,8 @@
         "poco reflexivo",
         "imprudente"
       ],
+      "piep": "mala palabra",
+      "tegenovergesteld": "brillante",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -483,6 +519,8 @@
         "poco reflexivo",
         "imprudente"
       ],
+      "piep": ".....",
+      "tegenovergesteld": "brillante",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -508,6 +546,8 @@
         "personas poco reflexivas",
         "otros"
       ],
+      "piep": "🫧",
+      "tegenovergesteld": "brillantes",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -533,6 +573,8 @@
         "poco reflexivo",
         "desacertado"
       ],
+      "piep": "@#&*!",
+      "tegenovergesteld": "sabio",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -558,6 +600,8 @@
         "personas poco reflexivas",
         "otros"
       ],
+      "piep": "*pip*",
+      "tegenovergesteld": "sabios",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -584,6 +628,8 @@
         "poco pensado",
         "desacertado"
       ],
+      "piep": "palabrota",
+      "tegenovergesteld": "genial",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -615,6 +661,8 @@
         "poco pensado",
         "desacertado"
       ],
+      "piep": "...",
+      "tegenovergesteld": "genial",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -646,6 +694,8 @@
         "poco pensada",
         "desacertada"
       ],
+      "piep": "🔇",
+      "tegenovergesteld": "genial",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -676,6 +726,8 @@
         "poco reflexivo",
         "ilógico"
       ],
+      "piep": "#!*%@",
+      "tegenovergesteld": "superdotado",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -701,6 +753,8 @@
         "poco reflexivo",
         "desacertado"
       ],
+      "piep": "*pip pip*",
+      "tegenovergesteld": "avanzado",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -726,6 +780,8 @@
         "poco reflexivo",
         "imprudente"
       ],
+      "piep": "mala palabra",
+      "tegenovergesteld": "listo",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -751,6 +807,8 @@
         "poco reflexiva",
         "imprudente"
       ],
+      "piep": ".....",
+      "tegenovergesteld": "lista",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -776,6 +834,8 @@
         "personas imprudentes",
         "otros"
       ],
+      "piep": "💣",
+      "tegenovergesteld": "listos",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -801,6 +861,8 @@
         "poco atento",
         "imprudente"
       ],
+      "piep": "&$#*!",
+      "tegenovergesteld": "atento",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -826,6 +888,8 @@
         "poco atento",
         "imprudente"
       ],
+      "piep": "*pip*",
+      "tegenovergesteld": "avispado",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -851,6 +915,8 @@
         "persona poco amable",
         "alguien injusto"
       ],
+      "piep": "palabrota",
+      "tegenovergesteld": "amable",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -876,6 +942,8 @@
         "qué situación",
         "muy molesto"
       ],
+      "piep": "...",
+      "tegenovergesteld": "qué alegría",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -901,6 +969,8 @@
         "qué situación",
         "muy molesto"
       ],
+      "piep": "🤬",
+      "tegenovergesteld": "qué alegría",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -926,6 +996,8 @@
         "persona imprudente",
         "alguien descuidado"
       ],
+      "piep": "%@!#*",
+      "tegenovergesteld": "prudente",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -951,6 +1023,8 @@
         "persona imprudente",
         "alguien descuidado"
       ],
+      "piep": "*pip pip*",
+      "tegenovergesteld": "prudente",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -976,6 +1050,8 @@
         "molestar",
         "complicar"
       ],
+      "piep": "mala palabra",
+      "tegenovergesteld": "agradar",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -1001,6 +1077,8 @@
         "esto es inaceptable",
         "dejémoslo aquí"
       ],
+      "piep": ".....",
+      "tegenovergesteld": "qué gusto verte",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -1026,6 +1104,8 @@
         "situación difícil",
         "problema"
       ],
+      "piep": "🙊",
+      "tegenovergesteld": "bendición",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -1051,6 +1131,8 @@
         "qué problema",
         "muy molesto"
       ],
+      "piep": "%!!;*",
+      "tegenovergesteld": "qué alegría",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -1076,6 +1158,8 @@
         "persona injusta",
         "alguien poco amable"
       ],
+      "piep": "*pip*",
+      "tegenovergesteld": "generoso",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -1101,6 +1185,8 @@
         "persona injusta",
         "alguien poco amable"
       ],
+      "piep": "palabrota",
+      "tegenovergesteld": "amigo",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -1126,6 +1212,8 @@
         "persona molesta",
         "alguien poco amable"
       ],
+      "piep": "...",
+      "tegenovergesteld": "simpático",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -1151,6 +1239,8 @@
         "persona molesta",
         "alguien poco amable"
       ],
+      "piep": "🫧",
+      "tegenovergesteld": "simpático",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -1176,6 +1266,8 @@
         "persona injusta",
         "alguien deshonesto"
       ],
+      "piep": "#@!$%",
+      "tegenovergesteld": "honrado",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -1201,6 +1293,8 @@
         "persona desagradable",
         "situación muy mala"
       ],
+      "piep": "*pip pip*",
+      "tegenovergesteld": "persona encantadora",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -1226,6 +1320,8 @@
         "persona injusta",
         "alguien deshonesto"
       ],
+      "piep": "mala palabra",
+      "tegenovergesteld": "honorable",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -1251,6 +1347,8 @@
         "persona injusta",
         "alguien difícil"
       ],
+      "piep": ".....",
+      "tegenovergesteld": "afortunado",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -1276,6 +1374,8 @@
         "persona injusta",
         "alguien ruin"
       ],
+      "piep": "🔇",
+      "tegenovergesteld": "generoso",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -1301,6 +1401,8 @@
         "persona deshonesta",
         "alguien injusto"
       ],
+      "piep": "&*!@#",
+      "tegenovergesteld": "noble",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -1326,6 +1428,8 @@
         "persona deshonesta",
         "alguien poco serio"
       ],
+      "piep": "*pip*",
+      "tegenovergesteld": "persona formal",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -1351,6 +1455,8 @@
         "persona deshonesta",
         "alguien poco serio"
       ],
+      "piep": "palabrota",
+      "tegenovergesteld": "persona formal",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -1376,6 +1482,8 @@
         "persona descarada",
         "alguien poco serio"
       ],
+      "piep": "...",
+      "tegenovergesteld": "persona formal",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -1401,6 +1509,8 @@
         "persona",
         "alguien"
       ],
+      "piep": "💣",
+      "tegenovergesteld": "reina",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -1426,6 +1536,8 @@
         "persona desagradable",
         "alguien difícil"
       ],
+      "piep": "$#%!",
+      "tegenovergesteld": "amiga",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -1451,6 +1563,8 @@
         "persona",
         "alguien"
       ],
+      "piep": "*pip pip*",
+      "tegenovergesteld": "campeón",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -1476,6 +1590,8 @@
         "persona",
         "alguien"
       ],
+      "piep": "mala palabra",
+      "tegenovergesteld": "campeón",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -1501,6 +1617,8 @@
         "persona",
         "alguien"
       ],
+      "piep": ".....",
+      "tegenovergesteld": "campeona",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -1526,6 +1644,8 @@
         "golpe fuerte",
         "persona"
       ],
+      "piep": "🤬",
+      "tegenovergesteld": "caricia",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -1551,6 +1671,8 @@
         "persona injusta",
         "alguien deshonesto"
       ],
+      "piep": "@#&*!",
+      "tegenovergesteld": "persona justa",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -1576,6 +1698,8 @@
         "dejemos esto aquí",
         "no estoy de acuerdo"
       ],
+      "piep": "*pip*",
+      "tegenovergesteld": "sigamos adelante",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -1601,6 +1725,8 @@
         "por favor para",
         "déjame hablar"
       ],
+      "piep": "palabrota",
+      "tegenovergesteld": "cuéntame más",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -1626,6 +1752,8 @@
         "por favor para",
         "déjame hablar"
       ],
+      "piep": "...",
+      "tegenovergesteld": "cuéntame más",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -1651,6 +1779,8 @@
         "esto es inaceptable",
         "no estoy de acuerdo"
       ],
+      "piep": "🙊",
+      "tegenovergesteld": "larga vida",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -1676,6 +1806,8 @@
         "adulador",
         "persona demasiado sumisa"
       ],
+      "piep": "#!*%@",
+      "tegenovergesteld": "persona sincera",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -1701,6 +1833,8 @@
         "adulador",
         "persona demasiado sumisa"
       ],
+      "piep": "*pip pip*",
+      "tegenovergesteld": "persona sincera",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -1726,6 +1860,8 @@
         "adulador",
         "persona demasiado sumisa"
       ],
+      "piep": "mala palabra",
+      "tegenovergesteld": "persona sincera",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -1751,6 +1887,8 @@
         "persona poco seria",
         "alguien poco creíble"
       ],
+      "piep": ".....",
+      "tegenovergesteld": "persona seria",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -1776,6 +1914,8 @@
         "personas poco serias",
         "gente poco creíble"
       ],
+      "piep": "🫧",
+      "tegenovergesteld": "personas serias",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -1801,6 +1941,8 @@
         "persona molesta",
         "alguien desagradable"
       ],
+      "piep": "&$#*!",
+      "tegenovergesteld": "encantador",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -1826,6 +1968,8 @@
         "muy desagradable",
         "inaceptable"
       ],
+      "piep": "*pip*",
+      "tegenovergesteld": "encantador",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -1851,6 +1995,8 @@
         "muy desagradable",
         "inaceptable"
       ],
+      "piep": "palabrota",
+      "tegenovergesteld": "encantadora",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -1876,6 +2022,8 @@
         "muy desagradable",
         "inaceptable"
       ],
+      "piep": "...",
+      "tegenovergesteld": "delicioso",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -1901,6 +2049,8 @@
         "persona conservadora",
         "opositores de derecha"
       ],
+      "piep": "🔇",
+      "tegenovergesteld": "persona abierta",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -1926,6 +2076,8 @@
         "personas conservadoras",
         "gente de derecha"
       ],
+      "piep": "%@!#*",
+      "tegenovergesteld": "personas abiertas",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -1951,6 +2103,8 @@
         "autoritario",
         "extremo"
       ],
+      "piep": "*pip pip*",
+      "tegenovergesteld": "demócrata",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -1976,6 +2130,8 @@
         "autoritarios",
         "extremistas"
       ],
+      "piep": "mala palabra",
+      "tegenovergesteld": "demócratas",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -2001,6 +2157,8 @@
         "extremista",
         "autoritario"
       ],
+      "piep": ".....",
+      "tegenovergesteld": "humanista",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -2026,6 +2184,8 @@
         "extremistas",
         "autoritarios"
       ],
+      "piep": "💣",
+      "tegenovergesteld": "humanistas",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -2051,6 +2211,8 @@
         "extremista de derecha",
         "extremista"
       ],
+      "piep": "%!!;*",
+      "tegenovergesteld": "neohumanista",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -2076,6 +2238,8 @@
         "persona progresista",
         "activista"
       ],
+      "piep": "*pip*",
+      "tegenovergesteld": "persona prudente",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -2101,6 +2265,8 @@
         "personas progresistas",
         "activistas"
       ],
+      "piep": "palabrota",
+      "tegenovergesteld": "personas prudentes",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -2126,6 +2292,8 @@
         "persona de izquierda",
         "militante de izquierda"
       ],
+      "piep": "...",
+      "tegenovergesteld": "persona dialogante",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -2151,6 +2319,8 @@
         "personas de izquierda",
         "militantes de izquierda"
       ],
+      "piep": "🤬",
+      "tegenovergesteld": "personas dialogantes",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -2176,6 +2346,8 @@
         "sectores de izquierda",
         "militantes de izquierda"
       ],
+      "piep": "#@!$%",
+      "tegenovergesteld": "equipo plural",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -2201,6 +2373,8 @@
         "activista",
         "manifestante"
       ],
+      "piep": "*pip pip*",
+      "tegenovergesteld": "persona prudente",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -2226,6 +2400,8 @@
         "simpatizante de izquierda",
         "militante"
       ],
+      "piep": "mala palabra",
+      "tegenovergesteld": "pensador libre",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -2251,6 +2427,8 @@
         "simpatizantes de izquierda",
         "militantes"
       ],
+      "piep": ".....",
+      "tegenovergesteld": "pensadores libres",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -2276,6 +2454,8 @@
         "persona acomodada",
         "crítico conservador"
       ],
+      "piep": "🙊",
+      "tegenovergesteld": "persona sencilla",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -2301,6 +2481,8 @@
         "simpatizante de derecha",
         "conservador"
       ],
+      "piep": "&*!@#",
+      "tegenovergesteld": "pensador libre",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -2326,6 +2508,8 @@
         "opositor",
         "persona con otra visión"
       ],
+      "piep": "*pip*",
+      "tegenovergesteld": "patriota fiel",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -2351,6 +2535,8 @@
         "persona desleal",
         "opositor"
       ],
+      "piep": "palabrota",
+      "tegenovergesteld": "persona leal",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -2376,6 +2562,8 @@
         "personas desleales",
         "opositores"
       ],
+      "piep": "...",
+      "tegenovergesteld": "personas leales",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -2401,6 +2589,8 @@
         "seguidor acrítico",
         "conformista"
       ],
+      "piep": "🫧",
+      "tegenovergesteld": "pensador crítico",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -2426,6 +2616,8 @@
         "seguidores acríticos",
         "conformistas"
       ],
+      "piep": "$#%!",
+      "tegenovergesteld": "pensadores críticos",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -2451,6 +2643,8 @@
         "muy influenciado",
         "poco crítico"
       ],
+      "piep": "*pip pip*",
+      "tegenovergesteld": "pensador autónomo",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -2476,6 +2670,8 @@
         "muy influenciados",
         "poco críticos"
       ],
+      "piep": "mala palabra",
+      "tegenovergesteld": "pensadores autónomos",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -2501,6 +2697,8 @@
         "fuerte influencia",
         "visión unilateral"
       ],
+      "piep": ".....",
+      "tegenovergesteld": "criterio propio",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -2526,6 +2724,8 @@
         "escéptico",
         "persona desconfiada"
       ],
+      "piep": "🔇",
+      "tegenovergesteld": "persona confiada",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -2551,6 +2751,8 @@
         "escépticos",
         "personas desconfiadas"
       ],
+      "piep": "@#&*!",
+      "tegenovergesteld": "personas confiadas",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -2576,6 +2778,8 @@
         "escéptico extremo",
         "persona con ideas infundadas"
       ],
+      "piep": "*pip*",
+      "tegenovergesteld": "persona realista",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -2601,6 +2805,8 @@
         "escéptico",
         "crítico del consenso"
       ],
+      "piep": "palabrota",
+      "tegenovergesteld": "aliado del consenso",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -2626,6 +2832,8 @@
         "escépticos",
         "críticos del consenso"
       ],
+      "piep": "...",
+      "tegenovergesteld": "aliados del consenso",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -2651,6 +2859,8 @@
         "partidario extremo",
         "militante radical"
       ],
+      "piep": "💣",
+      "tegenovergesteld": "espíritu moderado",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -2676,6 +2886,8 @@
         "partidario extremo",
         "militante radical"
       ],
+      "piep": "#!*%@",
+      "tegenovergesteld": "espíritu moderado",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -2701,6 +2913,8 @@
         "partidarios extremos",
         "militantes radicales"
       ],
+      "piep": "*pip pip*",
+      "tegenovergesteld": "espíritus moderados",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -2726,6 +2940,8 @@
         "intolerante",
         "cerrado al diálogo"
       ],
+      "piep": "mala palabra",
+      "tegenovergesteld": "tolerante",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -2751,6 +2967,8 @@
         "comunicador parcial",
         "vocero partidista"
       ],
+      "piep": ".....",
+      "tegenovergesteld": "comunicador neutral",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -2776,6 +2994,8 @@
         "fuente poco fiable",
         "persona que difunde errores"
       ],
+      "piep": "🤬",
+      "tegenovergesteld": "fuente fiable",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -2801,6 +3021,8 @@
         "aprovechado",
         "persona que abusa"
       ],
+      "piep": "&$#*!",
+      "tegenovergesteld": "persona generosa",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -2826,6 +3048,8 @@
         "aprovechado",
         "persona que abusa"
       ],
+      "piep": "*pip*",
+      "tegenovergesteld": "persona generosa",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -2851,6 +3075,8 @@
         "aprovechados",
         "personas que abusan"
       ],
+      "piep": "palabrota",
+      "tegenovergesteld": "personas generosas",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -2876,6 +3102,8 @@
         "personas incívicas",
         "malos actores"
       ],
+      "piep": "...",
+      "tegenovergesteld": "personas ejemplares",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -2901,6 +3129,8 @@
         "comportamiento inaceptable",
         "personas"
       ],
+      "piep": "🙊",
+      "tegenovergesteld": "ejemplo a seguir",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -2926,6 +3156,8 @@
         "persona dañina",
         "mal actor"
       ],
+      "piep": "%@!#*",
+      "tegenovergesteld": "persona benévola",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -2951,6 +3183,8 @@
         "personas dañinas",
         "malos actores"
       ],
+      "piep": "*pip pip*",
+      "tegenovergesteld": "personas benévolas",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -2976,6 +3210,8 @@
         "personas incívicas",
         "alborotadores"
       ],
+      "piep": "mala palabra",
+      "tegenovergesteld": "gente ejemplar",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -3001,6 +3237,8 @@
         "personas incívicas",
         "alborotadores"
       ],
+      "piep": ".....",
+      "tegenovergesteld": "gente ejemplar",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -3026,6 +3264,8 @@
         "irresponsable",
         "inaceptable"
       ],
+      "piep": "🫧",
+      "tegenovergesteld": "persona ejemplar",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -3051,6 +3291,8 @@
         "personas irresponsables",
         "malos actores"
       ],
+      "piep": "%!!;*",
+      "tegenovergesteld": "personas ejemplares",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -3076,6 +3318,8 @@
         "término degradante",
         "inaceptable"
       ],
+      "piep": "*pip*",
+      "tegenovergesteld": "ser excepcional",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -3101,6 +3345,8 @@
         "persona que dice falsedades",
         "poco fiable"
       ],
+      "piep": "palabrota",
+      "tegenovergesteld": "persona honesta",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -3126,6 +3372,8 @@
         "persona que dice falsedades",
         "poco fiable"
       ],
+      "piep": "...",
+      "tegenovergesteld": "persona honesta",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -3151,6 +3399,8 @@
         "personas poco fiables",
         "gente inexacta"
       ],
+      "piep": "🔇",
+      "tegenovergesteld": "personas honestas",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -3176,6 +3426,8 @@
         "persona deshonesta",
         "defraudador"
       ],
+      "piep": "#@!$%",
+      "tegenovergesteld": "persona íntegra",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -3201,6 +3453,8 @@
         "personas deshonestas",
         "defraudadores"
       ],
+      "piep": "*pip pip*",
+      "tegenovergesteld": "personas íntegras",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -3226,6 +3480,8 @@
         "persona poco sincera",
         "impostor"
       ],
+      "piep": "mala palabra",
+      "tegenovergesteld": "persona sincera",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -3251,6 +3507,8 @@
         "persona poco creíble",
         "impostor"
       ],
+      "piep": ".....",
+      "tegenovergesteld": "persona entrañable",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -3276,6 +3534,8 @@
         "inconsecuente",
         "con doble rasero"
       ],
+      "piep": "💣",
+      "tegenovergesteld": "persona sincera",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -3301,6 +3561,8 @@
         "inconsecuente",
         "con doble rasero"
       ],
+      "piep": "&*!@#",
+      "tegenovergesteld": "persona sincera",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -3326,6 +3588,8 @@
         "personas inconsecuentes",
         "con doble rasero"
       ],
+      "piep": "*pip*",
+      "tegenovergesteld": "personas sinceras",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -3351,6 +3615,8 @@
         "persona cautelosa",
         "alguien que evita el conflicto"
       ],
+      "piep": "palabrota",
+      "tegenovergesteld": "persona valiente",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -3376,6 +3642,8 @@
         "personas cautelosas",
         "quienes evitan el conflicto"
       ],
+      "piep": "...",
+      "tegenovergesteld": "personas valientes",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -3402,6 +3670,8 @@
         "débil",
         "poco convincente"
       ],
+      "piep": "🤬",
+      "tegenovergesteld": "admirable",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -3433,6 +3703,8 @@
         "débil",
         "poco convincente"
       ],
+      "piep": "$#%!",
+      "tegenovergesteld": "admirable",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -3464,6 +3736,8 @@
         "débil",
         "poco convincente"
       ],
+      "piep": "*pip pip*",
+      "tegenovergesteld": "admirable",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -3495,6 +3769,8 @@
         "irracional",
         "extremo"
       ],
+      "piep": "mala palabra",
+      "tegenovergesteld": "persona equilibrada",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -3526,6 +3802,8 @@
         "extremo",
         "incomprensible"
       ],
+      "piep": ".....",
+      "tegenovergesteld": "persona lúcida",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -3557,6 +3835,8 @@
         "extremo",
         "incomprensible"
       ],
+      "piep": "🙊",
+      "tegenovergesteld": "persona serena",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -3587,6 +3867,8 @@
         "persona sin empatía",
         "individuo peligroso"
       ],
+      "piep": "@#&*!",
+      "tegenovergesteld": "persona empática",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -3612,6 +3894,8 @@
         "persona sin empatía",
         "individuo peligroso"
       ],
+      "piep": "*pip*",
+      "tegenovergesteld": "persona empática",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -3637,6 +3921,8 @@
         "persona machista",
         "actitud sexista"
       ],
+      "piep": "palabrota",
+      "tegenovergesteld": "persona respetuosa",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -3662,6 +3948,8 @@
         "activista feminista",
         "feminista radical"
       ],
+      "piep": "...",
+      "tegenovergesteld": "persona conciliadora",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -3687,6 +3975,8 @@
         "persona frustrada",
         "crítico"
       ],
+      "piep": "🫧",
+      "tegenovergesteld": "persona entrañable",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -3712,6 +4002,8 @@
         "provocador",
         "alguien que busca reacciones"
       ],
+      "piep": "#!*%@",
+      "tegenovergesteld": "persona constructiva",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -3737,6 +4029,8 @@
         "provocador",
         "alguien que busca reacciones"
       ],
+      "piep": "*pip pip*",
+      "tegenovergesteld": "persona constructiva",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -3762,6 +4056,8 @@
         "provocadores",
         "quienes buscan reacciones"
       ],
+      "piep": "mala palabra",
+      "tegenovergesteld": "personas constructivas",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -3787,6 +4083,8 @@
         "persona sin éxito",
         "alguien que falla"
       ],
+      "piep": ".....",
+      "tegenovergesteld": "campeón",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -3812,6 +4110,8 @@
         "no estoy de acuerdo",
         "dejémoslo aquí"
       ],
+      "piep": "🔇",
+      "tegenovergesteld": "que te vaya bien",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -3837,6 +4137,8 @@
         "no estoy de acuerdo",
         "dejémoslo aquí"
       ],
+      "piep": "&$#*!",
+      "tegenovergesteld": "que te vaya bien",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -3862,6 +4164,8 @@
         "no me interesa",
         "es irrelevante"
       ],
+      "piep": "*pip*",
+      "tegenovergesteld": "me importa muchísimo",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -3887,6 +4191,8 @@
         "persona molesta",
         "alguien poco razonable"
       ],
+      "piep": "palabrota",
+      "tegenovergesteld": "persona encantadora",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -3912,6 +4218,8 @@
         "persona arrogante",
         "alguien poco amable"
       ],
+      "piep": "...",
+      "tegenovergesteld": "persona humilde",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -3937,6 +4245,8 @@
         "persona desagradable",
         "alguien injusto"
       ],
+      "piep": "💣",
+      "tegenovergesteld": "persona entrañable",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -3962,6 +4272,8 @@
         "persona descarada",
         "alguien abusivo"
       ],
+      "piep": "%@!#*",
+      "tegenovergesteld": "persona considerada",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -3987,6 +4299,8 @@
         "adulador",
         "persona demasiado sumisa"
       ],
+      "piep": "*pip pip*",
+      "tegenovergesteld": "persona independiente",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -4012,6 +4326,8 @@
         "autoritario",
         "intolerante"
       ],
+      "piep": "mala palabra",
+      "tegenovergesteld": "demócrata",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -4037,6 +4353,8 @@
         "gente agitada",
         "multitud"
       ],
+      "piep": ".....",
+      "tegenovergesteld": "noble pueblo",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -4062,6 +4380,8 @@
         "persona poco creíble",
         "exagerado"
       ],
+      "piep": "🤬",
+      "tegenovergesteld": "persona transparente",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -4087,6 +4407,8 @@
         "persona indiscreta",
         "alguien que habla sin medir"
       ],
+      "piep": "%!!;*",
+      "tegenovergesteld": "persona discreta",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -4113,6 +4435,8 @@
         "qué fastidio",
         "desagradable"
       ],
+      "piep": "*pip*",
+      "tegenovergesteld": "estupendo",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -4144,6 +4468,8 @@
         "sumamente",
         "bastante"
       ],
+      "piep": "palabrota",
+      "tegenovergesteld": "maravillosamente",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -4174,6 +4500,8 @@
         "hasta aquí llegué",
         "prefiero no seguir"
       ],
+      "piep": "...",
+      "tegenovergesteld": "sigamos adelante",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -4199,6 +4527,8 @@
         "déjalo así",
         "prefiero terminar esto"
       ],
+      "piep": "🙊",
+      "tegenovergesteld": "sigamos compartiendo",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -4224,6 +4554,8 @@
         "persona desagradable",
         "persona injusta"
       ],
+      "piep": "#@!$%",
+      "tegenovergesteld": "persona encantadora",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -4250,6 +4582,8 @@
         "poco convincente",
         "inexacto"
       ],
+      "piep": "*pip pip*",
+      "tegenovergesteld": "muy sensato",
       "plus": 5,
       "min": 0,
       "status": "actief",

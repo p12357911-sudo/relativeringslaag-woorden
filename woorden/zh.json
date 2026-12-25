@@ -10,6 +10,8 @@
         "考虑不周",
         "不太妥当"
       ],
+      "piep": "%!!;*",
+      "tegenovergesteld": "天才",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -40,6 +42,8 @@
         "不够理智的人",
         "难以沟通"
       ],
+      "piep": "*哔*",
+      "tegenovergesteld": "大聪明",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -65,6 +69,8 @@
         "不够理智",
         "考虑不周"
       ],
+      "piep": "脏话",
+      "tegenovergesteld": "天才",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -90,6 +96,8 @@
         "考虑不周",
         "欠缺思考"
       ],
+      "piep": "...",
+      "tegenovergesteld": "机灵鬼",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -116,6 +124,8 @@
         "真令人无奈",
         "太糟糕了"
       ],
+      "piep": "💣",
+      "tegenovergesteld": "太棒了",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -147,6 +157,8 @@
         "非常",
         "真令人无奈"
       ],
+      "piep": "#@!$%",
+      "tegenovergesteld": "太好了",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -177,6 +189,8 @@
         "我完全不同意",
         "到此为止吧"
       ],
+      "piep": "*哔哔*",
+      "tegenovergesteld": "欢迎之至",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -202,6 +216,8 @@
         "非常不满",
         "难以接受"
       ],
+      "piep": "不文明用语",
+      "tegenovergesteld": "十分高兴",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -227,6 +243,8 @@
         "非常不满",
         "难以接受"
       ],
+      "piep": ".....",
+      "tegenovergesteld": "十分高兴",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -252,6 +270,8 @@
         "真令人无奈",
         "太糟糕了"
       ],
+      "piep": "🤬",
+      "tegenovergesteld": "太棒了",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -277,6 +297,8 @@
         "请离开",
         "到此为止"
       ],
+      "piep": "&*!@#",
+      "tegenovergesteld": "请留步",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -302,6 +324,8 @@
         "请离开",
         "到此为止"
       ],
+      "piep": "*哔*",
+      "tegenovergesteld": "请进来",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -327,6 +351,8 @@
         "请离开",
         "到此为止"
       ],
+      "piep": "脏话",
+      "tegenovergesteld": "请留步",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -352,6 +378,8 @@
         "请先停一下",
         "让我说完"
       ],
+      "piep": "...",
+      "tegenovergesteld": "请继续",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -377,6 +405,8 @@
         "不讲理的人",
         "不够厚道的人"
       ],
+      "piep": "🙊",
+      "tegenovergesteld": "大好人",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -402,6 +432,8 @@
         "不讲理的人",
         "不负责任的人"
       ],
+      "piep": "$#%!",
+      "tegenovergesteld": "靠谱的人",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -427,6 +459,8 @@
         "不讲理的人",
         "行为不妥的人"
       ],
+      "piep": "*哔哔*",
+      "tegenovergesteld": "可爱的小宝贝",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -452,6 +486,8 @@
         "不讲理的人",
         "令人难以接受"
       ],
+      "piep": "不文明用语",
+      "tegenovergesteld": "大好人",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -477,6 +513,8 @@
         "不讲理的人",
         "行为不妥的人"
       ],
+      "piep": ".....",
+      "tegenovergesteld": "大好人",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -502,6 +540,8 @@
         "不讲理的人",
         "某人"
       ],
+      "piep": "🫧",
+      "tegenovergesteld": "大好人",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -527,6 +567,8 @@
         "极不负责任的人",
         "行为恶劣"
       ],
+      "piep": "@#&*!",
+      "tegenovergesteld": "大善人",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -552,6 +594,8 @@
         "行为极其恶劣",
         "缺乏同理心"
       ],
+      "piep": "*哔*",
+      "tegenovergesteld": "大善人",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -577,6 +621,8 @@
         "行为极其恶劣",
         "难以接受"
       ],
+      "piep": "脏话",
+      "tegenovergesteld": "大善人",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -602,6 +648,8 @@
         "行为极其恶劣",
         "难以接受"
       ],
+      "piep": "...",
+      "tegenovergesteld": "大善人",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -627,6 +675,8 @@
         "表里不一的人",
         "行为恶劣"
       ],
+      "piep": "🔇",
+      "tegenovergesteld": "正人君子",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -652,6 +702,8 @@
         "不负责任的人",
         "行为恶劣的人"
       ],
+      "piep": "#!*%@",
+      "tegenovergesteld": "栋梁之才",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -677,6 +729,8 @@
         "破坏规则的人",
         "行为恶劣的人"
       ],
+      "piep": "*哔哔*",
+      "tegenovergesteld": "模范人物",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -702,6 +756,8 @@
         "表里不一的人",
         "行为失当"
       ],
+      "piep": "不文明用语",
+      "tegenovergesteld": "正人君子",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -727,6 +783,8 @@
         "不守规矩的人",
         "不良行为"
       ],
+      "piep": ".....",
+      "tegenovergesteld": "社会栋梁",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -752,6 +810,8 @@
         "难以相处的人",
         "不讲理的人"
       ],
+      "piep": "💣",
+      "tegenovergesteld": "大好人",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -777,6 +837,8 @@
         "帮不上忙",
         "作用有限"
       ],
+      "piep": "&$#*!",
+      "tegenovergesteld": "顶梁柱",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -802,6 +864,8 @@
         "能力不足",
         "作用有限"
       ],
+      "piep": "*哔*",
+      "tegenovergesteld": "智多星",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -827,6 +891,8 @@
         "考虑不周",
         "欠缺思考"
       ],
+      "piep": "脏话",
+      "tegenovergesteld": "小天才",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -852,6 +918,8 @@
         "欠缺考虑",
         "不够明智"
       ],
+      "piep": "...",
+      "tegenovergesteld": "大聪明",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -877,6 +945,8 @@
         "欠缺考虑",
         "不够明智"
       ],
+      "piep": "🤬",
+      "tegenovergesteld": "大聪明",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -902,6 +972,8 @@
         "缺乏思考",
         "不合逻辑"
       ],
+      "piep": "%@!#*",
+      "tegenovergesteld": "小机灵",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -927,6 +999,8 @@
         "考虑不周",
         "不合逻辑"
       ],
+      "piep": "*哔哔*",
+      "tegenovergesteld": "小天才",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -952,6 +1026,8 @@
         "考虑不周",
         "不合逻辑"
       ],
+      "piep": "不文明用语",
+      "tegenovergesteld": "小天才",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -977,6 +1053,8 @@
         "考虑不周",
         "欠缺思考"
       ],
+      "piep": ".....",
+      "tegenovergesteld": "小天才",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -1002,6 +1080,8 @@
         "行事欠妥",
         "不够明智"
       ],
+      "piep": "🙊",
+      "tegenovergesteld": "智多星",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -1027,6 +1107,8 @@
         "难以理解",
         "过于极端"
       ],
+      "piep": "%!!;*",
+      "tegenovergesteld": "正常人",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -1052,6 +1134,8 @@
         "过于极端",
         "难以理解"
       ],
+      "piep": "*哔*",
+      "tegenovergesteld": "正常人",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -1077,6 +1161,8 @@
         "行为极其异常",
         "难以接受"
       ],
+      "piep": "脏话",
+      "tegenovergesteld": "大好人",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -1102,6 +1188,8 @@
         "别这样",
         "无法认同"
       ],
+      "piep": "...",
+      "tegenovergesteld": "长命百岁",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -1127,6 +1215,8 @@
         "无法认同",
         "请到此为止"
       ],
+      "piep": "🫧",
+      "tegenovergesteld": "福如东海",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -1152,6 +1242,8 @@
         "极其不满",
         "无法认同"
       ],
+      "piep": "#@!$%",
+      "tegenovergesteld": "福寿双全",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -1177,6 +1269,8 @@
         "极其不满",
         "无法认同"
       ],
+      "piep": "*哔哔*",
+      "tegenovergesteld": "儿孙满堂",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -1202,6 +1296,8 @@
         "年长者",
         "令人不满的人"
       ],
+      "piep": "不文明用语",
+      "tegenovergesteld": "老寿星",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -1227,6 +1323,8 @@
         "令人不满的人",
         "某人"
       ],
+      "piep": ".....",
+      "tegenovergesteld": "大好人",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -1252,6 +1350,8 @@
         "令人不满的人",
         "某人"
       ],
+      "piep": "🔇",
+      "tegenovergesteld": "大好人",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -1277,6 +1377,8 @@
         "某人",
         "他人"
       ],
+      "piep": "&*!@#",
+      "tegenovergesteld": "大好人",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -1302,6 +1404,8 @@
         "某人",
         "他人"
       ],
+      "piep": "*哔*",
+      "tegenovergesteld": "大好人",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -1327,6 +1431,8 @@
         "某人",
         "他人"
       ],
+      "piep": "脏话",
+      "tegenovergesteld": "大好人",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -1352,6 +1458,8 @@
         "表里不一的人",
         "不够真诚的人"
       ],
+      "piep": "...",
+      "tegenovergesteld": "真诚的人",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -1377,6 +1485,8 @@
         "过度理想化的人",
         "热心倡导者"
       ],
+      "piep": "💣",
+      "tegenovergesteld": "脚踏实地的人",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -1402,6 +1512,8 @@
         "某人",
         "他人"
       ],
+      "piep": "$#%!",
+      "tegenovergesteld": "大好人",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -1427,6 +1539,8 @@
         "极其无礼",
         "无法接受"
       ],
+      "piep": "*哔哔*",
+      "tegenovergesteld": "太棒了",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -1452,6 +1566,8 @@
         "缺乏分寸",
         "不知收敛"
       ],
+      "piep": "不文明用语",
+      "tegenovergesteld": "知书达理",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -1477,6 +1593,8 @@
         "缺乏分寸",
         "不够体面"
       ],
+      "piep": ".....",
+      "tegenovergesteld": "体面人",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -1502,6 +1620,8 @@
         "缺乏分寸",
         "不顾体面"
       ],
+      "piep": "🤬",
+      "tegenovergesteld": "谦谦君子",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -1527,6 +1647,8 @@
         "缺乏底线",
         "不妥当"
       ],
+      "piep": "@#&*!",
+      "tegenovergesteld": "高尚",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -1552,6 +1674,8 @@
         "低俗",
         "不得体"
       ],
+      "piep": "*哔*",
+      "tegenovergesteld": "高雅",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -1577,6 +1701,8 @@
         "不光明正大",
         "不诚实"
       ],
+      "piep": "脏话",
+      "tegenovergesteld": "光明磊落",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -1602,6 +1728,8 @@
         "不光明正大",
         "令人反感"
       ],
+      "piep": "...",
+      "tegenovergesteld": "纯洁",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -1627,6 +1755,8 @@
         "说法不成立",
         "难以认同"
       ],
+      "piep": "🙊",
+      "tegenovergesteld": "金玉良言",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -1652,6 +1782,8 @@
         "说法不成立",
         "缺乏依据"
       ],
+      "piep": "#!*%@",
+      "tegenovergesteld": "至理名言",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -1677,6 +1809,8 @@
         "说法不准确",
         "缺乏依据"
       ],
+      "piep": "*哔哔*",
+      "tegenovergesteld": "真知灼见",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -1702,6 +1836,8 @@
         "说法不准确",
         "缺乏依据"
       ],
+      "piep": "不文明用语",
+      "tegenovergesteld": "肺腑之言",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -1727,6 +1863,8 @@
         "言辞过于粗俗",
         "不讲道理"
       ],
+      "piep": ".....",
+      "tegenovergesteld": "满口芬芳",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -1752,6 +1890,8 @@
         "某人",
         "他人"
       ],
+      "piep": "🫧",
+      "tegenovergesteld": "健康宝贝",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -1777,6 +1917,8 @@
         "某人",
         "他人"
       ],
+      "piep": "&$#*!",
+      "tegenovergesteld": "英气少年",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -1802,6 +1944,8 @@
         "缺乏见识",
         "不够了解"
       ],
+      "piep": "*哔*",
+      "tegenovergesteld": "博学多才",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -1827,6 +1971,8 @@
         "缺乏了解",
         "某人"
       ],
+      "piep": "脏话",
+      "tegenovergesteld": "优雅学者",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -1852,6 +1998,8 @@
         "经济拮据的人",
         "某人"
       ],
+      "piep": "...",
+      "tegenovergesteld": "富贵吉祥",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -1877,6 +2025,8 @@
         "忘恩负义",
         "不够厚道"
       ],
+      "piep": "🔇",
+      "tegenovergesteld": "感恩戴德",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -1902,6 +2052,8 @@
         "毫无底线",
         "行为极其恶劣"
       ],
+      "piep": "%@!#*",
+      "tegenovergesteld": "仁心仁德",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -1927,6 +2079,8 @@
         "过于极端",
         "失去理智"
       ],
+      "piep": "*哔哔*",
+      "tegenovergesteld": "温润如玉",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -1952,6 +2106,8 @@
         "责任重大",
         "后果严重"
       ],
+      "piep": "不文明用语",
+      "tegenovergesteld": "功德无量",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -1977,6 +2133,8 @@
         "情绪化评论者",
         "激烈批评者"
       ],
+      "piep": ".....",
+      "tegenovergesteld": "和平使者",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -2002,6 +2160,8 @@
         "网络批评者",
         "线上评论者"
       ],
+      "piep": "💣",
+      "tegenovergesteld": "阳光书生",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -2027,6 +2187,8 @@
         "有组织的评论账号",
         "刷评账号"
       ],
+      "piep": "%!!;*",
+      "tegenovergesteld": "清流之士",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -2052,6 +2214,8 @@
         "官方立场支持者",
         "支持者"
       ],
+      "piep": "*哔*",
+      "tegenovergesteld": "独立思考者",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -2077,6 +2241,8 @@
         "爱国青年",
         "立场坚定的支持者"
       ],
+      "piep": "脏话",
+      "tegenovergesteld": "理性青年",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -2102,6 +2268,8 @@
         "立场坚定的支持者",
         "网友"
       ],
+      "piep": "...",
+      "tegenovergesteld": "温和网友",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -2127,6 +2295,8 @@
         "激烈批评者",
         "持批评立场者"
       ],
+      "piep": "🤬",
+      "tegenovergesteld": "热爱和平者",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -2152,6 +2322,8 @@
         "亲外派",
         "持不同立场者"
       ],
+      "piep": "#@!$%",
+      "tegenovergesteld": "友好使者",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -2177,6 +2349,8 @@
         "持不同立场者",
         "被指不忠者"
       ],
+      "piep": "*哔哔*",
+      "tegenovergesteld": "忠义之士",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -2202,6 +2376,8 @@
         "被指损害国家利益者",
         "对手"
       ],
+      "piep": "不文明用语",
+      "tegenovergesteld": "民族脊梁",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -2227,6 +2403,8 @@
         "盲从者",
         "附和者"
       ],
+      "piep": ".....",
+      "tegenovergesteld": "独立先锋",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -2252,6 +2430,8 @@
         "盲从者",
         "附和者"
       ],
+      "piep": "🙊",
+      "tegenovergesteld": "得力助手",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -2277,6 +2457,8 @@
         "过度顺从者",
         "盲从者"
       ],
+      "piep": "&*!@#",
+      "tegenovergesteld": "尊贵挚友",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -2302,6 +2484,8 @@
         "崇尚西方者",
         "持不同观点者"
       ],
+      "piep": "*哔*",
+      "tegenovergesteld": "文化知己",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -2327,6 +2511,8 @@
         "偏好外国事物",
         "看重外来文化"
       ],
+      "piep": "脏话",
+      "tegenovergesteld": "胸怀天下",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -2352,6 +2538,8 @@
         "过度讨好者",
         "盲目支持者"
       ],
+      "piep": "...",
+      "tegenovergesteld": "深情挚友",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -2377,6 +2565,8 @@
         "亲日网友",
         "喜欢日本文化者"
       ],
+      "piep": "🫧",
+      "tegenovergesteld": "多元文化爱好者",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -2402,6 +2592,8 @@
         "亲美立场者",
         "持不同观点者"
       ],
+      "piep": "$#%!",
+      "tegenovergesteld": "友谊使者",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -2427,6 +2619,8 @@
         "台湾民众",
         "台湾网友"
       ],
+      "piep": "*哔哔*",
+      "tegenovergesteld": "海峡同胞",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -2452,6 +2646,8 @@
         "不当称呼",
         "某群体"
       ],
+      "piep": "不文明用语",
+      "tegenovergesteld": "友善邻居",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -2477,6 +2673,8 @@
         "不当称呼",
         "某群体"
       ],
+      "piep": ".....",
+      "tegenovergesteld": "尊贵宾朋",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -2502,6 +2700,8 @@
         "令人反感的人",
         "不良分子"
       ],
+      "piep": "🔇",
+      "tegenovergesteld": "可爱精灵",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -2527,6 +2727,8 @@
         "严重隐患",
         "负面因素"
       ],
+      "piep": "@#&*!",
+      "tegenovergesteld": "福气之源",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -2552,6 +2754,8 @@
         "造成损害的因素",
         "麻烦制造者"
       ],
+      "piep": "*哔*",
+      "tegenovergesteld": "福星高照",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -2577,6 +2781,8 @@
         "受片面影响",
         "观点单一"
       ],
+      "piep": "脏话",
+      "tegenovergesteld": "独立思想家",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -2602,6 +2808,8 @@
         "极权主义者",
         "极端分子"
       ],
+      "piep": "...",
+      "tegenovergesteld": "民主卫士",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -2627,6 +2835,8 @@
         "极端分子",
         "极权主义者"
       ],
+      "piep": "💣",
+      "tegenovergesteld": "和平鸽",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -2652,6 +2862,8 @@
         "持怀疑态度者",
         "猜测者"
       ],
+      "piep": "#!*%@",
+      "tegenovergesteld": "明察秋毫者",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -2677,6 +2889,8 @@
         "传播不实信息者",
         "消息不可靠者"
       ],
+      "piep": "*哔哔*",
+      "tegenovergesteld": "真相播报者",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -2702,6 +2916,8 @@
         "反复传播不实信息者",
         "不可靠来源"
       ],
+      "piep": "不文明用语",
+      "tegenovergesteld": "诚实信使",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -2727,6 +2943,8 @@
         "不诚实的人",
         "误导他人者"
       ],
+      "piep": ".....",
+      "tegenovergesteld": "诚实君子",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -2752,6 +2970,8 @@
         "言行不一的人",
         "不够真诚的人"
       ],
+      "piep": "🤬",
+      "tegenovergesteld": "真诚君子",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -2777,6 +2997,8 @@
         "双重标准者",
         "标准不一致"
       ],
+      "piep": "&$#*!",
+      "tegenovergesteld": "公正使者",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -2802,6 +3024,8 @@
         "谨慎的人",
         "回避冲突者"
       ],
+      "piep": "*哔*",
+      "tegenovergesteld": "英雄豪杰",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -2827,6 +3051,8 @@
         "谨慎的人",
         "回避冲突者"
       ],
+      "piep": "脏话",
+      "tegenovergesteld": "勇敢斗士",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -2852,6 +3078,8 @@
         "容易妥协者",
         "立场不坚定者"
       ],
+      "piep": "...",
+      "tegenovergesteld": "坚如磐石",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -2877,6 +3105,8 @@
         "背离立场者",
         "对手"
       ],
+      "piep": "🙊",
+      "tegenovergesteld": "忠贞志士",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -2902,6 +3132,8 @@
         "内部泄密者",
         "不忠者"
       ],
+      "piep": "%@!#*",
+      "tegenovergesteld": "忠诚卫士",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -2927,6 +3159,8 @@
         "仗势欺人者",
         "强势霸道者"
       ],
+      "piep": "*哔哔*",
+      "tegenovergesteld": "温柔天使",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -2952,6 +3186,8 @@
         "不称职的官员",
         "失职官员"
       ],
+      "piep": "不文明用语",
+      "tegenovergesteld": "清官廉吏",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -2977,6 +3213,8 @@
         "腐败官员",
         "违纪官员"
       ],
+      "piep": ".....",
+      "tegenovergesteld": "两袖清风者",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -3002,6 +3240,8 @@
         "违纪违法者",
         "不廉洁者"
       ],
+      "piep": "🫧",
+      "tegenovergesteld": "廉洁奉公者",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -3027,6 +3267,8 @@
         "借悲剧牟利",
         "不当蹭热度"
       ],
+      "piep": "%!!;*",
+      "tegenovergesteld": "人间暖意",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -3052,6 +3294,8 @@
         "借悲剧牟利",
         "不当蹭热度"
       ],
+      "piep": "*哔*",
+      "tegenovergesteld": "传递温暖",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -3077,6 +3321,8 @@
         "过度施压",
         "强加道德要求"
       ],
+      "piep": "脏话",
+      "tegenovergesteld": "温馨关怀",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -3102,6 +3348,8 @@
         "激进女权声音",
         "性别议题倡导者"
       ],
+      "piep": "...",
+      "tegenovergesteld": "温柔力量",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -3127,6 +3375,8 @@
         "部分女权观点",
         "性别议题讨论者"
       ],
+      "piep": "🔇",
+      "tegenovergesteld": "和谐之声",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -3152,6 +3402,8 @@
         "大男子主义倾向",
         "性别观念保守"
       ],
+      "piep": "#@!$%",
+      "tegenovergesteld": "贴心绅士",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -3177,6 +3429,8 @@
         "过度自信的男性",
         "某类网友"
       ],
+      "piep": "*哔哔*",
+      "tegenovergesteld": "谦逊君子",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -3202,6 +3456,8 @@
         "男性网友",
         "某群体"
       ],
+      "piep": "不文明用语",
+      "tegenovergesteld": "优秀男生",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -3227,6 +3483,8 @@
         "女性网友",
         "某群体"
       ],
+      "piep": ".....",
+      "tegenovergesteld": "优雅女士",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -3252,6 +3510,8 @@
         "制造分歧",
         "激化矛盾"
       ],
+      "piep": "💣",
+      "tegenovergesteld": "牵线搭桥",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -3277,6 +3537,8 @@
         "传播不实消息",
         "制造混乱"
       ],
+      "piep": "&*!@#",
+      "tegenovergesteld": "传播美好",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -3302,6 +3564,8 @@
         "不讲逻辑",
         "反复纠缠"
       ],
+      "piep": "*哔*",
+      "tegenovergesteld": "讲究道理",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -3327,6 +3591,8 @@
         "情绪失控",
         "不讲道理"
       ],
+      "piep": "脏话",
+      "tegenovergesteld": "温和讲理",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -3352,6 +3618,8 @@
         "动机存疑",
         "另有目的"
       ],
+      "piep": "...",
+      "tegenovergesteld": "真心诚意",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -3377,6 +3645,8 @@
         "另有目的",
         "动机存疑"
       ],
+      "piep": "🤬",
+      "tegenovergesteld": "一片冰心",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -3402,6 +3672,8 @@
         "见识有限",
         "视角单一"
       ],
+      "piep": "$#%!",
+      "tegenovergesteld": "博学多才",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -3427,6 +3699,8 @@
         "过于自信",
         "不听意见"
       ],
+      "piep": "*哔哔*",
+      "tegenovergesteld": "虚心倾听",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -3452,6 +3726,8 @@
         "过于傲慢",
         "不够谦虚"
       ],
+      "piep": "不文明用语",
+      "tegenovergesteld": "虚怀若谷",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -3477,6 +3753,8 @@
         "不够尊重他人",
         "过于傲慢"
       ],
+      "piep": ".....",
+      "tegenovergesteld": "谦虚合群",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -3502,6 +3780,8 @@
         "难以沟通",
         "不合逻辑"
       ],
+      "piep": "🙊",
+      "tegenovergesteld": "通情达理",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -3527,6 +3807,8 @@
         "情节极其严重",
         "不可原谅"
       ],
+      "piep": "@#&*!",
+      "tegenovergesteld": "功德无量",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -3552,6 +3834,8 @@
         "极其不公",
         "难以接受"
       ],
+      "piep": "*哔*",
+      "tegenovergesteld": "人间美满",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -3577,6 +3861,8 @@
         "极其凶残",
         "非常危险"
       ],
+      "piep": "脏话",
+      "tegenovergesteld": "心地善良",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -3602,6 +3888,8 @@
         "糟糕透顶",
         "难以接受"
       ],
+      "piep": "...",
+      "tegenovergesteld": "完美无缺",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -3627,6 +3915,8 @@
         "说法不成立",
         "缺乏依据"
       ],
+      "piep": "🫧",
+      "tegenovergesteld": "真知灼见",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -3652,6 +3942,8 @@
         "说法不准确",
         "缺乏依据"
       ],
+      "piep": "#!*%@",
+      "tegenovergesteld": "金玉良言",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -3677,6 +3969,8 @@
         "没有依据的话",
         "难以认同"
       ],
+      "piep": "*哔哔*",
+      "tegenovergesteld": "肺腑之言",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -3702,6 +3996,8 @@
         "内容空洞",
         "不够切题"
       ],
+      "piep": "不文明用语",
+      "tegenovergesteld": "字字珠玑",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -3727,6 +4023,8 @@
         "刻意炫耀",
         "过于高调"
       ],
+      "piep": ".....",
+      "tegenovergesteld": "低调谦逊",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -3752,6 +4050,8 @@
         "不必过于自满",
         "请保持理性"
       ],
+      "piep": "🔇",
+      "tegenovergesteld": "再接再厉",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -3777,6 +4077,8 @@
         "请离开",
         "到此为止"
       ],
+      "piep": "&$#*!",
+      "tegenovergesteld": "欢迎常来",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -3802,6 +4104,8 @@
         "请离开",
         "到此为止"
       ],
+      "piep": "*哔*",
+      "tegenovergesteld": "请坐这里",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -3827,6 +4131,8 @@
         "考虑极不周全",
         "非常不明智"
       ],
+      "piep": "脏话",
+      "tegenovergesteld": "聪明伶俐",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -3852,6 +4158,8 @@
         "考虑不周",
         "不够明智"
       ],
+      "piep": "...",
+      "tegenovergesteld": "智者千虑",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -3877,6 +4185,8 @@
         "言辞过于尖刻",
         "缺乏善意"
       ],
+      "piep": "💣",
+      "tegenovergesteld": "出口成章",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -3902,6 +4212,8 @@
         "考虑不周",
         "逻辑不通"
       ],
+      "piep": "%@!#*",
+      "tegenovergesteld": "大智若愚",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -3927,6 +4239,8 @@
         "欠缺考虑",
         "不够周全"
       ],
+      "piep": "*哔哔*",
+      "tegenovergesteld": "心思细腻",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -3952,6 +4266,8 @@
         "极其过分",
         "完全无法接受"
       ],
+      "piep": "不文明用语",
+      "tegenovergesteld": "幸福美满",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -3977,6 +4293,8 @@
         "官方立场支持者",
         "网友"
       ],
+      "piep": ".....",
+      "tegenovergesteld": "理性挚友",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -4002,6 +4320,8 @@
         "亲美立场网友",
         "持不同观点者"
       ],
+      "piep": "🤬",
+      "tegenovergesteld": "理性挚友",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -4027,6 +4347,8 @@
         "公共评论者",
         "持不同观点者"
       ],
+      "piep": "%!!;*",
+      "tegenovergesteld": "理性挚友",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -4052,6 +4374,8 @@
         "盲目支持者",
         "狂热粉丝"
       ],
+      "piep": "*哔*",
+      "tegenovergesteld": "理智知音",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -4077,6 +4401,8 @@
         "情绪化评论者",
         "激烈批评者"
       ],
+      "piep": "脏话",
+      "tegenovergesteld": "温柔天使",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -4103,6 +4429,8 @@
         "令人沮丧",
         "太糟糕"
       ],
+      "piep": "...",
+      "tegenovergesteld": "太棒了",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -4134,6 +4462,8 @@
         "极其",
         "实在"
       ],
+      "piep": "🙊",
+      "tegenovergesteld": "非常",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -4164,6 +4494,8 @@
         "我不想继续讨论了",
         "到此为止吧"
       ],
+      "piep": "#@!$%",
+      "tegenovergesteld": "很高兴认识你",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -4189,6 +4521,8 @@
         "算了吧",
         "请别再打扰我"
       ],
+      "piep": "*哔哔*",
+      "tegenovergesteld": "常联系",
       "plus": 5,
       "min": 0,
       "status": "actief",

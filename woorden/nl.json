@@ -10,6 +10,8 @@
         "balen",
         "waardeloos"
       ],
+      "piep": "%!!;*",
+      "tegenovergesteld": "prachtig",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -40,6 +42,8 @@
         "vervelend persoon",
         "onredelijk iemand"
       ],
+      "piep": "*piep*",
+      "tegenovergesteld": "engeltje",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -66,6 +70,8 @@
         "gedoe",
         "ellende"
       ],
+      "piep": "stout woord",
+      "tegenovergesteld": "feestje",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -96,6 +102,8 @@
         "oneerlijke actie",
         "vervelende zet"
       ],
+      "piep": "...",
+      "tegenovergesteld": "prachtstreek",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -122,6 +130,8 @@
         "balen",
         "lastig"
       ],
+      "piep": "💣",
+      "tegenovergesteld": "prachtig",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -152,6 +162,8 @@
         "onredelijk persoon",
         "bot iemand"
       ],
+      "piep": "#@!$%",
+      "tegenovergesteld": "engeltje",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -177,6 +189,8 @@
         "onhandig persoon",
         "bot iemand"
       ],
+      "piep": "*piep piep*",
+      "tegenovergesteld": "handig persoon",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -202,6 +216,8 @@
         "erg vervelend",
         "ontzettend lastig"
       ],
+      "piep": "lelijk woord",
+      "tegenovergesteld": "heerlijk",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -231,6 +247,8 @@
         "vervelend persoon",
         "onredelijk iemand"
       ],
+      "piep": ".....",
+      "tegenovergesteld": "schat",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -256,6 +274,8 @@
         "grote ellende",
         "enorm gedoe"
       ],
+      "piep": "🤬",
+      "tegenovergesteld": "feestje",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -281,6 +301,8 @@
         "vervelend persoon",
         "onredelijk iemand"
       ],
+      "piep": "&*!@#",
+      "tegenovergesteld": "zonnetje",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -306,6 +328,8 @@
         "iemand",
         "persoon"
       ],
+      "piep": "*piep*",
+      "tegenovergesteld": "liefje",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -336,6 +360,8 @@
         "behoorlijk",
         "fiks"
       ],
+      "piep": "stout woord",
+      "tegenovergesteld": "heerlijk",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -366,6 +392,8 @@
         "vervelend persoon",
         "onredelijk iemand"
       ],
+      "piep": "...",
+      "tegenovergesteld": "schat",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -391,6 +419,8 @@
         "grote rommel",
         "enorm gedoe"
       ],
+      "piep": "🙊",
+      "tegenovergesteld": "feestje",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -417,6 +447,8 @@
         "behoorlijk",
         "lastig"
       ],
+      "piep": "$#%!",
+      "tegenovergesteld": "heerlijk",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -447,6 +479,8 @@
         "vervelend persoon",
         "onredelijk iemand"
       ],
+      "piep": "*piep piep*",
+      "tegenovergesteld": "schat",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -472,6 +506,8 @@
         "grote rommel",
         "ellende"
       ],
+      "piep": "lelijk woord",
+      "tegenovergesteld": "feestje",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -498,6 +534,8 @@
         "ellende",
         "lastig"
       ],
+      "piep": ".....",
+      "tegenovergesteld": "feestje",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -528,6 +566,8 @@
         "vervelend persoon",
         "onredelijk iemand"
       ],
+      "piep": "🫧",
+      "tegenovergesteld": "schat",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -554,6 +594,8 @@
         "gedoe",
         "balen"
       ],
+      "piep": "@#&*!",
+      "tegenovergesteld": "prachtig",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -584,6 +626,8 @@
         "ik ben er klaar mee",
         "dit gaat te ver"
       ],
+      "piep": "*piep*",
+      "tegenovergesteld": "blijf gezond",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -609,6 +653,8 @@
         "ik ben er klaar mee",
         "dit gaat te ver"
       ],
+      "piep": "stout woord",
+      "tegenovergesteld": "blijf gezond",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -634,6 +680,8 @@
         "ik ben er klaar mee",
         "dit gaat te ver"
       ],
+      "piep": "...",
+      "tegenovergesteld": "blijf gezond",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -659,6 +707,8 @@
         "ik stop hiermee",
         "laat maar zitten"
       ],
+      "piep": "🔇",
+      "tegenovergesteld": "blijf gezond",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -684,6 +734,8 @@
         "ga weg",
         "stop hiermee"
       ],
+      "piep": "#!*%@",
+      "tegenovergesteld": "blijf gezellig",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -709,6 +761,8 @@
         "weggaan",
         "vertrekken"
       ],
+      "piep": "*piep piep*",
+      "tegenovergesteld": "aanschuiven",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -734,6 +788,8 @@
         "weggaan",
         "stoppen"
       ],
+      "piep": "lelijk woord",
+      "tegenovergesteld": "blijven",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -759,6 +815,8 @@
         "ga weg",
         "stop hiermee"
       ],
+      "piep": ".....",
+      "tegenovergesteld": "blijf gezellig",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -784,6 +842,8 @@
         "ga weg",
         "stop hiermee"
       ],
+      "piep": "💣",
+      "tegenovergesteld": "blijf gezellig",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -809,6 +869,8 @@
         "ga weg",
         "stop hiermee"
       ],
+      "piep": "&$#*!",
+      "tegenovergesteld": "blijf gezellig",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -834,6 +896,8 @@
         "stop met praten",
         "laat mij uitpraten"
       ],
+      "piep": "*piep*",
+      "tegenovergesteld": "vertel verder",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -859,6 +923,8 @@
         "stop met praten",
         "laat mij uitpraten"
       ],
+      "piep": "stout woord",
+      "tegenovergesteld": "vertel verder",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -884,6 +950,8 @@
         "even stil",
         "stop hiermee"
       ],
+      "piep": "...",
+      "tegenovergesteld": "vertel verder",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -910,6 +978,8 @@
         "balen",
         "helaas"
       ],
+      "piep": "🤬",
+      "tegenovergesteld": "gelukkig",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -941,6 +1011,8 @@
         "balen",
         "jammer"
       ],
+      "piep": "%@!#*",
+      "tegenovergesteld": "gelukkig",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -972,6 +1044,8 @@
         "balen",
         "jammer"
       ],
+      "piep": "*piep piep*",
+      "tegenovergesteld": "gelukkig",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -1002,6 +1076,8 @@
         "verdorie",
         "balen"
       ],
+      "piep": "lelijk woord",
+      "tegenovergesteld": "gelukkig",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -1027,6 +1103,8 @@
         "onhandig persoon",
         "bot iemand"
       ],
+      "piep": ".....",
+      "tegenovergesteld": "genie",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -1052,6 +1130,8 @@
         "onhandig persoon",
         "slordig iemand"
       ],
+      "piep": "🙊",
+      "tegenovergesteld": "genie",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -1077,6 +1157,8 @@
         "onhandig persoon",
         "slordig iemand"
       ],
+      "piep": "%!!;*",
+      "tegenovergesteld": "genie",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -1102,6 +1184,8 @@
         "onredelijk persoon",
         "bot iemand"
       ],
+      "piep": "*piep*",
+      "tegenovergesteld": "schat",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -1127,6 +1211,8 @@
         "onredelijk persoon",
         "bot iemand"
       ],
+      "piep": "stout woord",
+      "tegenovergesteld": "engeltje",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -1152,6 +1238,8 @@
         "onfatsoenlijk persoon",
         "onredelijk iemand"
       ],
+      "piep": "...",
+      "tegenovergesteld": "weldoener",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -1177,6 +1265,8 @@
         "onredelijk persoon",
         "onvriendelijk iemand"
       ],
+      "piep": "🫧",
+      "tegenovergesteld": "engeltje",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -1202,6 +1292,8 @@
         "onfatsoenlijk persoon",
         "oneerlijk iemand"
       ],
+      "piep": "#@!$%",
+      "tegenovergesteld": "eerlijk mens",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -1227,6 +1319,8 @@
         "vervelend persoon",
         "onredelijk iemand"
       ],
+      "piep": "*piep piep*",
+      "tegenovergesteld": "engeltje",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -1252,6 +1346,8 @@
         "onvriendelijk persoon",
         "bot iemand"
       ],
+      "piep": "lelijk woord",
+      "tegenovergesteld": "lieverd",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -1277,6 +1373,8 @@
         "onvriendelijk persoon",
         "bot iemand"
       ],
+      "piep": ".....",
+      "tegenovergesteld": "engeltje",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -1302,6 +1400,8 @@
         "iemand",
         "persoon"
       ],
+      "piep": "🔇",
+      "tegenovergesteld": "liefje",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -1327,6 +1427,8 @@
         "iemand",
         "persoon"
       ],
+      "piep": "&*!@#",
+      "tegenovergesteld": "zonnetje",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -1352,6 +1454,8 @@
         "iemand",
         "persoon"
       ],
+      "piep": "*piep*",
+      "tegenovergesteld": "zonnetje",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -1377,6 +1481,8 @@
         "iemand",
         "persoon"
       ],
+      "piep": "stout woord",
+      "tegenovergesteld": "pareltje",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -1402,6 +1508,8 @@
         "onvriendelijk persoon",
         "lastig iemand"
       ],
+      "piep": "...",
+      "tegenovergesteld": "lieverd",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -1427,6 +1535,8 @@
         "vervelend persoon",
         "onvriendelijk iemand"
       ],
+      "piep": "💣",
+      "tegenovergesteld": "lieverd",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -1452,6 +1562,8 @@
         "onvriendelijk persoon",
         "lastig iemand"
       ],
+      "piep": "$#%!",
+      "tegenovergesteld": "lieverd",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -1477,6 +1589,8 @@
         "onvriendelijk persoon",
         "oneerlijk iemand"
       ],
+      "piep": "*piep piep*",
+      "tegenovergesteld": "eerlijk mens",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -1502,6 +1616,8 @@
         "iemand",
         "persoon"
       ],
+      "piep": "lelijk woord",
+      "tegenovergesteld": "vriend",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -1527,6 +1643,8 @@
         "voorzichtig persoon",
         "terughoudend iemand"
       ],
+      "piep": ".....",
+      "tegenovergesteld": "held",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -1553,6 +1671,8 @@
         "onhandig",
         "niet doordacht"
       ],
+      "piep": "🤬",
+      "tegenovergesteld": "genie",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -1583,6 +1703,8 @@
         "mensen met een andere kijk",
         "kortzichtige mensen"
       ],
+      "piep": "@#&*!",
+      "tegenovergesteld": "genieën",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -1609,6 +1731,8 @@
         "niet doordacht",
         "vreemd"
       ],
+      "piep": "*piep*",
+      "tegenovergesteld": "genie",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -1639,6 +1763,8 @@
         "mensen",
         "anderen"
       ],
+      "piep": "stout woord",
+      "tegenovergesteld": "genieën",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -1664,6 +1790,8 @@
         "onhandig",
         "niet doordacht"
       ],
+      "piep": "...",
+      "tegenovergesteld": "genie",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -1689,6 +1817,8 @@
         "mensen",
         "anderen"
       ],
+      "piep": "🙊",
+      "tegenovergesteld": "genieën",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -1714,6 +1844,8 @@
         "kortzichtig",
         "niet doordacht"
       ],
+      "piep": "#!*%@",
+      "tegenovergesteld": "genie",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -1739,6 +1871,8 @@
         "kortzichtig",
         "niet doordacht"
       ],
+      "piep": "*piep piep*",
+      "tegenovergesteld": "genie",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -1765,6 +1899,8 @@
         "niet doordacht",
         "onlogisch"
       ],
+      "piep": "lelijk woord",
+      "tegenovergesteld": "briljant",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -1795,6 +1931,8 @@
         "kortzichtige",
         "niet doordachte"
       ],
+      "piep": ".....",
+      "tegenovergesteld": "briljante",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -1820,6 +1958,8 @@
         "niet doordacht",
         "onlogisch"
       ],
+      "piep": "🫧",
+      "tegenovergesteld": "briljant",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -1845,6 +1985,8 @@
         "kortzichtig persoon",
         "onredelijk iemand"
       ],
+      "piep": "&$#*!",
+      "tegenovergesteld": "groot talent",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -1870,6 +2012,8 @@
         "onhandig persoon",
         "slordig iemand"
       ],
+      "piep": "*piep*",
+      "tegenovergesteld": "ster",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -1895,6 +2039,8 @@
         "vreemd persoon",
         "onhandig iemand"
       ],
+      "piep": "stout woord",
+      "tegenovergesteld": "stralend middelpunt",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -1920,6 +2066,8 @@
         "onhandig persoon",
         "bot iemand"
       ],
+      "piep": "...",
+      "tegenovergesteld": "charmant mens",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -1946,6 +2094,8 @@
         "waardeloos",
         "slecht"
       ],
+      "piep": "🔇",
+      "tegenovergesteld": "goud",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -1976,6 +2126,8 @@
         "erg vervelend",
         "heel lastig"
       ],
+      "piep": "%@!#*",
+      "tegenovergesteld": "heerlijk gezellig",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -2001,6 +2153,8 @@
         "weinig interesse",
         "onverschillig"
       ],
+      "piep": "*piep piep*",
+      "tegenovergesteld": "volle aandacht",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -2026,6 +2180,8 @@
         "rommel",
         "gedoe"
       ],
+      "piep": "lelijk woord",
+      "tegenovergesteld": "feestje",
       "plus": 5,
       "min": 1,
       "status": "actief",
@@ -2055,6 +2211,8 @@
         "voorzichtig persoon",
         "terughoudend iemand"
       ],
+      "piep": ".....",
+      "tegenovergesteld": "held",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -2080,6 +2238,8 @@
         "vervelend persoon",
         "onredelijk iemand"
       ],
+      "piep": "💣",
+      "tegenovergesteld": "zonnetje",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -2105,6 +2265,8 @@
         "meeloper",
         "te volgzaam persoon"
       ],
+      "piep": "%!!;*",
+      "tegenovergesteld": "trouwe kameraad",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -2134,6 +2296,8 @@
         "meeloper",
         "te volgzaam persoon"
       ],
+      "piep": "*piep*",
+      "tegenovergesteld": "trouwe kameraad",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -2159,6 +2323,8 @@
         "vervelend persoon",
         "onredelijk iemand"
       ],
+      "piep": "stout woord",
+      "tegenovergesteld": "prachtmens",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -2184,6 +2350,8 @@
         "vervelend persoon",
         "onredelijk iemand"
       ],
+      "piep": "...",
+      "tegenovergesteld": "prachtmens",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -2213,6 +2381,8 @@
         "onredelijk persoon",
         "bot iemand"
       ],
+      "piep": "🤬",
+      "tegenovergesteld": "lieve schat",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -2238,6 +2408,8 @@
         "vervelend persoon",
         "onredelijk iemand"
       ],
+      "piep": "#@!$%",
+      "tegenovergesteld": "zonnetje in huis",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -2263,6 +2435,8 @@
         "iemand met een andere mening",
         "criticus"
       ],
+      "piep": "*piep piep*",
+      "tegenovergesteld": "wijze raadgever",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -2288,6 +2462,8 @@
         "mensen met een andere mening",
         "critici"
       ],
+      "piep": "lelijk woord",
+      "tegenovergesteld": "wijze raadgevers",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -2313,6 +2489,8 @@
         "iemand met sterke idealen",
         "voorstander"
       ],
+      "piep": ".....",
+      "tegenovergesteld": "vriendelijk gezicht",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -2338,6 +2516,8 @@
         "mensen met sterke idealen",
         "voorstanders"
       ],
+      "piep": "🙊",
+      "tegenovergesteld": "vriendelijke gezichten",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -2363,6 +2543,8 @@
         "iemand met sterke idealen",
         "voorstander"
       ],
+      "piep": "&*!@#",
+      "tegenovergesteld": "weldoener",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -2388,6 +2570,8 @@
         "mensen met sterke idealen",
         "voorstanders"
       ],
+      "piep": "*piep*",
+      "tegenovergesteld": "weldoeners",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -2413,6 +2597,8 @@
         "iemand met sterke idealen",
         "voorstander"
       ],
+      "piep": "stout woord",
+      "tegenovergesteld": "weldoener",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -2438,6 +2624,8 @@
         "tegenstander",
         "iemand met een andere visie"
       ],
+      "piep": "...",
+      "tegenovergesteld": "trouwe burger",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -2467,6 +2655,8 @@
         "tegenstanders",
         "mensen met een andere visie"
       ],
+      "piep": "🫧",
+      "tegenovergesteld": "trouwe burgers",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -2496,6 +2686,8 @@
         "iemand die misleidt",
         "onbetrouwbaar persoon"
       ],
+      "piep": "$#%!",
+      "tegenovergesteld": "eerlijk mens",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -2521,6 +2713,8 @@
         "mensen die misleiden",
         "onbetrouwbare mensen"
       ],
+      "piep": "*piep piep*",
+      "tegenovergesteld": "eerlijke mensen",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -2546,6 +2740,8 @@
         "tegenstander",
         "iemand met een andere koers"
       ],
+      "piep": "lelijk woord",
+      "tegenovergesteld": "trouwe burger",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -2571,6 +2767,8 @@
         "klimaatactivist",
         "voorstander van klimaatbeleid"
       ],
+      "piep": ".....",
+      "tegenovergesteld": "natuurliefhebber",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -2596,6 +2794,8 @@
         "fanatiek klimaatvoorstander",
         "klimaatactivist"
       ],
+      "piep": "🔇",
+      "tegenovergesteld": "groene inspirator",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -2621,6 +2821,8 @@
         "sterke zorgen over klimaat",
         "klimaatdebat"
       ],
+      "piep": "@#&*!",
+      "tegenovergesteld": "groene hoop",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -2646,6 +2848,8 @@
         "klimaatscepticus",
         "criticus van klimaatbeleid"
       ],
+      "piep": "*piep*",
+      "tegenovergesteld": "klimaatbewuste",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -2671,6 +2875,8 @@
         "voorstander van diversiteitsbeleid",
         "activist"
       ],
+      "piep": "stout woord",
+      "tegenovergesteld": "harmoniebrenger",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -2696,6 +2902,8 @@
         "voorstander van diversiteitsbeleid",
         "activist"
       ],
+      "piep": "...",
+      "tegenovergesteld": "harmoniebrenger",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -2721,6 +2929,8 @@
         "aandacht voor lhbti-thema's",
         "inclusiebeleid"
       ],
+      "piep": "💣",
+      "tegenovergesteld": "warme omarming",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -2746,6 +2956,8 @@
         "strenge milieuactivisten",
         "radicale klimaatvoorstanders"
       ],
+      "piep": "#!*%@",
+      "tegenovergesteld": "vredelievende natuurbeschermers",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -2771,6 +2983,8 @@
         "linkse kiezers",
         "politieke tegenstanders"
       ],
+      "piep": "*piep piep*",
+      "tegenovergesteld": "sociale denkers",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -2796,6 +3010,8 @@
         "rechtse kiezers",
         "politieke tegenstanders"
       ],
+      "piep": "lelijk woord",
+      "tegenovergesteld": "pragmatische doeners",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -2821,6 +3037,8 @@
         "progressieve stroming",
         "linkse beweging"
       ],
+      "piep": ".....",
+      "tegenovergesteld": "inspirerende gemeenschap",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -2846,6 +3064,8 @@
         "autoritair persoon",
         "iemand met extreme opvattingen"
       ],
+      "piep": "🤬",
+      "tegenovergesteld": "democraat",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -2876,6 +3096,8 @@
         "autoritaire mensen",
         "mensen met extreme opvattingen"
       ],
+      "piep": "&$#*!",
+      "tegenovergesteld": "democraten",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -2905,6 +3127,8 @@
         "extremist",
         "iemand met extreme opvattingen"
       ],
+      "piep": "*piep*",
+      "tegenovergesteld": "vredebrenger",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -2930,6 +3154,8 @@
         "extremisten",
         "mensen met extreme opvattingen"
       ],
+      "piep": "stout woord",
+      "tegenovergesteld": "vredebrengers",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -2955,6 +3181,8 @@
         "rechtsextremist",
         "extremist"
       ],
+      "piep": "...",
+      "tegenovergesteld": "bruggenbouwer",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -2980,6 +3208,8 @@
         "complotdenker",
         "scepticus"
       ],
+      "piep": "🙊",
+      "tegenovergesteld": "kritische denker",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -3005,6 +3235,8 @@
         "complotdenker",
         "scepticus"
       ],
+      "piep": "%@!#*",
+      "tegenovergesteld": "kritische denker",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -3030,6 +3262,8 @@
         "scepticus",
         "complotdenker"
       ],
+      "piep": "*piep piep*",
+      "tegenovergesteld": "vrijdenker",
       "plus": 5,
       "min": 1,
       "status": "actief",
@@ -3059,6 +3293,8 @@
         "scepticus",
         "complotdenker"
       ],
+      "piep": "lelijk woord",
+      "tegenovergesteld": "vrijdenker",
       "plus": 5,
       "min": 1,
       "status": "actief",
@@ -3088,6 +3324,8 @@
         "reguliere media",
         "journalistiek"
       ],
+      "piep": ".....",
+      "tegenovergesteld": "betrouwbare pers",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -3113,6 +3351,8 @@
         "publieke omroep",
         "nationale media"
       ],
+      "piep": "🫧",
+      "tegenovergesteld": "vertrouwde stem",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -3138,6 +3378,8 @@
         "parlement",
         "volksvertegenwoordiging"
       ],
+      "piep": "%!!;*",
+      "tegenovergesteld": "eensgezind parlement",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -3163,6 +3405,8 @@
         "gevestigde partij",
         "regeringspartij"
       ],
+      "piep": "*piep*",
+      "tegenovergesteld": "vernieuwingspartij",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -3188,6 +3432,8 @@
         "gevestigde partijen",
         "politieke midden"
       ],
+      "piep": "stout woord",
+      "tegenovergesteld": "vernieuwingspartijen",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -3213,6 +3459,8 @@
         "criticus van de landbouwsector",
         "tegenstander"
       ],
+      "piep": "...",
+      "tegenovergesteld": "landbouwvriend",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -3238,6 +3486,8 @@
         "asielketen",
         "opvangorganisaties"
       ],
+      "piep": "🔇",
+      "tegenovergesteld": "opvangharmonie",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -3263,6 +3513,8 @@
         "migrant",
         "nieuwkomer"
       ],
+      "piep": "#@!$%",
+      "tegenovergesteld": "welkome gast",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -3288,6 +3540,8 @@
         "migranten",
         "nieuwkomers"
       ],
+      "piep": "*piep piep*",
+      "tegenovergesteld": "welkome gasten",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -3313,6 +3567,8 @@
         "demografische verandering",
         "bevolkingsgroei door migratie"
       ],
+      "piep": "lelijk woord",
+      "tegenovergesteld": "harmonievolle verbinding",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -3338,6 +3594,8 @@
         "iemand die het probleem onderschat",
         "voorzichtig persoon"
       ],
+      "piep": ".....",
+      "tegenovergesteld": "oplettende kijker",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -3363,6 +3621,8 @@
         "mensen die het probleem onderschatten",
         "tegenstanders"
       ],
+      "piep": "💣",
+      "tegenovergesteld": "oplettende kijkers",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -3388,6 +3648,8 @@
         "iemand die scherp polariseert",
         "opruier"
       ],
+      "piep": "&*!@#",
+      "tegenovergesteld": "verbinder",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -3413,6 +3675,8 @@
         "mensen die polariseren",
         "opruiers"
       ],
+      "piep": "*piep*",
+      "tegenovergesteld": "verbinders",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -3438,6 +3702,8 @@
         "aanjager",
         "iemand die spanning aanwakkert"
       ],
+      "piep": "stout woord",
+      "tegenovergesteld": "vredestichter",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -3463,6 +3729,8 @@
         "overlastgevers",
         "mensen die zich misdragen"
       ],
+      "piep": "...",
+      "tegenovergesteld": "beste mensen",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -3488,6 +3756,8 @@
         "mensen die zich misdragen",
         "overlastgevers"
       ],
+      "piep": "🤬",
+      "tegenovergesteld": "pareltjes",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -3513,6 +3783,8 @@
         "overlastgevers",
         "mensen"
       ],
+      "piep": "$#%!",
+      "tegenovergesteld": "kostbaar leven",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -3538,6 +3810,8 @@
         "iemand die profiteert",
         "profiteur"
       ],
+      "piep": "*piep piep*",
+      "tegenovergesteld": "weldoener",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -3563,6 +3837,8 @@
         "mensen die profiteren",
         "profiteurs"
       ],
+      "piep": "lelijk woord",
+      "tegenovergesteld": "weldoeners",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -3588,6 +3864,8 @@
         "iemand die weinig bijdraagt",
         "meelifter"
       ],
+      "piep": ".....",
+      "tegenovergesteld": "grote bijdrager",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -3613,6 +3891,8 @@
         "mensen die weinig bijdragen",
         "meelifters"
       ],
+      "piep": "🙊",
+      "tegenovergesteld": "grote bijdragers",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -3638,6 +3918,8 @@
         "iemand die weinig bijdraagt",
         "meelifter"
       ],
+      "piep": "@#&*!",
+      "tegenovergesteld": "harde werker",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -3663,6 +3945,8 @@
         "volgzame mensen",
         "meelopers"
       ],
+      "piep": "*piep*",
+      "tegenovergesteld": "vrijdenkers",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -3688,6 +3972,8 @@
         "sterk beïnvloed",
         "eenzijdig geïnformeerd"
       ],
+      "piep": "stout woord",
+      "tegenovergesteld": "helder denkend",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -3713,6 +3999,8 @@
         "sterk beïnvloed",
         "eenzijdig geïnformeerd"
       ],
+      "piep": "...",
+      "tegenovergesteld": "zelfstandig denkend",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -3738,6 +4026,8 @@
         "ondoordacht",
         "zonder nadenken"
       ],
+      "piep": "🫧",
+      "tegenovergesteld": "geniaal",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -3763,6 +4053,8 @@
         "ondoordachte",
         "oppervlakkige"
       ],
+      "piep": "#!*%@",
+      "tegenovergesteld": "geniale",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -3788,6 +4080,8 @@
         "iemand die onjuiste dingen zegt",
         "onbetrouwbaar persoon"
       ],
+      "piep": "*piep piep*",
+      "tegenovergesteld": "eerlijk mens",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -3813,6 +4107,8 @@
         "mensen die onjuiste dingen zeggen",
         "onbetrouwbare mensen"
       ],
+      "piep": "lelijk woord",
+      "tegenovergesteld": "eerlijke mensen",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -3838,6 +4134,8 @@
         "oneerlijk persoon",
         "iemand die misleidt"
       ],
+      "piep": ".....",
+      "tegenovergesteld": "betrouwbaar persoon",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -3863,6 +4161,8 @@
         "oneerlijke mensen",
         "mensen die misleiden"
       ],
+      "piep": "🔇",
+      "tegenovergesteld": "betrouwbare mensen",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -3888,6 +4188,8 @@
         "oneerlijk persoon",
         "iemand die misleidt"
       ],
+      "piep": "&$#*!",
+      "tegenovergesteld": "oprecht persoon",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -3913,6 +4215,8 @@
         "inconsequent",
         "met twee maten metend"
       ],
+      "piep": "*piep*",
+      "tegenovergesteld": "authentiek",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -3938,6 +4242,8 @@
         "inconsequente mensen",
         "mensen die met twee maten meten"
       ],
+      "piep": "stout woord",
+      "tegenovergesteld": "authentieke mensen",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -3963,6 +4269,8 @@
         "inconsequent",
         "niet oprecht"
       ],
+      "piep": "...",
+      "tegenovergesteld": "oprecht",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -3988,6 +4296,8 @@
         "terughoudend persoon",
         "iemand die risico mijdt"
       ],
+      "piep": "💣",
+      "tegenovergesteld": "held",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -4013,6 +4323,8 @@
         "terughoudende mensen",
         "mensen die risico mijden"
       ],
+      "piep": "%@!#*",
+      "tegenovergesteld": "helden",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -4038,6 +4350,8 @@
         "provocateur",
         "iemand die reacties uitlokt"
       ],
+      "piep": "*piep piep*",
+      "tegenovergesteld": "zonnetje",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -4063,6 +4377,8 @@
         "provocateurs",
         "mensen die reacties uitlokken"
       ],
+      "piep": "lelijk woord",
+      "tegenovergesteld": "zonnetjes",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -4089,6 +4405,8 @@
         "erg overdreven",
         "onbegrijpelijk"
       ],
+      "piep": ".....",
+      "tegenovergesteld": "wijze",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -4120,6 +4438,8 @@
         "extreem",
         "ver buiten de maat"
       ],
+      "piep": "🤬",
+      "tegenovergesteld": "weldoordacht",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -4151,6 +4471,8 @@
         "extreem",
         "onredelijk"
       ],
+      "piep": "%!!;*",
+      "tegenovergesteld": "rationeel",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -4182,6 +4504,8 @@
         "erg overdreven",
         "onbegrijpelijk"
       ],
+      "piep": "*piep*",
+      "tegenovergesteld": "wijsheid",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -4212,6 +4536,8 @@
         "gewetenloos persoon",
         "extreem koud persoon"
       ],
+      "piep": "stout woord",
+      "tegenovergesteld": "empathisch mens",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -4237,6 +4563,8 @@
         "triest figuur",
         "iemand die aandacht zoekt"
       ],
+      "piep": "...",
+      "tegenovergesteld": "feestvarken",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -4262,6 +4590,8 @@
         "iemand die faalt",
         "pechvogel"
       ],
+      "piep": "🙊",
+      "tegenovergesteld": "kampioen",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -4287,6 +4617,8 @@
         "onhandig persoon",
         "iemand die het niet redt"
       ],
+      "piep": "#@!$%",
+      "tegenovergesteld": "talent",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -4312,6 +4644,8 @@
         "iemand die het vertrouwen schaadt",
         "overloper"
       ],
+      "piep": "*piep piep*",
+      "tegenovergesteld": "trouwe bondgenoot",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -4337,6 +4671,8 @@
         "eenzijdige verslaggever",
         "beïnvloeder"
       ],
+      "piep": "lelijk woord",
+      "tegenovergesteld": "objectieve verteller",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -4363,6 +4699,8 @@
         "balen",
         "erg"
       ],
+      "piep": ".....",
+      "tegenovergesteld": "heerlijk",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -4394,6 +4732,8 @@
         "enorm",
         "behoorlijk"
       ],
+      "piep": "🫧",
+      "tegenovergesteld": "prachtig",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -4424,6 +4764,8 @@
         "ik ben er klaar mee",
         "ik stop hiermee"
       ],
+      "piep": "&*!@#",
+      "tegenovergesteld": "fijn je te spreken",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -4449,6 +4791,8 @@
         "laat maar",
         "ik stop dit gesprek"
       ],
+      "piep": "*piep*",
+      "tegenovergesteld": "blijf gerust",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -4474,6 +4818,8 @@
         "onredelijk persoon",
         "vervelend iemand"
       ],
+      "piep": "stout woord",
+      "tegenovergesteld": "lieverd",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -4500,6 +4846,8 @@
         "niet overtuigend",
         "onjuist"
       ],
+      "piep": "...",
+      "tegenovergesteld": "pure wijsheid",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -4527,6 +4875,8 @@
     {
       "woord": "rot toch op",
       "alternatieven": [],
+      "piep": "🔇",
+      "tegenovergesteld": "blijf gezellig",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -4538,6 +4888,8 @@
     {
       "woord": "stik erin",
       "alternatieven": [],
+      "piep": "$#%!",
+      "tegenovergesteld": "blijf gezond",
       "plus": 5,
       "min": 0,
       "status": "actief",

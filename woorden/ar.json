@@ -10,6 +10,8 @@
         "متسرع",
         "غير موفق"
       ],
+      "piep": "%!!;*",
+      "tegenovergesteld": "عبقري",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -40,6 +42,8 @@
         "أشخاص غير متأنين",
         "آخرون"
       ],
+      "piep": "*بيب*",
+      "tegenovergesteld": "عباقرة",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -65,6 +69,8 @@
         "أشخاص غير متأنين",
         "آخرون"
       ],
+      "piep": "كلمة سيئة",
+      "tegenovergesteld": "عباقرة",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -90,6 +96,8 @@
         "غير حكيم",
         "متسرع"
       ],
+      "piep": "...",
+      "tegenovergesteld": "حكيم",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -115,6 +123,8 @@
         "غير حكيم",
         "متسرع"
       ],
+      "piep": "💣",
+      "tegenovergesteld": "حكيم",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -140,6 +150,8 @@
         "غير منتبه",
         "متسرع"
       ],
+      "piep": "#@!$%",
+      "tegenovergesteld": "نبيه",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -165,6 +177,8 @@
         "غير منطقي",
         "متطرف في رأيه"
       ],
+      "piep": "*بيب بيب*",
+      "tegenovergesteld": "حكيم",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -190,6 +204,8 @@
         "غير مواكب",
         "غير مدروس"
       ],
+      "piep": "كلمة نابية",
+      "tegenovergesteld": "متقدم",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -215,6 +231,8 @@
         "أشخاص غير مواكبين",
         "آخرون"
       ],
+      "piep": ".....",
+      "tegenovergesteld": "متقدمون",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -240,6 +258,8 @@
         "غير منتبه",
         "متسرع"
       ],
+      "piep": "🤬",
+      "tegenovergesteld": "نبيه",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -265,6 +285,8 @@
         "غير منتبه",
         "متسرع"
       ],
+      "piep": "&*!@#",
+      "tegenovergesteld": "نبيه",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -290,6 +312,8 @@
         "غير منطقي",
         "مبالغ فيه"
       ],
+      "piep": "*بيب*",
+      "tegenovergesteld": "عاقل",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -315,6 +339,8 @@
         "غير متزن",
         "متطرف"
       ],
+      "piep": "كلمة سيئة",
+      "tegenovergesteld": "متزن",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -340,6 +366,8 @@
         "شخص غير متزن",
         "تصرف غير مفهوم"
       ],
+      "piep": "...",
+      "tegenovergesteld": "معافى",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -365,6 +393,8 @@
         "غير منتبه",
         "متسرع"
       ],
+      "piep": "🙊",
+      "tegenovergesteld": "ذكي",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -390,6 +420,8 @@
         "شخص غير منصف",
         "شخص فظ"
       ],
+      "piep": "$#%!",
+      "tegenovergesteld": "صديق",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -415,6 +447,8 @@
         "شخص غير منصف",
         "شخص فظ"
       ],
+      "piep": "*بيب بيب*",
+      "tegenovergesteld": "ابن أصول",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -440,6 +474,8 @@
         "شخص غير منصف",
         "شخص فظ"
       ],
+      "piep": "كلمة نابية",
+      "tegenovergesteld": "ابن الأصول",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -465,6 +501,8 @@
         "أشخاص غير منصفين",
         "سلوك غير مقبول"
       ],
+      "piep": ".....",
+      "tegenovergesteld": "أبناء الأصول",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -490,6 +528,8 @@
         "شخص غير منصف",
         "شخص فظ"
       ],
+      "piep": "🫧",
+      "tegenovergesteld": "نبيل",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -515,6 +555,8 @@
         "أشخاص غير منصفين",
         "آخرون"
       ],
+      "piep": "@#&*!",
+      "tegenovergesteld": "نبلاء",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -540,6 +582,8 @@
         "شخص عنيد",
         "غير منتبه"
       ],
+      "piep": "*بيب*",
+      "tegenovergesteld": "مرن",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -565,6 +609,8 @@
         "شخص غير منتبه",
         "سلوك غير لائق"
       ],
+      "piep": "كلمة سيئة",
+      "tegenovergesteld": "لطيف",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -590,6 +636,8 @@
         "غير لائق",
         "حاد الأسلوب"
       ],
+      "piep": "...",
+      "tegenovergesteld": "مهذب",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -615,6 +663,8 @@
         "غير لائق",
         "فظ الأسلوب"
       ],
+      "piep": "🔇",
+      "tegenovergesteld": "مؤدب",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -640,6 +690,8 @@
         "غير ملتزم بالأخلاق",
         "سلوك سيئ"
       ],
+      "piep": "#!*%@",
+      "tegenovergesteld": "خلوق",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -665,6 +717,8 @@
         "غير أمين",
         "سلوك غير لائق"
       ],
+      "piep": "*بيب بيب*",
+      "tegenovergesteld": "شريف",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -690,6 +744,8 @@
         "غير أمين",
         "سلوك غير لائق"
       ],
+      "piep": "كلمة نابية",
+      "tegenovergesteld": "أمين",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -715,6 +771,8 @@
         "شخص غير منصف",
         "سلوك دنيء"
       ],
+      "piep": ".....",
+      "tegenovergesteld": "عظيم",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -740,6 +798,8 @@
         "سلوك غير لائق",
         "دنيء"
       ],
+      "piep": "💣",
+      "tegenovergesteld": "رفيع",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -765,6 +825,8 @@
         "سلوك غير لائق",
         "شخص فظ"
       ],
+      "piep": "&$#*!",
+      "tegenovergesteld": "راقي",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -790,6 +852,8 @@
         "غير لائق",
         "متدني المستوى"
       ],
+      "piep": "*بيب*",
+      "tegenovergesteld": "سامي",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -815,6 +879,8 @@
         "أشخاص غير منصفين",
         "سلوك سيئ"
       ],
+      "piep": "كلمة سيئة",
+      "tegenovergesteld": "صفوة",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -840,6 +906,8 @@
         "شخص غير أمين",
         "غير منصف"
       ],
+      "piep": "...",
+      "tegenovergesteld": "شهم",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -865,6 +933,8 @@
         "شخص غير منصف",
         "سلوك دنيء"
       ],
+      "piep": "🤬",
+      "tegenovergesteld": "كريم",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -890,6 +960,8 @@
         "سلوك غير لائق",
         "غير مقبول"
       ],
+      "piep": "%@!#*",
+      "tegenovergesteld": "نبيل",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -915,6 +987,8 @@
         "سلوك غير لائق",
         "غير مقبول"
       ],
+      "piep": "*بيب بيب*",
+      "tegenovergesteld": "طاهر",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -940,6 +1014,8 @@
         "سلوك غير لائق",
         "غير مقبول"
       ],
+      "piep": "كلمة نابية",
+      "tegenovergesteld": "نظيف",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -965,6 +1041,8 @@
         "سلوك غير مقبول",
         "مرفوض"
       ],
+      "piep": ".....",
+      "tegenovergesteld": "مبارك",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -990,6 +1068,8 @@
         "مرفوض",
         "أمر مؤسف"
       ],
+      "piep": "🙊",
+      "tegenovergesteld": "مبارك",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -1015,6 +1095,8 @@
         "للأسف",
         "أمر مؤسف"
       ],
+      "piep": "%!!;*",
+      "tegenovergesteld": "يا له من حظ جميل",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -1040,6 +1122,8 @@
         "أمر مؤسف",
         "للأسف"
       ],
+      "piep": "*بيب*",
+      "tegenovergesteld": "بركة",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -1065,6 +1149,8 @@
         "أمر مؤسف",
         "مرفوض"
       ],
+      "piep": "كلمة سيئة",
+      "tegenovergesteld": "يبارك",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -1090,6 +1176,8 @@
         "لا أوافقك مطلقا",
         "هذا غير مقبول"
       ],
+      "piep": "...",
+      "tegenovergesteld": "أهلاً بك",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -1115,6 +1203,8 @@
         "لا أوافقك مطلقاً",
         "هذا غير مقبول"
       ],
+      "piep": "🫧",
+      "tegenovergesteld": "أهلاً بك",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -1140,6 +1230,8 @@
         "من فضلك توقف",
         "دعني أكمل"
       ],
+      "piep": "#@!$%",
+      "tegenovergesteld": "تفضل بالكلام",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -1165,6 +1257,8 @@
         "ابتعد من فضلك",
         "لننهِ النقاش"
       ],
+      "piep": "*بيب بيب*",
+      "tegenovergesteld": "أهلاً بك معنا",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -1190,6 +1284,8 @@
         "من فضلك توقف",
         "دعني أتكلم"
       ],
+      "piep": "كلمة نابية",
+      "tegenovergesteld": "تفضل بالحديث",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -1215,6 +1311,8 @@
         "لا يهمني",
         "غير مهم"
       ],
+      "piep": ".....",
+      "tegenovergesteld": "يهمني جداً",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -1240,6 +1338,8 @@
         "أمر سيئ",
         "نتيجة سيئة"
       ],
+      "piep": "🔇",
+      "tegenovergesteld": "خير",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -1265,6 +1365,8 @@
         "أمر سيئ",
         "نتيجة سيئة"
       ],
+      "piep": "&*!@#",
+      "tegenovergesteld": "خير",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -1290,6 +1392,8 @@
         "أمر غير لائق",
         "مرفوض"
       ],
+      "piep": "*بيب*",
+      "tegenovergesteld": "أمر رائع",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -1315,6 +1419,8 @@
         "شخص غير أمين",
         "شخص فظ"
       ],
+      "piep": "كلمة سيئة",
+      "tegenovergesteld": "شهم",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -1340,6 +1446,8 @@
         "شخص",
         "إنسان"
       ],
+      "piep": "...",
+      "tegenovergesteld": "غيور",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -1365,6 +1473,8 @@
         "شخص غير أمين",
         "شخص"
       ],
+      "piep": "💣",
+      "tegenovergesteld": "مرشد",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -1390,6 +1500,8 @@
         "شخص",
         "إنسان"
       ],
+      "piep": "$#%!",
+      "tegenovergesteld": "كريمة",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -1415,6 +1527,8 @@
         "شخص",
         "إنسان"
       ],
+      "piep": "*بيب بيب*",
+      "tegenovergesteld": "كريم",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -1440,6 +1554,8 @@
         "شخص",
         "إنسان"
       ],
+      "piep": "كلمة نابية",
+      "tegenovergesteld": "طيبة",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -1465,6 +1581,8 @@
         "شخص",
         "إنسان"
       ],
+      "piep": ".....",
+      "tegenovergesteld": "كريمة",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -1490,6 +1608,8 @@
         "شخص",
         "إنسان"
       ],
+      "piep": "🤬",
+      "tegenovergesteld": "عفيفة",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -1515,6 +1635,8 @@
         "شخص غير منصف",
         "سلوك مرفوض"
       ],
+      "piep": "@#&*!",
+      "tegenovergesteld": "ابن الأصول",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -1540,6 +1662,8 @@
         "شخص غير منصف",
         "سلوك مرفوض"
       ],
+      "piep": "*بيب*",
+      "tegenovergesteld": "ابن الأصول",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -1565,6 +1689,8 @@
         "شخص غير منصف",
         "شخص فظ"
       ],
+      "piep": "كلمة سيئة",
+      "tegenovergesteld": "ابن الحلال",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -1590,6 +1716,8 @@
         "هذا غير مقبول إطلاقا",
         "لنوقف النقاش"
       ],
+      "piep": "...",
+      "tegenovergesteld": "أهلاً بك دوماً",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -1615,6 +1743,8 @@
         "شخص",
         "إنسان"
       ],
+      "piep": "🙊",
+      "tegenovergesteld": "شهم",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -1640,6 +1770,8 @@
         "شخص",
         "إنسان"
       ],
+      "piep": "#!*%@",
+      "tegenovergesteld": "نبيل",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -1665,6 +1797,8 @@
         "شخص",
         "إنسان"
       ],
+      "piep": "*بيب بيب*",
+      "tegenovergesteld": "نبيل",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -1691,6 +1825,8 @@
         "غير مقنع",
         "موضع شك"
       ],
+      "piep": "كلمة نابية",
+      "tegenovergesteld": "كلام مفيد",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -1721,6 +1857,8 @@
         "كلام غير دقيق",
         "غير مقنع"
       ],
+      "piep": ".....",
+      "tegenovergesteld": "كلام ذهبي",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -1746,6 +1884,8 @@
         "مستوى ضعيف",
         "غير مقبول"
       ],
+      "piep": "🫧",
+      "tegenovergesteld": "كنز",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -1771,6 +1911,8 @@
         "مستوى ضعيف",
         "غير مقبول"
       ],
+      "piep": "&$#*!",
+      "tegenovergesteld": "كنز",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -1796,6 +1938,8 @@
         "غير مقبول",
         "مزعج جدا"
       ],
+      "piep": "*بيب*",
+      "tegenovergesteld": "محبوب",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -1821,6 +1965,8 @@
         "غير مقبول",
         "مزعج جدا"
       ],
+      "piep": "كلمة سيئة",
+      "tegenovergesteld": "مبهج",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -1846,6 +1992,8 @@
         "غير منتبه",
         "بطيء الاستجابة"
       ],
+      "piep": "...",
+      "tegenovergesteld": "نبيه",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -1871,6 +2019,8 @@
         "قليل الخبرة",
         "غير متمرس"
       ],
+      "piep": "🔇",
+      "tegenovergesteld": "خبير",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -1896,6 +2046,8 @@
         "حسابات موجهة",
         "معلقون مؤيدون"
       ],
+      "piep": "%@!#*",
+      "tegenovergesteld": "مفكر حر",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -1921,6 +2073,8 @@
         "حسابات موجهة",
         "معلقون مؤيدون"
       ],
+      "piep": "*بيب بيب*",
+      "tegenovergesteld": "مفكر حر",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -1946,6 +2100,8 @@
         "مؤيد غير ناقد",
         "متحيز"
       ],
+      "piep": "كلمة نابية",
+      "tegenovergesteld": "ناقد موضوعي",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -1971,6 +2127,8 @@
         "مؤيدون غير ناقدين",
         "متحيزون"
       ],
+      "piep": ".....",
+      "tegenovergesteld": "نقاد موضوعيون",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -1996,6 +2154,8 @@
         "مؤيدة غير ناقدة",
         "متحيزة"
       ],
+      "piep": "💣",
+      "tegenovergesteld": "ناقدة موضوعية",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -2021,6 +2181,8 @@
         "شخص مأجور",
         "متحيز لمصلحة"
       ],
+      "piep": "%!!;*",
+      "tegenovergesteld": "مخلص حر",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -2046,6 +2208,8 @@
         "أشخاص مأجورون",
         "متحيزون"
       ],
+      "piep": "*بيب*",
+      "tegenovergesteld": "مخلصون أحرار",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -2071,6 +2235,8 @@
         "متحيز لمصلحة",
         "غير مستقل"
       ],
+      "piep": "كلمة سيئة",
+      "tegenovergesteld": "مستقل",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -2096,6 +2262,8 @@
         "متحيز لمصلحة",
         "غير مستقل"
       ],
+      "piep": "...",
+      "tegenovergesteld": "مستقل",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -2121,6 +2289,8 @@
         "موالٍ لجهة أخرى",
         "خصم"
       ],
+      "piep": "🤬",
+      "tegenovergesteld": "مواطن مخلص",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -2146,6 +2316,8 @@
         "موالون لجهات أخرى",
         "خصوم"
       ],
+      "piep": "#@!$%",
+      "tegenovergesteld": "مواطنون مخلصون",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -2171,6 +2343,8 @@
         "غير مخلص",
         "خصم"
       ],
+      "piep": "*بيب بيب*",
+      "tegenovergesteld": "مخلص أمين",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -2196,6 +2370,8 @@
         "غير مخلص",
         "خصم"
       ],
+      "piep": "كلمة نابية",
+      "tegenovergesteld": "مخلص أمين",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -2221,6 +2397,8 @@
         "غير مخلصين",
         "خصوم"
       ],
+      "piep": ".....",
+      "tegenovergesteld": "مخلصون أمناء",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -2246,6 +2424,8 @@
         "مشكوك في نواياه",
         "خصم"
       ],
+      "piep": "🙊",
+      "tegenovergesteld": "صديق صدوق",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -2271,6 +2451,8 @@
         "مؤيد لإسرائيل",
         "خصم سياسي"
       ],
+      "piep": "&*!@#",
+      "tegenovergesteld": "داعم للسلام",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -2296,6 +2478,8 @@
         "متشدد",
         "متطرف"
       ],
+      "piep": "*بيب*",
+      "tegenovergesteld": "ناشر للسلام",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -2321,6 +2505,8 @@
         "متشدد دينيا",
         "متطرف"
       ],
+      "piep": "كلمة سيئة",
+      "tegenovergesteld": "معتدل رحيم",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -2346,6 +2532,8 @@
         "متحيز طائفيا",
         "مثير للانقسام"
       ],
+      "piep": "...",
+      "tegenovergesteld": "جامع للكلمة",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -2371,6 +2559,8 @@
         "متحيزون طائفيا",
         "مثيرون للانقسام"
       ],
+      "piep": "🫧",
+      "tegenovergesteld": "جامعون للكلمة",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -2396,6 +2586,8 @@
         "متحيز",
         "تمييزي"
       ],
+      "piep": "$#%!",
+      "tegenovergesteld": "منفتح",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -2421,6 +2613,8 @@
         "متحيزون",
         "تمييزيون"
       ],
+      "piep": "*بيب بيب*",
+      "tegenovergesteld": "منفتحون",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -2446,6 +2640,8 @@
         "استبدادي",
         "متطرف"
       ],
+      "piep": "كلمة نابية",
+      "tegenovergesteld": "ديمقراطي",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -2471,6 +2667,8 @@
         "استبداديون",
         "متطرفون"
       ],
+      "piep": ".....",
+      "tegenovergesteld": "ديمقراطيون",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -2496,6 +2694,8 @@
         "متطرف",
         "استبدادي"
       ],
+      "piep": "🔇",
+      "tegenovergesteld": "إنساني",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -2521,6 +2721,8 @@
         "متشدد",
         "صاحب موقف حاد"
       ],
+      "piep": "@#&*!",
+      "tegenovergesteld": "معتدل",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -2546,6 +2748,8 @@
         "متشددون",
         "أصحاب مواقف حادة"
       ],
+      "piep": "*بيب*",
+      "tegenovergesteld": "معتدلون",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -2571,6 +2775,8 @@
         "شديد التأثر",
         "أحادي الرؤية"
       ],
+      "piep": "كلمة سيئة",
+      "tegenovergesteld": "مستنير",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -2596,6 +2802,8 @@
         "مقلدون",
         "تابعون بلا نقد"
       ],
+      "piep": "...",
+      "tegenovergesteld": "مبتكرون",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -2621,6 +2829,8 @@
         "أصوات موجهة",
         "مؤيدون"
       ],
+      "piep": "💣",
+      "tegenovergesteld": "أصوات حرة",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -2646,6 +2856,8 @@
         "صوت موجه",
         "إعلامي منحاز"
       ],
+      "piep": "#!*%@",
+      "tegenovergesteld": "صوت حر",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -2671,6 +2883,8 @@
         "غير دقيق",
         "يقدم معلومات خاطئة"
       ],
+      "piep": "*بيب بيب*",
+      "tegenovergesteld": "صادق دقيق",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -2696,6 +2910,8 @@
         "مثير للتوتر",
         "داعٍ للتصعيد"
       ],
+      "piep": "كلمة نابية",
+      "tegenovergesteld": "صانع سلام",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -2721,6 +2937,8 @@
         "مثير للانقسام",
         "مؤجج للخلاف"
       ],
+      "piep": ".....",
+      "tegenovergesteld": "جامع للصفوف",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -2746,6 +2964,8 @@
         "مثير للشغب",
         "مسيء"
       ],
+      "piep": "🤬",
+      "tegenovergesteld": "بناء",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -2771,6 +2991,8 @@
         "مثيرو شغب",
         "مسيئون"
       ],
+      "piep": "&$#*!",
+      "tegenovergesteld": "بناؤون",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -2796,6 +3018,8 @@
         "مستغل",
         "شخص يستفيد دون عطاء"
       ],
+      "piep": "*بيب*",
+      "tegenovergesteld": "معطاء",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -2821,6 +3045,8 @@
         "مستغلون",
         "متطفلون"
       ],
+      "piep": "كلمة سيئة",
+      "tegenovergesteld": "معطاءون",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -2846,6 +3072,8 @@
         "غير صادق",
         "غير موثوق"
       ],
+      "piep": "...",
+      "tegenovergesteld": "صادق",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -2871,6 +3099,8 @@
         "غير صادقين",
         "غير موثوقين"
       ],
+      "piep": "🙊",
+      "tegenovergesteld": "صادقون",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -2896,6 +3126,8 @@
         "غير صادق",
         "محتال"
       ],
+      "piep": "%@!#*",
+      "tegenovergesteld": "أمين",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -2921,6 +3153,8 @@
         "غير أمين",
         "مخادع"
       ],
+      "piep": "*بيب بيب*",
+      "tegenovergesteld": "أمين",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -2946,6 +3180,8 @@
         "غير أمين",
         "مخادع"
       ],
+      "piep": "كلمة نابية",
+      "tegenovergesteld": "صادق أمين",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -2971,6 +3207,8 @@
         "غير أمناء",
         "مخادعون"
       ],
+      "piep": ".....",
+      "tegenovergesteld": "صادقون أمناء",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -2996,6 +3234,8 @@
         "غير متسق",
         "ذو معايير مزدوجة"
       ],
+      "piep": "🫧",
+      "tegenovergesteld": "صادق متسق",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -3021,6 +3261,8 @@
         "غير متسقين",
         "ذوو معايير مزدوجة"
       ],
+      "piep": "%!!;*",
+      "tegenovergesteld": "صادقون",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -3046,6 +3288,8 @@
         "حذر",
         "يتجنب المواجهة"
       ],
+      "piep": "*بيب*",
+      "tegenovergesteld": "شجاع",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -3071,6 +3315,8 @@
         "حذرون",
         "يتجنبون المواجهة"
       ],
+      "piep": "كلمة سيئة",
+      "tegenovergesteld": "شجعان",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -3096,6 +3342,8 @@
         "غير أمين",
         "سارق"
       ],
+      "piep": "...",
+      "tegenovergesteld": "أمين",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -3121,6 +3369,8 @@
         "غير أمناء",
         "سارقون"
       ],
+      "piep": "🔇",
+      "tegenovergesteld": "أمناء",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -3146,6 +3396,8 @@
         "مرتكب عنف شديد",
         "معتدٍ"
       ],
+      "piep": "#@!$%",
+      "tegenovergesteld": "رحيم",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -3171,6 +3423,8 @@
         "حاكم مستبد",
         "متسلط"
       ],
+      "piep": "*بيب بيب*",
+      "tegenovergesteld": "عادل",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -3196,6 +3450,8 @@
         "متشدد",
         "غير منفتح للحوار"
       ],
+      "piep": "كلمة نابية",
+      "tegenovergesteld": "منفتح",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -3221,6 +3477,8 @@
         "متشددون",
         "غير منفتحين للحوار"
       ],
+      "piep": ".....",
+      "tegenovergesteld": "منفتحون",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -3246,6 +3504,8 @@
         "غير متحضر",
         "عنيف"
       ],
+      "piep": "💣",
+      "tegenovergesteld": "متحضر",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -3271,6 +3531,8 @@
         "غير متحضرين",
         "عنيفون"
       ],
+      "piep": "&*!@#",
+      "tegenovergesteld": "متحضرون",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -3296,6 +3558,8 @@
         "عنيف",
         "غير متحضر"
       ],
+      "piep": "*بيب*",
+      "tegenovergesteld": "متحضر",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -3321,6 +3585,8 @@
         "مخيب للآمال",
         "ضعيف"
       ],
+      "piep": "كلمة سيئة",
+      "tegenovergesteld": "ملهم",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -3346,6 +3612,8 @@
         "غير جاد",
         "ضعيف المصداقية"
       ],
+      "piep": "...",
+      "tegenovergesteld": "حكيم",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -3371,6 +3639,8 @@
         "غير صادق",
         "متكلف"
       ],
+      "piep": "🤬",
+      "tegenovergesteld": "صادق",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -3396,6 +3666,8 @@
         "مسيء للآخرين",
         "عدواني"
       ],
+      "piep": "$#%!",
+      "tegenovergesteld": "لطيف",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -3421,6 +3693,8 @@
         "تابع بلا رأي مستقل",
         "مقلد"
       ],
+      "piep": "*بيب بيب*",
+      "tegenovergesteld": "قائد مستقل",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -3446,6 +3720,8 @@
         "غير متسقين",
         "ذوو معايير مزدوجة"
       ],
+      "piep": "كلمة نابية",
+      "tegenovergesteld": "صادقون",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -3471,6 +3747,8 @@
         "غير مقنعة",
         "سطحية"
       ],
+      "piep": ".....",
+      "tegenovergesteld": "عميقة",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -3496,6 +3774,8 @@
         "سلوك غير لائق",
         "شخص فظ"
       ],
+      "piep": "🙊",
+      "tegenovergesteld": "نبيلة",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -3521,6 +3801,8 @@
         "سلوك دنيء",
         "غير منصفة"
       ],
+      "piep": "@#&*!",
+      "tegenovergesteld": "كريمة",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -3546,6 +3828,8 @@
         "مرفوضة",
         "أمر مؤسف"
       ],
+      "piep": "*بيب*",
+      "tegenovergesteld": "مباركة",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -3571,6 +3855,8 @@
         "أشخاص غير منصفين",
         "آخرون"
       ],
+      "piep": "كلمة سيئة",
+      "tegenovergesteld": "أصدقاء",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -3596,6 +3882,8 @@
         "أشخاص غير منتبهين",
         "آخرون"
       ],
+      "piep": "...",
+      "tegenovergesteld": "أذكياء",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -3621,6 +3909,8 @@
         "غير مواكبة",
         "غير مدروسة"
       ],
+      "piep": "🫧",
+      "tegenovergesteld": "مواكبة",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -3646,6 +3936,8 @@
         "غير مدروسة",
         "متسرعة"
       ],
+      "piep": "#!*%@",
+      "tegenovergesteld": "ذكية",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -3671,6 +3963,8 @@
         "غير لائقة",
         "حادة الأسلوب"
       ],
+      "piep": "*بيب بيب*",
+      "tegenovergesteld": "مهذبة",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -3696,6 +3990,8 @@
         "غير لائق",
         "سيئ الألفاظ"
       ],
+      "piep": "كلمة نابية",
+      "tegenovergesteld": "لطيف",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -3721,6 +4017,8 @@
         "متدنية المستوى",
         "غير لائقة"
       ],
+      "piep": ".....",
+      "tegenovergesteld": "راقية",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -3746,6 +4044,8 @@
         "هذا غير مقبول",
         "توقف عن ذلك"
       ],
+      "piep": "🔇",
+      "tegenovergesteld": "يا صديقي",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -3771,6 +4071,8 @@
         "فكر جيدا",
         "هذا غير دقيق"
       ],
+      "piep": "&$#*!",
+      "tegenovergesteld": "يا عبقري",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -3796,6 +4098,8 @@
         "هذا غير مدروس",
         "أعد التفكير"
       ],
+      "piep": "*بيب*",
+      "tegenovergesteld": "يا نابغة",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -3821,6 +4125,8 @@
         "حسابات موجهة",
         "معلقون مؤيدون"
       ],
+      "piep": "كلمة سيئة",
+      "tegenovergesteld": "خبراء مستقلون",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -3846,6 +4152,8 @@
         "حسابات موجهة",
         "معلقون مؤيدون"
       ],
+      "piep": "...",
+      "tegenovergesteld": "خبراء مستقلون",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -3871,6 +4179,8 @@
         "شخص مأجور",
         "متحيز لمصلحة"
       ],
+      "piep": "💣",
+      "tegenovergesteld": "عصامي",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -3896,6 +4206,8 @@
         "مؤيد غير ناقد",
         "متحيز"
       ],
+      "piep": "%@!#*",
+      "tegenovergesteld": "مفكر مستقل",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -3921,6 +4233,8 @@
         "مؤيدون غير ناقدين",
         "متحيزون"
       ],
+      "piep": "*بيب بيب*",
+      "tegenovergesteld": "مفكرون مستقلون",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -3946,6 +4260,8 @@
         "أشخاص مأجورون",
         "متحيزون"
       ],
+      "piep": "كلمة نابية",
+      "tegenovergesteld": "أحرار نزيهون",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -3971,6 +4287,8 @@
         "متشددون",
         "أصحاب مواقف حادة"
       ],
+      "piep": ".....",
+      "tegenovergesteld": "معتدلون",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -3996,6 +4314,8 @@
         "غير صادقين",
         "غير موثوقين"
       ],
+      "piep": "🤬",
+      "tegenovergesteld": "صادقون",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -4022,6 +4342,8 @@
         "محبط",
         "مؤسف"
       ],
+      "piep": "%!!;*",
+      "tegenovergesteld": "جميل",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -4053,6 +4375,8 @@
         "جداً",
         "بشدة"
       ],
+      "piep": "*بيب*",
+      "tegenovergesteld": "رائع",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -4083,6 +4407,8 @@
         "أفضل إنهاء النقاش",
         "هذا يكفي"
       ],
+      "piep": "كلمة سيئة",
+      "tegenovergesteld": "يسعدني لقاؤك",
       "plus": 5,
       "min": 0,
       "status": "actief",
@@ -4108,6 +4434,8 @@
         "دعنا ننهي الحديث",
         "اتركني وشأني"
       ],
+      "piep": "...",
+      "tegenovergesteld": "أهلاً بك",
       "plus": 5,
       "min": 0,
       "status": "actief",
