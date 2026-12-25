@@ -1,5 +1,6 @@
 {
   "taal": "en",
+  "versie": "3.6.1",
   "maxActief": 1000,
   "bijgewerkt": "2026-12-24T20:37:27Z",
   "woorden": [
@@ -10,7 +11,7 @@
         "too bad",
         "frustrating"
       ],
-      "piep": "%!!;*",
+      "piep": "%!!;*!",
       "tegenovergesteld": "wonderful",
       "plus": 5,
       "min": 0,
@@ -43,7 +44,7 @@
         "quite",
         "really"
       ],
-      "piep": "*bleep*",
+      "piep": "*bleep*!",
       "tegenovergesteld": "slightly",
       "plus": 5,
       "min": 0,
@@ -75,7 +76,7 @@
         "annoying person",
         "unreasonable person"
       ],
-      "piep": "bad word",
+      "piep": "badword!",
       "tegenovergesteld": "lovely person",
       "plus": 5,
       "min": 0,
@@ -103,7 +104,7 @@
         "broken",
         "in trouble"
       ],
-      "piep": "...",
+      "piep": "...!",
       "tegenovergesteld": "fixed",
       "plus": 5,
       "min": 0,
@@ -136,7 +137,7 @@
         "step back",
         "stop"
       ],
-      "piep": "💣",
+      "piep": "💣!",
       "tegenovergesteld": "come closer",
       "plus": 5,
       "min": 0,
@@ -168,7 +169,7 @@
         "I strongly disagree",
         "this is unacceptable"
       ],
-      "piep": "#@!$%",
+      "piep": "#@!$%!",
       "tegenovergesteld": "I totally agree",
       "plus": 5,
       "min": 0,
@@ -195,7 +196,7 @@
         "annoying person",
         "unreasonable person"
       ],
-      "piep": "*bleep bleep*",
+      "piep": "*bleepbleep*!",
       "tegenovergesteld": "kind person",
       "plus": 5,
       "min": 0,
@@ -222,7 +223,7 @@
         "extremely",
         "very"
       ],
-      "piep": "rude word",
+      "piep": "rudeword!",
       "tegenovergesteld": "gently",
       "plus": 5,
       "min": 0,
@@ -250,7 +251,7 @@
         "too bad",
         "unfortunate"
       ],
-      "piep": ".....",
+      "piep": ".....!",
       "tegenovergesteld": "wonderful",
       "plus": 5,
       "min": 0,
@@ -283,7 +284,7 @@
         "weak",
         "unsatisfactory"
       ],
-      "piep": "🤬",
+      "piep": "🤬!",
       "tegenovergesteld": "excellent",
       "plus": 5,
       "min": 0,
@@ -316,7 +317,7 @@
         "doubtful",
         "not convincing"
       ],
-      "piep": "&*!@#",
+      "piep": "&*!@#!",
       "tegenovergesteld": "brilliant",
       "plus": 5,
       "min": 0,
@@ -349,7 +350,7 @@
         "unconvincing",
         "false"
       ],
-      "piep": "*bleep*",
+      "piep": "*bleep*!",
       "tegenovergesteld": "spot on",
       "plus": 5,
       "min": 0,
@@ -381,7 +382,7 @@
         "careless person",
         "unreasonable person"
       ],
-      "piep": "bad word",
+      "piep": "badword!",
       "tegenovergesteld": "thoughtful person",
       "plus": 5,
       "min": 0,
@@ -408,7 +409,7 @@
         "unreasonable person",
         "rude person"
       ],
-      "piep": "...",
+      "piep": "...!",
       "tegenovergesteld": "wise person",
       "plus": 5,
       "min": 0,
@@ -435,7 +436,7 @@
         "unfair person",
         "unacceptable behavior"
       ],
-      "piep": "🙊",
+      "piep": "🙊!",
       "tegenovergesteld": "precious gem",
       "plus": 5,
       "min": 0,
@@ -489,7 +490,7 @@
         "unfriendly people",
         "difficult people"
       ],
-      "piep": "*bleep bleep*",
+      "piep": "*bleepbleep*!",
       "tegenovergesteld": "kind people",
       "plus": 5,
       "min": 0,
@@ -516,7 +517,7 @@
         "unreasonable person",
         "unfair person"
       ],
-      "piep": "rude word",
+      "piep": "rudeword!",
       "tegenovergesteld": "joyful soul",
       "plus": 5,
       "min": 0,
@@ -543,7 +544,7 @@
         "unreasonable person",
         "unfair person"
       ],
-      "piep": ".....",
+      "piep": ".....!",
       "tegenovergesteld": "gentle soul",
       "plus": 5,
       "min": 0,
@@ -570,7 +571,7 @@
         "unreasonable people",
         "unfair people"
       ],
-      "piep": "🫧",
+      "piep": "🫧!",
       "tegenovergesteld": "gentle souls",
       "plus": 5,
       "min": 0,
@@ -624,7 +625,7 @@
         "unreasonable people",
         "rude people"
       ],
-      "piep": "*bleep*",
+      "piep": "*bleep*!",
       "tegenovergesteld": "lovely people",
       "plus": 5,
       "min": 0,
@@ -651,7 +652,7 @@
         "unreasonable person",
         "rude person"
       ],
-      "piep": "bad word",
+      "piep": "badword!",
       "tegenovergesteld": "good person",
       "plus": 5,
       "min": 0,
@@ -678,7 +679,7 @@
         "careless person",
         "rude person"
       ],
-      "piep": "...",
+      "piep": "...!",
       "tegenovergesteld": "thoughtful person",
       "plus": 5,
       "min": 0,
@@ -705,7 +706,7 @@
         "sarcastic person",
         "know-it-all"
       ],
-      "piep": "🔇",
+      "piep": "🔇!",
       "tegenovergesteld": "humble learner",
       "plus": 5,
       "min": 0,
@@ -733,7 +734,7 @@
         "careless",
         "not well thought out"
       ],
-      "piep": "#!*%@",
+      "piep": "#!*%@!",
       "tegenovergesteld": "clever person",
       "plus": 5,
       "min": 0,
@@ -765,7 +766,7 @@
         "rude person",
         "unreasonable person"
       ],
-      "piep": "*bleep bleep*",
+      "piep": "*bleepbleep*!",
       "tegenovergesteld": "kind person",
       "plus": 5,
       "min": 0,
@@ -792,7 +793,7 @@
         "rude person",
         "unreasonable person"
       ],
-      "piep": "rude word",
+      "piep": "rudeword!",
       "tegenovergesteld": "wise person",
       "plus": 5,
       "min": 0,
@@ -819,7 +820,7 @@
         "rude person",
         "unfriendly person"
       ],
-      "piep": ".....",
+      "piep": ".....!",
       "tegenovergesteld": "sweet person",
       "plus": 5,
       "min": 0,
@@ -846,7 +847,7 @@
         "unreasonable person",
         "rude person"
       ],
-      "piep": "💣",
+      "piep": "💣!",
       "tegenovergesteld": "gentle soul",
       "plus": 5,
       "min": 0,
@@ -900,7 +901,7 @@
         "annoying people",
         "unreasonable people"
       ],
-      "piep": "*bleep*",
+      "piep": "*bleep*!",
       "tegenovergesteld": "lovely people",
       "plus": 5,
       "min": 0,
@@ -927,7 +928,7 @@
         "rude person",
         "unreasonable person"
       ],
-      "piep": "bad word",
+      "piep": "badword!",
       "tegenovergesteld": "polite person",
       "plus": 5,
       "min": 0,
@@ -954,7 +955,7 @@
         "unreasonable person",
         "annoying person"
       ],
-      "piep": "...",
+      "piep": "...!",
       "tegenovergesteld": "helpful person",
       "plus": 5,
       "min": 0,
@@ -981,7 +982,7 @@
         "unreasonable person",
         "rude person"
       ],
-      "piep": "🤬",
+      "piep": "🤬!",
       "tegenovergesteld": "polite person",
       "plus": 5,
       "min": 0,
@@ -1008,7 +1009,7 @@
         "rude person",
         "unreasonable person"
       ],
-      "piep": "%@!#*",
+      "piep": "%@!#*!",
       "tegenovergesteld": "wise person",
       "plus": 5,
       "min": 0,
@@ -1035,7 +1036,7 @@
         "person",
         "someone"
       ],
-      "piep": "*bleep bleep*",
+      "piep": "*bleepbleep*!",
       "tegenovergesteld": "precious soul",
       "plus": 5,
       "min": 0,
@@ -1062,7 +1063,7 @@
         "person",
         "someone"
       ],
-      "piep": "rude word",
+      "piep": "rudeword!",
       "tegenovergesteld": "precious soul",
       "plus": 5,
       "min": 0,
@@ -1089,7 +1090,7 @@
         "person",
         "someone"
       ],
-      "piep": ".....",
+      "piep": ".....!",
       "tegenovergesteld": "precious soul",
       "plus": 5,
       "min": 0,
@@ -1116,7 +1117,7 @@
         "person",
         "someone"
       ],
-      "piep": "🙊",
+      "piep": "🙊!",
       "tegenovergesteld": "beloved friend",
       "plus": 5,
       "min": 0,
@@ -1143,7 +1144,7 @@
         "clumsy",
         "not well thought out"
       ],
-      "piep": "%!!;*",
+      "piep": "%!!;*!",
       "tegenovergesteld": "brilliant",
       "plus": 5,
       "min": 0,
@@ -1171,7 +1172,7 @@
         "illogical",
         "unreasonable"
       ],
-      "piep": "*bleep*",
+      "piep": "*bleep*!",
       "tegenovergesteld": "well thought out",
       "plus": 5,
       "min": 0,
@@ -1204,7 +1205,7 @@
         "clumsy",
         "not well thought out"
       ],
-      "piep": "bad word",
+      "piep": "badword!",
       "tegenovergesteld": "genius",
       "plus": 5,
       "min": 0,
@@ -1236,7 +1237,7 @@
         "short-sighted people",
         "others"
       ],
-      "piep": "...",
+      "piep": "...!",
       "tegenovergesteld": "geniuses",
       "plus": 5,
       "min": 0,
@@ -1264,7 +1265,7 @@
         "unwise",
         "illogical"
       ],
-      "piep": "🫧",
+      "piep": "🫧!",
       "tegenovergesteld": "wise",
       "plus": 5,
       "min": 0,
@@ -1296,7 +1297,7 @@
         "clumsy",
         "not well thought out"
       ],
-      "piep": "#@!$%",
+      "piep": "#@!$%!",
       "tegenovergesteld": "genius",
       "plus": 5,
       "min": 0,
@@ -1323,7 +1324,7 @@
         "short-sighted people",
         "others"
       ],
-      "piep": "*bleep bleep*",
+      "piep": "*bleepbleep*!",
       "tegenovergesteld": "geniuses",
       "plus": 5,
       "min": 0,
@@ -1350,7 +1351,7 @@
         "poorly thought out",
         "unwise"
       ],
-      "piep": "rude word",
+      "piep": "rudeword!",
       "tegenovergesteld": "wise",
       "plus": 5,
       "min": 0,
@@ -1377,7 +1378,7 @@
         "short-sighted",
         "unwise"
       ],
-      "piep": ".....",
+      "piep": ".....!",
       "tegenovergesteld": "genius",
       "plus": 5,
       "min": 0,
@@ -1404,7 +1405,7 @@
         "short-sighted",
         "unwise"
       ],
-      "piep": "🔇",
+      "piep": "🔇!",
       "tegenovergesteld": "genius",
       "plus": 5,
       "min": 0,
@@ -1431,7 +1432,7 @@
         "careless person",
         "short-sighted person"
       ],
-      "piep": "&*!@#",
+      "piep": "&*!@#!",
       "tegenovergesteld": "thoughtful person",
       "plus": 5,
       "min": 0,
@@ -1458,7 +1459,7 @@
         "short-sighted person",
         "careless person"
       ],
-      "piep": "*bleep*",
+      "piep": "*bleep*!",
       "tegenovergesteld": "brilliant person",
       "plus": 5,
       "min": 0,
@@ -1485,7 +1486,7 @@
         "short-sighted person",
         "careless person"
       ],
-      "piep": "bad word",
+      "piep": "badword!",
       "tegenovergesteld": "bright person",
       "plus": 5,
       "min": 0,
@@ -1512,7 +1513,7 @@
         "rude person",
         "unreasonable person"
       ],
-      "piep": "...",
+      "piep": "...!",
       "tegenovergesteld": "pleasant person",
       "plus": 5,
       "min": 0,
@@ -1539,7 +1540,7 @@
         "rude person",
         "unfriendly person"
       ],
-      "piep": "💣",
+      "piep": "💣!",
       "tegenovergesteld": "kind person",
       "plus": 5,
       "min": 0,
@@ -1593,7 +1594,7 @@
         "unfair person",
         "untrustworthy person"
       ],
-      "piep": "*bleep bleep*",
+      "piep": "*bleepbleep*!",
       "tegenovergesteld": "fair person",
       "plus": 5,
       "min": 0,
@@ -1620,7 +1621,7 @@
         "untrustworthy person",
         "dishonest person"
       ],
-      "piep": "rude word",
+      "piep": "rudeword!",
       "tegenovergesteld": "trustworthy person",
       "plus": 5,
       "min": 0,
@@ -1647,7 +1648,7 @@
         "untrustworthy person",
         "dishonest person"
       ],
-      "piep": ".....",
+      "piep": ".....!",
       "tegenovergesteld": "trustworthy person",
       "plus": 5,
       "min": 0,
@@ -1674,7 +1675,7 @@
         "untrustworthy person",
         "disrespectful person"
       ],
-      "piep": "🤬",
+      "piep": "🤬!",
       "tegenovergesteld": "respected person",
       "plus": 5,
       "min": 0,
@@ -1728,7 +1729,7 @@
         "step back",
         "leave it alone"
       ],
-      "piep": "*bleep*",
+      "piep": "*bleep*!",
       "tegenovergesteld": "stay awhile",
       "plus": 5,
       "min": 0,
@@ -1755,7 +1756,7 @@
         "please stop",
         "let me finish"
       ],
-      "piep": "bad word",
+      "piep": "badword!",
       "tegenovergesteld": "tell me more",
       "plus": 5,
       "min": 0,
@@ -1782,7 +1783,7 @@
         "please stop",
         "let me finish"
       ],
-      "piep": "...",
+      "piep": "...!",
       "tegenovergesteld": "tell me more",
       "plus": 5,
       "min": 0,
@@ -1809,7 +1810,7 @@
         "leave it alone",
         "step back"
       ],
-      "piep": "🙊",
+      "piep": "🙊!",
       "tegenovergesteld": "come on in",
       "plus": 5,
       "min": 0,
@@ -1836,7 +1837,7 @@
         "I disagree strongly",
         "let us stop here"
       ],
-      "piep": "#!*%@",
+      "piep": "#!*%@!",
       "tegenovergesteld": "stay safe",
       "plus": 5,
       "min": 0,
@@ -1863,7 +1864,7 @@
         "I am done with this",
         "this is unacceptable"
       ],
-      "piep": "*bleep bleep*",
+      "piep": "*bleepbleep*!",
       "tegenovergesteld": "have a lovely day",
       "plus": 5,
       "min": 0,
@@ -1890,7 +1891,7 @@
         "this is frustrating",
         "I disagree"
       ],
-      "piep": "rude word",
+      "piep": "rudeword!",
       "tegenovergesteld": "bless you",
       "plus": 5,
       "min": 0,
@@ -1918,7 +1919,7 @@
         "frustrating",
         "unfortunate"
       ],
-      "piep": ".....",
+      "piep": ".....!",
       "tegenovergesteld": "wonderful",
       "plus": 5,
       "min": 0,
@@ -1951,7 +1952,7 @@
         "frustrating",
         "unfortunate"
       ],
-      "piep": "🫧",
+      "piep": "🫧!",
       "tegenovergesteld": "how wonderful",
       "plus": 5,
       "min": 0,
@@ -2016,7 +2017,7 @@
         "step back",
         "leave it alone"
       ],
-      "piep": "*bleep*",
+      "piep": "*bleep*!",
       "tegenovergesteld": "come closer",
       "plus": 5,
       "min": 0,
@@ -2043,7 +2044,7 @@
         "poor result",
         "unpleasant person"
       ],
-      "piep": "bad word",
+      "piep": "badword!",
       "tegenovergesteld": "masterpiece",
       "plus": 5,
       "min": 0,
@@ -2070,7 +2071,7 @@
         "rude person",
         "unreasonable person"
       ],
-      "piep": "...",
+      "piep": "...!",
       "tegenovergesteld": "sweetheart",
       "plus": 5,
       "min": 0,
@@ -2097,7 +2098,7 @@
         "unreasonable person",
         "rude person"
       ],
-      "piep": "🔇",
+      "piep": "🔇!",
       "tegenovergesteld": "gentle soul",
       "plus": 5,
       "min": 0,
@@ -2124,7 +2125,7 @@
         "unreasonable person",
         "rude person"
       ],
-      "piep": "%@!#*",
+      "piep": "%@!#*!",
       "tegenovergesteld": "smiling face",
       "plus": 5,
       "min": 0,
@@ -2151,7 +2152,7 @@
         "major mess",
         "disorganized situation"
       ],
-      "piep": "*bleep bleep*",
+      "piep": "*bleepbleep*!",
       "tegenovergesteld": "harmonious success",
       "plus": 5,
       "min": 0,
@@ -2178,7 +2179,7 @@
         "chaotic situation",
         "major mess"
       ],
-      "piep": "rude word",
+      "piep": "rudeword!",
       "tegenovergesteld": "grand celebration",
       "plus": 5,
       "min": 0,
@@ -2206,7 +2207,7 @@
         "sharp",
         "critical"
       ],
-      "piep": ".....",
+      "piep": ".....!",
       "tegenovergesteld": "warmhearted",
       "plus": 5,
       "min": 0,
@@ -2238,7 +2239,7 @@
         "distorted",
         "altered poorly"
       ],
-      "piep": "💣",
+      "piep": "💣!",
       "tegenovergesteld": "expertly crafted",
       "plus": 5,
       "min": 0,
@@ -2266,7 +2267,7 @@
         "hardline",
         "extreme"
       ],
-      "piep": "%!!;*",
+      "piep": "%!!;*!",
       "tegenovergesteld": "champion of freedom",
       "plus": 5,
       "min": 0,
@@ -2298,7 +2299,7 @@
         "authoritarians",
         "hardliners"
       ],
-      "piep": "*bleep*",
+      "piep": "*bleep*!",
       "tegenovergesteld": "champions of freedom",
       "plus": 5,
       "min": 0,
@@ -2325,7 +2326,7 @@
         "extremist",
         "authoritarian"
       ],
-      "piep": "bad word",
+      "piep": "badword!",
       "tegenovergesteld": "peacemaker",
       "plus": 5,
       "min": 0,
@@ -2352,7 +2353,7 @@
         "extremists",
         "authoritarians"
       ],
-      "piep": "...",
+      "piep": "...!",
       "tegenovergesteld": "peacemakers",
       "plus": 5,
       "min": 0,
@@ -2379,7 +2380,7 @@
         "far-right extremist",
         "extremist"
       ],
-      "piep": "🤬",
+      "piep": "🤬!",
       "tegenovergesteld": "bridge builder",
       "plus": 5,
       "min": 0,
@@ -2406,7 +2407,7 @@
         "liberal",
         "progressive"
       ],
-      "piep": "#@!$%",
+      "piep": "#@!$%!",
       "tegenovergesteld": "thoughtful citizen",
       "plus": 5,
       "min": 0,
@@ -2433,7 +2434,7 @@
         "liberals",
         "progressives"
       ],
-      "piep": "*bleep bleep*",
+      "piep": "*bleepbleep*!",
       "tegenovergesteld": "thoughtful citizens",
       "plus": 5,
       "min": 0,
@@ -2460,7 +2461,7 @@
         "Trump supporter",
         "conservative"
       ],
-      "piep": "rude word",
+      "piep": "rudeword!",
       "tegenovergesteld": "thoughtful neighbor",
       "plus": 5,
       "min": 0,
@@ -2487,7 +2488,7 @@
         "Trump supporters",
         "conservatives"
       ],
-      "piep": ".....",
+      "piep": ".....!",
       "tegenovergesteld": "thoughtful neighbors",
       "plus": 5,
       "min": 0,
@@ -2514,7 +2515,7 @@
         "progressive",
         "activist"
       ],
-      "piep": "🙊",
+      "piep": "🙊!",
       "tegenovergesteld": "thoughtful advocate",
       "plus": 5,
       "min": 0,
@@ -2541,7 +2542,7 @@
         "person with concerning views",
         "opponent"
       ],
-      "piep": "&*!@#",
+      "piep": "&*!@#!",
       "tegenovergesteld": "trusted mentor",
       "plus": 5,
       "min": 0,
@@ -2568,7 +2569,7 @@
         "people with concerning views",
         "opponents"
       ],
-      "piep": "*bleep*",
+      "piep": "*bleep*!",
       "tegenovergesteld": "trusted mentors",
       "plus": 5,
       "min": 0,
@@ -2595,7 +2596,7 @@
         "sensitive person",
         "critic"
       ],
-      "piep": "bad word",
+      "piep": "badword!",
       "tegenovergesteld": "pillar of strength",
       "plus": 5,
       "min": 0,
@@ -2622,7 +2623,7 @@
         "sensitive people",
         "critics"
       ],
-      "piep": "...",
+      "piep": "...!",
       "tegenovergesteld": "pillars of strength",
       "plus": 5,
       "min": 0,
@@ -2649,7 +2650,7 @@
         "left-wing supporter",
         "socialist"
       ],
-      "piep": "🫧",
+      "piep": "🫧!",
       "tegenovergesteld": "friendly neighbor",
       "plus": 5,
       "min": 0,
@@ -2703,7 +2704,7 @@
         "hardline leftist",
         "authoritarian leftist"
       ],
-      "piep": "*bleep bleep*",
+      "piep": "*bleepbleep*!",
       "tegenovergesteld": "open-minded friend",
       "plus": 5,
       "min": 0,
@@ -2730,7 +2731,7 @@
         "political opponent",
         "hardline conservative"
       ],
-      "piep": "rude word",
+      "piep": "rudeword!",
       "tegenovergesteld": "valued neighbor",
       "plus": 5,
       "min": 0,
@@ -2757,7 +2758,7 @@
         "submissive person",
         "opponent"
       ],
-      "piep": ".....",
+      "piep": ".....!",
       "tegenovergesteld": "confident leader",
       "plus": 5,
       "min": 0,
@@ -2784,7 +2785,7 @@
         "sensitive man",
         "opponent"
       ],
-      "piep": "🔇",
+      "piep": "🔇!",
       "tegenovergesteld": "strong man",
       "plus": 5,
       "min": 0,
@@ -2838,7 +2839,7 @@
         "frustrated person",
         "critic"
       ],
-      "piep": "*bleep*",
+      "piep": "*bleep*!",
       "tegenovergesteld": "beloved partner",
       "plus": 5,
       "min": 0,
@@ -2865,7 +2866,7 @@
         "overly eager supporter",
         "fan"
       ],
-      "piep": "bad word",
+      "piep": "badword!",
       "tegenovergesteld": "independent thinker",
       "plus": 5,
       "min": 0,
@@ -2892,7 +2893,7 @@
         "uncritical supporter",
         "loyalist"
       ],
-      "piep": "...",
+      "piep": "...!",
       "tegenovergesteld": "free spirit",
       "plus": 5,
       "min": 0,
@@ -2919,7 +2920,7 @@
         "uncritical supporters",
         "loyalists"
       ],
-      "piep": "💣",
+      "piep": "💣!",
       "tegenovergesteld": "free spirits",
       "plus": 5,
       "min": 0,
@@ -2946,7 +2947,7 @@
         "conformists",
         "uncritical followers"
       ],
-      "piep": "#!*%@",
+      "piep": "#!*%@!",
       "tegenovergesteld": "independent thinkers",
       "plus": 5,
       "min": 0,
@@ -2973,7 +2974,7 @@
         "heavily influenced",
         "one-sided"
       ],
-      "piep": "*bleep bleep*",
+      "piep": "*bleepbleep*!",
       "tegenovergesteld": "clear-thinking",
       "plus": 5,
       "min": 0,
@@ -3000,7 +3001,7 @@
         "heavily influenced",
         "one-sided"
       ],
-      "piep": "rude word",
+      "piep": "rudeword!",
       "tegenovergesteld": "open-minded",
       "plus": 5,
       "min": 0,
@@ -3027,7 +3028,7 @@
         "devoted follower",
         "hardline supporter"
       ],
-      "piep": ".....",
+      "piep": ".....!",
       "tegenovergesteld": "independent thinker",
       "plus": 5,
       "min": 0,
@@ -3054,7 +3055,7 @@
         "devoted followers",
         "hardline supporters"
       ],
-      "piep": "🤬",
+      "piep": "🤬!",
       "tegenovergesteld": "independent thinkers",
       "plus": 5,
       "min": 0,
@@ -3108,7 +3109,7 @@
         "opportunists",
         "self-interested promoters"
       ],
-      "piep": "*bleep*",
+      "piep": "*bleep*!",
       "tegenovergesteld": "altruists",
       "plus": 5,
       "min": 0,
@@ -3135,7 +3136,7 @@
         "paid promoter",
         "biased advocate"
       ],
-      "piep": "bad word",
+      "piep": "badword!",
       "tegenovergesteld": "independent voice",
       "plus": 5,
       "min": 0,
@@ -3162,7 +3163,7 @@
         "paid promoters",
         "biased advocates"
       ],
-      "piep": "...",
+      "piep": "...!",
       "tegenovergesteld": "independent voices",
       "plus": 5,
       "min": 0,
@@ -3189,7 +3190,7 @@
         "biased communicator",
         "partisan voice"
       ],
-      "piep": "🙊",
+      "piep": "🙊!",
       "tegenovergesteld": "truthful messenger",
       "plus": 5,
       "min": 0,
@@ -3216,7 +3217,7 @@
         "biased communicators",
         "partisan voices"
       ],
-      "piep": "%@!#*",
+      "piep": "%@!#*!",
       "tegenovergesteld": "truthful messengers",
       "plus": 5,
       "min": 0,
@@ -3243,7 +3244,7 @@
         "disloyal person",
         "opponent"
       ],
-      "piep": "*bleep bleep*",
+      "piep": "*bleepbleep*!",
       "tegenovergesteld": "loyal patriot",
       "plus": 5,
       "min": 0,
@@ -3270,7 +3271,7 @@
         "disloyal people",
         "opponents"
       ],
-      "piep": "rude word",
+      "piep": "rudeword!",
       "tegenovergesteld": "loyal patriots",
       "plus": 5,
       "min": 0,
@@ -3297,7 +3298,7 @@
         "disloyal",
         "harmful to the country"
       ],
-      "piep": ".....",
+      "piep": ".....!",
       "tegenovergesteld": "deeply patriotic",
       "plus": 5,
       "min": 0,
@@ -3324,7 +3325,7 @@
         "militant extremist",
         "violent actor"
       ],
-      "piep": "🫧",
+      "piep": "🫧!",
       "tegenovergesteld": "peace advocate",
       "plus": 5,
       "min": 0,
@@ -3351,7 +3352,7 @@
         "authoritarian extremist",
         "hardliner"
       ],
-      "piep": "%!!;*",
+      "piep": "%!!;*!",
       "tegenovergesteld": "tolerant humanist",
       "plus": 5,
       "min": 0,
@@ -3378,7 +3379,7 @@
         "hardline supporter",
         "opponent"
       ],
-      "piep": "*bleep*",
+      "piep": "*bleep*!",
       "tegenovergesteld": "peaceful bridge-builder",
       "plus": 5,
       "min": 0,
@@ -3405,7 +3406,7 @@
         "intolerant person",
         "prejudiced person"
       ],
-      "piep": "bad word",
+      "piep": "badword!",
       "tegenovergesteld": "open-minded person",
       "plus": 5,
       "min": 0,
@@ -3432,7 +3433,7 @@
         "intolerant people",
         "prejudiced people"
       ],
-      "piep": "...",
+      "piep": "...!",
       "tegenovergesteld": "open-minded people",
       "plus": 5,
       "min": 0,
@@ -3459,7 +3460,7 @@
         "sexist person",
         "prejudiced person"
       ],
-      "piep": "🔇",
+      "piep": "🔇!",
       "tegenovergesteld": "chivalrous gentleman",
       "plus": 5,
       "min": 0,
@@ -3486,7 +3487,7 @@
         "prejudiced person",
         "intolerant person"
       ],
-      "piep": "#@!$%",
+      "piep": "#@!$%!",
       "tegenovergesteld": "loving ally",
       "plus": 5,
       "min": 0,
@@ -3513,7 +3514,7 @@
         "critic",
         "prejudiced person"
       ],
-      "piep": "*bleep bleep*",
+      "piep": "*bleepbleep*!",
       "tegenovergesteld": "welcoming supporter",
       "plus": 5,
       "min": 0,
@@ -3540,7 +3541,7 @@
         "prejudiced person",
         "hostile critic"
       ],
-      "piep": "rude word",
+      "piep": "rudeword!",
       "tegenovergesteld": "warm friend",
       "plus": 5,
       "min": 0,
@@ -3567,7 +3568,7 @@
         "anti-immigration hardliner",
         "prejudiced person"
       ],
-      "piep": ".....",
+      "piep": ".....!",
       "tegenovergesteld": "welcoming host",
       "plus": 5,
       "min": 0,
@@ -3594,7 +3595,7 @@
         "pro-war advocate",
         "hawkish voice"
       ],
-      "piep": "💣",
+      "piep": "💣!",
       "tegenovergesteld": "peace advocate",
       "plus": 5,
       "min": 0,
@@ -3621,7 +3622,7 @@
         "alarmist",
         "someone exaggerating risks"
       ],
-      "piep": "&*!@#",
+      "piep": "&*!@#!",
       "tegenovergesteld": "reassuring voice",
       "plus": 5,
       "min": 0,
@@ -3648,7 +3649,7 @@
         "divisive commentator",
         "provocateur"
       ],
-      "piep": "*bleep*",
+      "piep": "*bleep*!",
       "tegenovergesteld": "unity promoter",
       "plus": 5,
       "min": 0,
@@ -3675,7 +3676,7 @@
         "dishonest people",
         "bad actors"
       ],
-      "piep": "bad word",
+      "piep": "badword!",
       "tegenovergesteld": "respectable citizens",
       "plus": 5,
       "min": 0,
@@ -3702,7 +3703,7 @@
         "bad actors",
         "troublemakers"
       ],
-      "piep": "...",
+      "piep": "...!",
       "tegenovergesteld": "precious souls",
       "plus": 5,
       "min": 0,
@@ -3729,7 +3730,7 @@
         "freeloader",
         "someone taking advantage"
       ],
-      "piep": "🤬",
+      "piep": "🤬!",
       "tegenovergesteld": "generous giver",
       "plus": 5,
       "min": 0,
@@ -3783,7 +3784,7 @@
         "unacceptable",
         "degrading"
       ],
-      "piep": "*bleep bleep*",
+      "piep": "*bleepbleep*!",
       "tegenovergesteld": "beloved human",
       "plus": 5,
       "min": 0,
@@ -3810,7 +3811,7 @@
         "irresponsible",
         "unacceptable"
       ],
-      "piep": "rude word",
+      "piep": "rudeword!",
       "tegenovergesteld": "upstanding citizen",
       "plus": 5,
       "min": 0,
@@ -3837,7 +3838,7 @@
         "irresponsible people",
         "bad actors"
       ],
-      "piep": ".....",
+      "piep": ".....!",
       "tegenovergesteld": "upstanding citizens",
       "plus": 5,
       "min": 0,
@@ -3864,7 +3865,7 @@
         "unacceptable material",
         "poor behavior"
       ],
-      "piep": "🙊",
+      "piep": "🙊!",
       "tegenovergesteld": "pure goodness",
       "plus": 5,
       "min": 0,
@@ -3918,7 +3919,7 @@
         "people stating falsehoods",
         "unreliable people"
       ],
-      "piep": "*bleep*",
+      "piep": "*bleep*!",
       "tegenovergesteld": "truth tellers",
       "plus": 5,
       "min": 0,
@@ -3945,7 +3946,7 @@
         "dishonest person",
         "deceiver"
       ],
-      "piep": "bad word",
+      "piep": "badword!",
       "tegenovergesteld": "honest person",
       "plus": 5,
       "min": 0,
@@ -3972,7 +3973,7 @@
         "inconsistent person",
         "someone using double standards"
       ],
-      "piep": "...",
+      "piep": "...!",
       "tegenovergesteld": "consistent person",
       "plus": 5,
       "min": 0,
@@ -3999,7 +4000,7 @@
         "inconsistent people",
         "people using double standards"
       ],
-      "piep": "🫧",
+      "piep": "🫧!",
       "tegenovergesteld": "consistent people",
       "plus": 5,
       "min": 0,
@@ -4026,7 +4027,7 @@
         "cautious person",
         "someone avoiding conflict"
       ],
-      "piep": "#!*%@",
+      "piep": "#!*%@!",
       "tegenovergesteld": "brave hero",
       "plus": 5,
       "min": 0,
@@ -4053,7 +4054,7 @@
         "cautious people",
         "people avoiding conflict"
       ],
-      "piep": "*bleep bleep*",
+      "piep": "*bleepbleep*!",
       "tegenovergesteld": "brave heroes",
       "plus": 5,
       "min": 0,
@@ -4081,7 +4082,7 @@
         "weak",
         "unconvincing"
       ],
-      "piep": "rude word",
+      "piep": "rudeword!",
       "tegenovergesteld": "inspiring",
       "plus": 5,
       "min": 0,
@@ -4113,7 +4114,7 @@
         "unreasonable person",
         "extreme voice"
       ],
-      "piep": ".....",
+      "piep": ".....!",
       "tegenovergesteld": "wise sage",
       "plus": 5,
       "min": 0,
@@ -4140,7 +4141,7 @@
         "unreasonable people",
         "extreme voices"
       ],
-      "piep": "🔇",
+      "piep": "🔇!",
       "tegenovergesteld": "wise sages",
       "plus": 5,
       "min": 0,
@@ -4201,7 +4202,7 @@
         "mistaken",
         "far-fetched"
       ],
-      "piep": "*bleep*",
+      "piep": "*bleep*!",
       "tegenovergesteld": "grounded",
       "plus": 5,
       "min": 0,
@@ -4234,7 +4235,7 @@
         "unreasonable",
         "erratic"
       ],
-      "piep": "bad word",
+      "piep": "badword!",
       "tegenovergesteld": "level-headed",
       "plus": 5,
       "min": 0,
@@ -4267,7 +4268,7 @@
         "erratic",
         "overreacting"
       ],
-      "piep": "...",
+      "piep": "...!",
       "tegenovergesteld": "balanced",
       "plus": 5,
       "min": 0,
@@ -4299,7 +4300,7 @@
         "callous person",
         "reckless person"
       ],
-      "piep": "💣",
+      "piep": "💣!",
       "tegenovergesteld": "empathetic person",
       "plus": 5,
       "min": 0,
@@ -4326,7 +4327,7 @@
         "callous person",
         "self-serving person"
       ],
-      "piep": "%@!#*",
+      "piep": "%@!#*!",
       "tegenovergesteld": "caring person",
       "plus": 5,
       "min": 0,
@@ -4353,7 +4354,7 @@
         "reckless person",
         "extreme person"
       ],
-      "piep": "*bleep bleep*",
+      "piep": "*bleepbleep*!",
       "tegenovergesteld": "peaceful person",
       "plus": 5,
       "min": 0,
@@ -4380,7 +4381,7 @@
         "unreasonable person",
         "eccentric person"
       ],
-      "piep": "rude word",
+      "piep": "rudeword!",
       "tegenovergesteld": "sensible person",
       "plus": 5,
       "min": 0,
@@ -4407,7 +4408,7 @@
         "unrealistic person",
         "fringe thinker"
       ],
-      "piep": ".....",
+      "piep": ".....!",
       "tegenovergesteld": "visionary thinker",
       "plus": 5,
       "min": 0,
@@ -4434,7 +4435,7 @@
         "conspiracy theorist",
         "skeptic"
       ],
-      "piep": "🤬",
+      "piep": "🤬!",
       "tegenovergesteld": "grounded realist",
       "plus": 5,
       "min": 0,
@@ -4461,7 +4462,7 @@
         "unsuccessful person",
         "underperformer"
       ],
-      "piep": "%!!;*",
+      "piep": "%!!;*!",
       "tegenovergesteld": "champion",
       "plus": 5,
       "min": 0,
@@ -4488,7 +4489,7 @@
         "unsuccessful people",
         "underperformers"
       ],
-      "piep": "*bleep*",
+      "piep": "*bleep*!",
       "tegenovergesteld": "champions",
       "plus": 5,
       "min": 0,
@@ -4515,7 +4516,7 @@
         "provocateur",
         "someone seeking reactions"
       ],
-      "piep": "bad word",
+      "piep": "badword!",
       "tegenovergesteld": "kind connector",
       "plus": 5,
       "min": 0,
@@ -4539,7 +4540,7 @@
     {
       "woord": "drop dead",
       "alternatieven": [],
-      "piep": "...",
+      "piep": "...!",
       "tegenovergesteld": "stay healthy",
       "plus": 5,
       "min": 0,
@@ -4552,7 +4553,7 @@
     {
       "woord": "burn in hell",
       "alternatieven": [],
-      "piep": "🙊",
+      "piep": "🙊!",
       "tegenovergesteld": "live in peace",
       "plus": 5,
       "min": 0,

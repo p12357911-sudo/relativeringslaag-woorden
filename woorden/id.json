@@ -1,5 +1,6 @@
 {
   "taal": "id",
+  "versie": "3.6.1",
   "maxActief": 1000,
   "bijgewerkt": "2026-12-24T20:37:27Z",
   "woorden": [
@@ -10,7 +11,7 @@
         "mengecewakan",
         "menyebalkan"
       ],
-      "piep": "%!!;*",
+      "piep": "%!!;*!",
       "tegenovergesteld": "manis",
       "plus": 5,
       "min": 0,
@@ -42,7 +43,7 @@
         "sungguh mengecewakan",
         "menyebalkan"
       ],
-      "piep": "*bip*",
+      "piep": "*bip*!",
       "tegenovergesteld": "keren",
       "plus": 5,
       "min": 0,
@@ -69,7 +70,7 @@
         "sangat kesal",
         "mengecewakan"
       ],
-      "piep": "kata kasar",
+      "piep": "katakasar!",
       "tegenovergesteld": "sahabat",
       "plus": 5,
       "min": 0,
@@ -96,7 +97,7 @@
         "orang ceroboh",
         "kurang sopan"
       ],
-      "piep": "...",
+      "piep": "...!",
       "tegenovergesteld": "teladan",
       "plus": 5,
       "min": 0,
@@ -123,7 +124,7 @@
         "orang tidak adil",
         "kurang sopan"
       ],
-      "piep": "💣",
+      "piep": "💣!",
       "tegenovergesteld": "dermawan",
       "plus": 5,
       "min": 0,
@@ -150,7 +151,7 @@
         "orang tidak jujur",
         "kurang pantas"
       ],
-      "piep": "#@!$%",
+      "piep": "#@!$%!",
       "tegenovergesteld": "jujur",
       "plus": 5,
       "min": 0,
@@ -177,7 +178,7 @@
         "mengecewakan",
         "tidak bertanggung jawab"
       ],
-      "piep": "*bip bip*",
+      "piep": "*bipbip*!",
       "tegenovergesteld": "andal",
       "plus": 5,
       "min": 0,
@@ -204,7 +205,7 @@
         "tidak adil",
         "keterlaluan"
       ],
-      "piep": "kata jelek",
+      "piep": "katajelek!",
       "tegenovergesteld": "adil",
       "plus": 5,
       "min": 0,
@@ -231,7 +232,7 @@
         "orang tidak jujur",
         "keterlaluan"
       ],
-      "piep": ".....",
+      "piep": ".....!",
       "tegenovergesteld": "mulia",
       "plus": 5,
       "min": 0,
@@ -258,7 +259,7 @@
         "sungguh menyebalkan",
         "mengecewakan"
       ],
-      "piep": "🤬",
+      "piep": "🤬!",
       "tegenovergesteld": "hebat",
       "plus": 5,
       "min": 0,
@@ -285,7 +286,7 @@
         "sungguh menyebalkan",
         "mengecewakan"
       ],
-      "piep": "&*!@#",
+      "piep": "&*!@#!",
       "tegenovergesteld": "keren",
       "plus": 5,
       "min": 0,
@@ -312,7 +313,7 @@
         "tidak pantas",
         "sangat mengganggu"
       ],
-      "piep": "*bip*",
+      "piep": "*bip*!",
       "tegenovergesteld": "pahlawan",
       "plus": 5,
       "min": 0,
@@ -339,7 +340,7 @@
         "tidak pantas",
         "kurang sopan"
       ],
-      "piep": "kata kasar",
+      "piep": "katakasar!",
       "tegenovergesteld": "bidadari",
       "plus": 5,
       "min": 0,
@@ -366,7 +367,7 @@
         "tidak pantas",
         "kurang sopan"
       ],
-      "piep": "...",
+      "piep": "...!",
       "tegenovergesteld": "rapi",
       "plus": 5,
       "min": 0,
@@ -393,7 +394,7 @@
         "tidak pantas",
         "keterlaluan"
       ],
-      "piep": "🙊",
+      "piep": "🙊!",
       "tegenovergesteld": "harmonis",
       "plus": 5,
       "min": 0,
@@ -447,7 +448,7 @@
         "tidak pantas",
         "keterlaluan"
       ],
-      "piep": "*bip bip*",
+      "piep": "*bipbip*!",
       "tegenovergesteld": "mesra",
       "plus": 5,
       "min": 0,
@@ -474,7 +475,7 @@
         "tidak pantas",
         "kurang sopan"
       ],
-      "piep": "kata jelek",
+      "piep": "katajelek!",
       "tegenovergesteld": "indah",
       "plus": 5,
       "min": 0,
@@ -501,7 +502,7 @@
         "tidak pantas",
         "sangat mengganggu"
       ],
-      "piep": ".....",
+      "piep": ".....!",
       "tegenovergesteld": "pesona",
       "plus": 5,
       "min": 0,
@@ -528,7 +529,7 @@
         "sangat tidak pantas",
         "keterlaluan"
       ],
-      "piep": "🫧",
+      "piep": "🫧!",
       "tegenovergesteld": "sempurna",
       "plus": 5,
       "min": 0,
@@ -582,7 +583,7 @@
         "orang",
         "seseorang"
       ],
-      "piep": "*bip*",
+      "piep": "*bip*!",
       "tegenovergesteld": "terhormat",
       "plus": 5,
       "min": 0,
@@ -609,7 +610,7 @@
         "orang",
         "seseorang"
       ],
-      "piep": "kata kasar",
+      "piep": "katakasar!",
       "tegenovergesteld": "anggun",
       "plus": 5,
       "min": 0,
@@ -636,7 +637,7 @@
         "orang",
         "seseorang"
       ],
-      "piep": "...",
+      "piep": "...!",
       "tegenovergesteld": "suci",
       "plus": 5,
       "min": 0,
@@ -663,7 +664,7 @@
         "orang",
         "seseorang"
       ],
-      "piep": "🔇",
+      "piep": "🔇!",
       "tegenovergesteld": "pribadi baik",
       "plus": 5,
       "min": 0,
@@ -690,7 +691,7 @@
         "orang",
         "seseorang"
       ],
-      "piep": "#!*%@",
+      "piep": "#!*%@!",
       "tegenovergesteld": "mandiri",
       "plus": 5,
       "min": 0,
@@ -717,7 +718,7 @@
         "orang",
         "seseorang"
       ],
-      "piep": "*bip bip*",
+      "piep": "*bipbip*!",
       "tegenovergesteld": "perkasa",
       "plus": 5,
       "min": 0,
@@ -744,7 +745,7 @@
         "orang",
         "seseorang"
       ],
-      "piep": "kata jelek",
+      "piep": "katajelek!",
       "tegenovergesteld": "jagoan",
       "plus": 5,
       "min": 0,
@@ -772,7 +773,7 @@
         "keliru",
         "kurang tepat"
       ],
-      "piep": ".....",
+      "piep": ".....!",
       "tegenovergesteld": "genius",
       "plus": 5,
       "min": 0,
@@ -804,7 +805,7 @@
         "kurang bijak",
         "kurang dipikirkan"
       ],
-      "piep": "💣",
+      "piep": "💣!",
       "tegenovergesteld": "bijaksana",
       "plus": 5,
       "min": 0,
@@ -858,7 +859,7 @@
         "kurang dipikirkan",
         "keliru"
       ],
-      "piep": "*bip*",
+      "piep": "*bip*!",
       "tegenovergesteld": "cendekiawan",
       "plus": 5,
       "min": 0,
@@ -885,7 +886,7 @@
         "kurang teliti",
         "keliru"
       ],
-      "piep": "kata kasar",
+      "piep": "katakasar!",
       "tegenovergesteld": "teliti",
       "plus": 5,
       "min": 0,
@@ -912,7 +913,7 @@
         "kurang dipikirkan",
         "keliru"
       ],
-      "piep": "...",
+      "piep": "...!",
       "tegenovergesteld": "pakar",
       "plus": 5,
       "min": 0,
@@ -939,7 +940,7 @@
         "tidak masuk akal",
         "berlebihan"
       ],
-      "piep": "🤬",
+      "piep": "🤬!",
       "tegenovergesteld": "rasional",
       "plus": 5,
       "min": 0,
@@ -966,7 +967,7 @@
         "tidak masuk akal",
         "berlebihan"
       ],
-      "piep": "%@!#*",
+      "piep": "%@!#*!",
       "tegenovergesteld": "sehat walafiat",
       "plus": 5,
       "min": 0,
@@ -993,7 +994,7 @@
         "orang tanpa empati",
         "berbahaya"
       ],
-      "piep": "*bip bip*",
+      "piep": "*bipbip*!",
       "tegenovergesteld": "dermawan",
       "plus": 5,
       "min": 0,
@@ -1020,7 +1021,7 @@
         "hasil buruk",
         "mengecewakan"
       ],
-      "piep": "kata jelek",
+      "piep": "katajelek!",
       "tegenovergesteld": "permata",
       "plus": 5,
       "min": 0,
@@ -1047,7 +1048,7 @@
         "hasil buruk",
         "kacau"
       ],
-      "piep": ".....",
+      "piep": ".....!",
       "tegenovergesteld": "berkah",
       "plus": 5,
       "min": 0,
@@ -1074,7 +1075,7 @@
         "sangat mengecewakan",
         "parah"
       ],
-      "piep": "🙊",
+      "piep": "🙊!",
       "tegenovergesteld": "berjaya",
       "plus": 5,
       "min": 0,
@@ -1101,7 +1102,7 @@
         "sangat mengecewakan",
         "parah"
       ],
-      "piep": "%!!;*",
+      "piep": "%!!;*!",
       "tegenovergesteld": "abadi",
       "plus": 5,
       "min": 0,
@@ -1128,7 +1129,7 @@
         "mengecewakan",
         "menyebalkan"
       ],
-      "piep": "*bip*",
+      "piep": "*bip*!",
       "tegenovergesteld": "mujizat",
       "plus": 5,
       "min": 0,
@@ -1155,7 +1156,7 @@
         "buruk sekali",
         "mengecewakan"
       ],
-      "piep": "kata kasar",
+      "piep": "katakasar!",
       "tegenovergesteld": "untung",
       "plus": 5,
       "min": 0,
@@ -1182,7 +1183,7 @@
         "tidak dapat diterima",
         "sangat buruk"
       ],
-      "piep": "...",
+      "piep": "...!",
       "tegenovergesteld": "diberkati",
       "plus": 5,
       "min": 0,
@@ -1209,7 +1210,7 @@
         "tidak dapat diterima",
         "sangat buruk"
       ],
-      "piep": "🫧",
+      "piep": "🫧!",
       "tegenovergesteld": "direstui",
       "plus": 5,
       "min": 0,
@@ -1236,7 +1237,7 @@
         "perilaku sangat buruk",
         "kejam"
       ],
-      "piep": "#@!$%",
+      "piep": "#@!$%!",
       "tegenovergesteld": "malaikat",
       "plus": 5,
       "min": 0,
@@ -1263,7 +1264,7 @@
         "perilaku sangat buruk",
         "mengganggu"
       ],
-      "piep": "*bip bip*",
+      "piep": "*bipbip*!",
       "tegenovergesteld": "pembimbing",
       "plus": 5,
       "min": 0,
@@ -1290,7 +1291,7 @@
         "penipu besar",
         "perilaku sangat buruk"
       ],
-      "piep": "kata jelek",
+      "piep": "katajelek!",
       "tegenovergesteld": "pembawa terang",
       "plus": 5,
       "min": 0,
@@ -1317,7 +1318,7 @@
         "sangat tidak beradab",
         "kejam"
       ],
-      "piep": ".....",
+      "piep": ".....!",
       "tegenovergesteld": "beradab",
       "plus": 5,
       "min": 0,
@@ -1344,7 +1345,7 @@
         "tidak bermoral",
         "tidak dapat diterima"
       ],
-      "piep": "🔇",
+      "piep": "🔇!",
       "tegenovergesteld": "bermoral",
       "plus": 5,
       "min": 0,
@@ -1371,7 +1372,7 @@
         "sangat buruk",
         "tidak jujur"
       ],
-      "piep": "&*!@#",
+      "piep": "&*!@#!",
       "tegenovergesteld": "harum",
       "plus": 5,
       "min": 0,
@@ -1398,7 +1399,7 @@
         "tidak sopan",
         "melampaui batas"
       ],
-      "piep": "*bip*",
+      "piep": "*bip*!",
       "tegenovergesteld": "santun",
       "plus": 5,
       "min": 0,
@@ -1425,7 +1426,7 @@
         "tidak punya rasa malu",
         "berlebihan"
       ],
-      "piep": "kata kasar",
+      "piep": "katakasar!",
       "tegenovergesteld": "rendah hati",
       "plus": 5,
       "min": 0,
@@ -1452,7 +1453,7 @@
         "tidak punya rasa malu",
         "berlebihan"
       ],
-      "piep": "...",
+      "piep": "...!",
       "tegenovergesteld": "tahu adat",
       "plus": 5,
       "min": 0,
@@ -1479,7 +1480,7 @@
         "tidak peduli kritik",
         "keras kepala"
       ],
-      "piep": "💣",
+      "piep": "💣!",
       "tegenovergesteld": "terbuka",
       "plus": 5,
       "min": 0,
@@ -1533,7 +1534,7 @@
         "terlalu banyak bicara",
         "kurang bukti"
       ],
-      "piep": "*bip bip*",
+      "piep": "*bipbip*!",
       "tegenovergesteld": "padat makna",
       "plus": 5,
       "min": 0,
@@ -1560,7 +1561,7 @@
         "tolong berhenti",
         "biarkan saya bicara"
       ],
-      "piep": "kata jelek",
+      "piep": "katajelek!",
       "tegenovergesteld": "silakan lanjut",
       "plus": 5,
       "min": 0,
@@ -1587,7 +1588,7 @@
         "tolong jaga ucapan",
         "berhenti bicara"
       ],
-      "piep": ".....",
+      "piep": ".....!",
       "tegenovergesteld": "terima kasih",
       "plus": 5,
       "min": 0,
@@ -1614,7 +1615,7 @@
         "tolong diam sebentar",
         "biarkan saya menjelaskan"
       ],
-      "piep": "🤬",
+      "piep": "🤬!",
       "tegenovergesteld": "silakan bicara",
       "plus": 5,
       "min": 0,
@@ -1668,7 +1669,7 @@
         "konsekuensi berat",
         "itu keterlaluan"
       ],
-      "piep": "*bip*",
+      "piep": "*bip*!",
       "tegenovergesteld": "panjang umur",
       "plus": 5,
       "min": 0,
@@ -1695,7 +1696,7 @@
         "itu keterlaluan",
         "saya tidak setuju"
       ],
-      "piep": "kata kasar",
+      "piep": "katakasar!",
       "tegenovergesteld": "sehat selalu",
       "plus": 5,
       "min": 0,
@@ -1722,7 +1723,7 @@
         "ini tidak dapat diterima",
         "mari berhenti di sini"
       ],
-      "piep": "...",
+      "piep": "...!",
       "tegenovergesteld": "mari bergabung",
       "plus": 5,
       "min": 0,
@@ -1749,7 +1750,7 @@
         "kurang sopan",
         "kurang berwawasan"
       ],
-      "piep": "🙊",
+      "piep": "🙊!",
       "tegenovergesteld": "berbudaya",
       "plus": 5,
       "min": 0,
@@ -1776,7 +1777,7 @@
         "sangat buruk",
         "tidak dapat diterima"
       ],
-      "piep": "#!*%@",
+      "piep": "#!*%@!",
       "tegenovergesteld": "penyayang",
       "plus": 5,
       "min": 0,
@@ -1803,7 +1804,7 @@
         "sangat keras",
         "berlebihan"
       ],
-      "piep": "*bip bip*",
+      "piep": "*bipbip*!",
       "tegenovergesteld": "lemah lembut",
       "plus": 5,
       "min": 0,
@@ -1830,7 +1831,7 @@
         "sangat kejam",
         "berlebihan"
       ],
-      "piep": "kata jelek",
+      "piep": "katajelek!",
       "tegenovergesteld": "penuh kasih",
       "plus": 5,
       "min": 0,
@@ -1857,7 +1858,7 @@
         "sangat tidak nyaman",
         "tidak dapat diterima"
       ],
-      "piep": ".....",
+      "piep": ".....!",
       "tegenovergesteld": "menyenangkan",
       "plus": 5,
       "min": 0,
@@ -1884,7 +1885,7 @@
         "sangat tidak pantas",
         "tidak dapat diterima"
       ],
-      "piep": "🫧",
+      "piep": "🫧!",
       "tegenovergesteld": "mempesona",
       "plus": 5,
       "min": 0,
@@ -1938,7 +1939,7 @@
         "orang yang berhati-hati",
         "menghindari konflik"
       ],
-      "piep": "*bip*",
+      "piep": "*bip*!",
       "tegenovergesteld": "pemberani",
       "plus": 5,
       "min": 0,
@@ -1965,7 +1966,7 @@
         "pendukung pemerintah",
         "pemilih pro-pemerintah"
       ],
-      "piep": "kata kasar",
+      "piep": "katakasar!",
       "tegenovergesteld": "sahabat bijak",
       "plus": 5,
       "min": 0,
@@ -1992,7 +1993,7 @@
         "pengkritik pemerintah",
         "oposisi"
       ],
-      "piep": "...",
+      "piep": "...!",
       "tegenovergesteld": "sahabat cerdas",
       "plus": 5,
       "min": 0,
@@ -2019,7 +2020,7 @@
         "kelompok konservatif",
         "oposisi"
       ],
-      "piep": "🔇",
+      "piep": "🔇!",
       "tegenovergesteld": "sahabat sejuk",
       "plus": 5,
       "min": 0,
@@ -2046,7 +2047,7 @@
         "pendengung media sosial",
         "pendukung aktif"
       ],
-      "piep": "%@!#*",
+      "piep": "%@!#*!",
       "tegenovergesteld": "pembawa damai",
       "plus": 5,
       "min": 0,
@@ -2073,7 +2074,7 @@
         "pendengung bayaran",
         "pendukung aktif"
       ],
-      "piep": "*bip bip*",
+      "piep": "*bipbip*!",
       "tegenovergesteld": "pembawa terang",
       "plus": 5,
       "min": 0,
@@ -2100,7 +2101,7 @@
         "pendukung tidak kritis",
         "pengambil muka"
       ],
-      "piep": "kata jelek",
+      "piep": "katajelek!",
       "tegenovergesteld": "pribadi mandiri",
       "plus": 5,
       "min": 0,
@@ -2127,7 +2128,7 @@
         "pendukung pemerintah",
         "pendukung tidak kritis"
       ],
-      "piep": ".....",
+      "piep": ".....!",
       "tegenovergesteld": "pribadi teladan",
       "plus": 5,
       "min": 0,
@@ -2154,7 +2155,7 @@
         "pendukung pihak lain",
         "sekutu"
       ],
-      "piep": "💣",
+      "piep": "💣!",
       "tegenovergesteld": "mitra sejati",
       "plus": 5,
       "min": 0,
@@ -2181,7 +2182,7 @@
         "pihak pro-asing",
         "lawan politik"
       ],
-      "piep": "%!!;*",
+      "piep": "%!!;*!",
       "tegenovergesteld": "sahabat setia",
       "plus": 5,
       "min": 0,
@@ -2208,7 +2209,7 @@
         "orang tidak setia",
         "lawan"
       ],
-      "piep": "*bip*",
+      "piep": "*bip*!",
       "tegenovergesteld": "pribadi setia",
       "plus": 5,
       "min": 0,
@@ -2235,7 +2236,7 @@
         "lawan politik",
         "orang dengan pandangan berbeda"
       ],
-      "piep": "kata kasar",
+      "piep": "katakasar!",
       "tegenovergesteld": "pahlawan bangsa",
       "plus": 5,
       "min": 0,
@@ -2262,7 +2263,7 @@
         "otoriter",
         "garis keras"
       ],
-      "piep": "...",
+      "piep": "...!",
       "tegenovergesteld": "demokrat",
       "plus": 5,
       "min": 0,
@@ -2289,7 +2290,7 @@
         "ekstremis",
         "otoriter"
       ],
-      "piep": "🤬",
+      "piep": "🤬!",
       "tegenovergesteld": "humanis",
       "plus": 5,
       "min": 0,
@@ -2316,7 +2317,7 @@
         "berbeda pandangan ideologis",
         "pengkritik"
       ],
-      "piep": "#@!$%",
+      "piep": "#@!$%!",
       "tegenovergesteld": "pancasila sejati",
       "plus": 5,
       "min": 0,
@@ -2343,7 +2344,7 @@
         "pemicu perpecahan",
         "provokator"
       ],
-      "piep": "*bip bip*",
+      "piep": "*bipbip*!",
       "tegenovergesteld": "pemersatu",
       "plus": 5,
       "min": 0,
@@ -2370,7 +2371,7 @@
         "pemicu ketegangan",
         "penghasut"
       ],
-      "piep": "kata jelek",
+      "piep": "katajelek!",
       "tegenovergesteld": "pembawa damai",
       "plus": 5,
       "min": 0,
@@ -2397,7 +2398,7 @@
         "pemicu ketegangan",
         "provokator"
       ],
-      "piep": ".....",
+      "piep": ".....!",
       "tegenovergesteld": "pembawa sejuk",
       "plus": 5,
       "min": 0,
@@ -2424,7 +2425,7 @@
         "penyebar informasi keliru",
         "sumber tidak akurat"
       ],
-      "piep": "🙊",
+      "piep": "🙊!",
       "tegenovergesteld": "sumber fakta",
       "plus": 5,
       "min": 0,
@@ -2451,7 +2452,7 @@
         "penyebar informasi keliru",
         "sumber tidak akurat"
       ],
-      "piep": "&*!@#",
+      "piep": "&*!@#!",
       "tegenovergesteld": "pembawa kebenaran",
       "plus": 5,
       "min": 0,
@@ -2478,7 +2479,7 @@
         "orang yang menuduh tanpa bukti",
         "tidak akurat"
       ],
-      "piep": "*bip*",
+      "piep": "*bip*!",
       "tegenovergesteld": "pembawa kebaikan",
       "plus": 5,
       "min": 0,
@@ -2505,7 +2506,7 @@
         "pengaruh kuat",
         "pandangan sepihak"
       ],
-      "piep": "kata kasar",
+      "piep": "katakasar!",
       "tegenovergesteld": "pencerahan",
       "plus": 5,
       "min": 0,
@@ -2532,7 +2533,7 @@
         "sangat terpengaruh",
         "berpandangan sepihak"
       ],
-      "piep": "...",
+      "piep": "...!",
       "tegenovergesteld": "berpikir jernih",
       "plus": 5,
       "min": 0,
@@ -2559,7 +2560,7 @@
         "pendukung garis keras",
         "sangat fanatis"
       ],
-      "piep": "🫧",
+      "piep": "🫧!",
       "tegenovergesteld": "berpikiran terbuka",
       "plus": 5,
       "min": 0,
@@ -2613,7 +2614,7 @@
         "tidak konsisten",
         "berstandar ganda"
       ],
-      "piep": "*bip bip*",
+      "piep": "*bipbip*!",
       "tegenovergesteld": "jujur",
       "plus": 5,
       "min": 0,
@@ -2640,7 +2641,7 @@
         "tidak konsisten",
         "berstandar ganda"
       ],
-      "piep": "kata jelek",
+      "piep": "katajelek!",
       "tegenovergesteld": "tulus",
       "plus": 5,
       "min": 0,
@@ -2667,7 +2668,7 @@
         "orang yang tidak jujur",
         "tidak dapat dipercaya"
       ],
-      "piep": ".....",
+      "piep": ".....!",
       "tegenovergesteld": "orang jujur",
       "plus": 5,
       "min": 0,
@@ -2694,7 +2695,7 @@
         "orang tidak jujur",
         "pengelabui"
       ],
-      "piep": "🔇",
+      "piep": "🔇!",
       "tegenovergesteld": "orang jujur",
       "plus": 5,
       "min": 0,
@@ -2748,7 +2749,7 @@
         "tidak akurat",
         "kurang meyakinkan"
       ],
-      "piep": "*bip*",
+      "piep": "*bip*!",
       "tegenovergesteld": "sangat bermakna",
       "plus": 5,
       "min": 0,
@@ -2775,7 +2776,7 @@
         "pelanggar aturan",
         "perilaku tidak pantas"
       ],
-      "piep": "kata kasar",
+      "piep": "katakasar!",
       "tegenovergesteld": "teladan masyarakat",
       "plus": 5,
       "min": 0,
@@ -2802,7 +2803,7 @@
         "orang yang memanfaatkan",
         "penumpang gratis"
       ],
-      "piep": "...",
+      "piep": "...!",
       "tegenovergesteld": "pemberi manfaat",
       "plus": 5,
       "min": 0,
@@ -2829,7 +2830,7 @@
         "orang yang menumpang",
         "tidak berkontribusi"
       ],
-      "piep": "💣",
+      "piep": "💣!",
       "tegenovergesteld": "kontributor setia",
       "plus": 5,
       "min": 0,
@@ -2856,7 +2857,7 @@
         "orang bertindak kasar",
         "pembuat onar"
       ],
-      "piep": "#!*%@",
+      "piep": "#!*%@!",
       "tegenovergesteld": "pribadi santun",
       "plus": 5,
       "min": 0,
@@ -2883,7 +2884,7 @@
         "pemerintah yang dikritik",
         "kebijakan keras"
       ],
-      "piep": "*bip bip*",
+      "piep": "*bipbip*!",
       "tegenovergesteld": "pemerintah bijak",
       "plus": 5,
       "min": 0,
@@ -2910,7 +2911,7 @@
         "tidak adil",
         "sewenang-wenang"
       ],
-      "piep": "kata jelek",
+      "piep": "katajelek!",
       "tegenovergesteld": "adil",
       "plus": 5,
       "min": 0,
@@ -2937,7 +2938,7 @@
         "tidak jujur",
         "penuh tipu daya"
       ],
-      "piep": ".....",
+      "piep": ".....!",
       "tegenovergesteld": "jujur",
       "plus": 5,
       "min": 0,
@@ -2964,7 +2965,7 @@
         "berpandangan sempit",
         "kurang terbuka"
       ],
-      "piep": "🤬",
+      "piep": "🤬!",
       "tegenovergesteld": "berpikir luas",
       "plus": 5,
       "min": 0,
@@ -3018,7 +3019,7 @@
         "diskriminatif",
         "berprasangka gender"
       ],
-      "piep": "*bip*",
+      "piep": "*bip*!",
       "tegenovergesteld": "adil gender",
       "plus": 5,
       "min": 0,
@@ -3045,7 +3046,7 @@
         "berprasangka terhadap perempuan",
         "diskriminatif"
       ],
-      "piep": "kata kasar",
+      "piep": "katakasar!",
       "tegenovergesteld": "penghargai perempuan",
       "plus": 5,
       "min": 0,
@@ -3072,7 +3073,7 @@
         "berprasangka",
         "kurang toleran"
       ],
-      "piep": "...",
+      "piep": "...!",
       "tegenovergesteld": "penuh toleransi",
       "plus": 5,
       "min": 0,
@@ -3099,7 +3100,7 @@
         "penyebar propaganda",
         "komentator sepihak"
       ],
-      "piep": "🙊",
+      "piep": "🙊!",
       "tegenovergesteld": "pembawa kebenaran",
       "plus": 5,
       "min": 0,
@@ -3126,7 +3127,7 @@
         "orang yang memanipulasi",
         "tidak tulus"
       ],
-      "piep": "%@!#*",
+      "piep": "%@!#*!",
       "tegenovergesteld": "pribadi tulus",
       "plus": 5,
       "min": 0,
@@ -3153,7 +3154,7 @@
         "pemicu konflik",
         "provokator"
       ],
-      "piep": "*bip bip*",
+      "piep": "*bipbip*!",
       "tegenovergesteld": "perekat bangsa",
       "plus": 5,
       "min": 0,
@@ -3180,7 +3181,7 @@
         "memicu konflik",
         "memecah belah"
       ],
-      "piep": "kata jelek",
+      "piep": "katajelek!",
       "tegenovergesteld": "merangkul bersama",
       "plus": 5,
       "min": 0,
@@ -3207,7 +3208,7 @@
         "pengkritik sinis",
         "komentator tajam"
       ],
-      "piep": ".....",
+      "piep": ".....!",
       "tegenovergesteld": "pemberi semangat",
       "plus": 5,
       "min": 0,
@@ -3234,7 +3235,7 @@
         "merasa paling benar",
         "kurang rendah hati"
       ],
-      "piep": "🫧",
+      "piep": "🫧!",
       "tegenovergesteld": "rendah hati",
       "plus": 5,
       "min": 0,
@@ -3261,7 +3262,7 @@
         "terlalu percaya diri",
         "merasa paling tahu"
       ],
-      "piep": "%!!;*",
+      "piep": "%!!;*!",
       "tegenovergesteld": "rendah hati",
       "plus": 5,
       "min": 0,
@@ -3288,7 +3289,7 @@
         "kurang tepat",
         "terlalu yakin tanpa bukti"
       ],
-      "piep": "*bip*",
+      "piep": "*bip*!",
       "tegenovergesteld": "rendah hati",
       "plus": 5,
       "min": 0,
@@ -3315,7 +3316,7 @@
         "pengkritik keras",
         "orang yang bersikap negatif"
       ],
-      "piep": "kata kasar",
+      "piep": "katakasar!",
       "tegenovergesteld": "pencinta",
       "plus": 5,
       "min": 0,
@@ -3342,7 +3343,7 @@
         "pengkritik keras",
         "pihak yang tidak setuju"
       ],
-      "piep": "...",
+      "piep": "...!",
       "tegenovergesteld": "pencinta",
       "plus": 5,
       "min": 0,
@@ -3369,7 +3370,7 @@
         "provokator",
         "pemancing emosi"
       ],
-      "piep": "🔇",
+      "piep": "🔇!",
       "tegenovergesteld": "pembawa damai",
       "plus": 5,
       "min": 0,
@@ -3396,7 +3397,7 @@
         "kurang cermat",
         "tidak dipikirkan matang"
       ],
-      "piep": "#@!$%",
+      "piep": "#@!$%!",
       "tegenovergesteld": "otak cemerlang",
       "plus": 5,
       "min": 0,
@@ -3423,7 +3424,7 @@
         "kurang dipikirkan",
         "tanpa argumen"
       ],
-      "piep": "*bip bip*",
+      "piep": "*bipbip*!",
       "tegenovergesteld": "otak brilian",
       "plus": 5,
       "min": 0,
@@ -3450,7 +3451,7 @@
         "melanggar etika",
         "tidak pantas"
       ],
-      "piep": "kata jelek",
+      "piep": "katajelek!",
       "tegenovergesteld": "bermoral tinggi",
       "plus": 5,
       "min": 0,
@@ -3477,7 +3478,7 @@
         "melanggar etika",
         "tidak pantas"
       ],
-      "piep": ".....",
+      "piep": ".....!",
       "tegenovergesteld": "bermoral tinggi",
       "plus": 5,
       "min": 0,
@@ -3504,7 +3505,7 @@
         "politisi yang menghindar",
         "kurang tegas"
       ],
-      "piep": "💣",
+      "piep": "💣!",
       "tegenovergesteld": "pahlawan politik",
       "plus": 5,
       "min": 0,
@@ -3531,7 +3532,7 @@
         "bawahan",
         "orang yang terlalu patuh"
       ],
-      "piep": "&*!@#",
+      "piep": "&*!@#!",
       "tegenovergesteld": "rekan terhormat",
       "plus": 5,
       "min": 0,
@@ -3558,7 +3559,7 @@
         "bawahan",
         "orang yang terlalu patuh"
       ],
-      "piep": "*bip*",
+      "piep": "*bip*!",
       "tegenovergesteld": "rekan terhormat",
       "plus": 5,
       "min": 0,
@@ -3585,7 +3586,7 @@
         "informasi menyesatkan",
         "kurang mendidik"
       ],
-      "piep": "kata kasar",
+      "piep": "katakasar!",
       "tegenovergesteld": "pencerahan",
       "plus": 5,
       "min": 0,
@@ -3612,7 +3613,7 @@
         "keliru",
         "menyimpang dari fakta"
       ],
-      "piep": "...",
+      "piep": "...!",
       "tegenovergesteld": "lurus",
       "plus": 5,
       "min": 0,
@@ -3639,7 +3640,7 @@
         "pemberi informasi keliru",
         "sumber tidak akurat"
       ],
-      "piep": "🤬",
+      "piep": "🤬!",
       "tegenovergesteld": "pemberi pencerahan",
       "plus": 5,
       "min": 0,
@@ -3693,7 +3694,7 @@
         "ini tidak adil",
         "mari bicara tenang"
       ],
-      "piep": "*bip bip*",
+      "piep": "*bipbip*!",
       "tegenovergesteld": "sahabat baik",
       "plus": 5,
       "min": 0,
@@ -3720,7 +3721,7 @@
         "saya sangat kesal",
         "mari bicara tenang"
       ],
-      "piep": "kata jelek",
+      "piep": "katajelek!",
       "tegenovergesteld": "teman setia",
       "plus": 5,
       "min": 0,
@@ -3747,7 +3748,7 @@
         "sangat keliru",
         "kurang dipikirkan"
       ],
-      "piep": ".....",
+      "piep": ".....!",
       "tegenovergesteld": "jenius banget",
       "plus": 5,
       "min": 0,
@@ -3774,7 +3775,7 @@
         "sangat keliru",
         "kurang bijak"
       ],
-      "piep": "🙊",
+      "piep": "🙊!",
       "tegenovergesteld": "bijaksana banget",
       "plus": 5,
       "min": 0,
@@ -3828,7 +3829,7 @@
         "omong kosong",
         "tidak meyakinkan"
       ],
-      "piep": "*bip*",
+      "piep": "*bip*!",
       "tegenovergesteld": "mutiara jernih",
       "plus": 5,
       "min": 0,
@@ -3855,7 +3856,7 @@
         "tindakan ini mengecewakan",
         "tidak bertanggung jawab"
       ],
-      "piep": "kata kasar",
+      "piep": "katakasar!",
       "tegenovergesteld": "sahabat baik",
       "plus": 5,
       "min": 0,
@@ -3882,7 +3883,7 @@
         "tindakan ini tidak jujur",
         "tidak pantas"
       ],
-      "piep": "...",
+      "piep": "...!",
       "tegenovergesteld": "rekan jujur",
       "plus": 5,
       "min": 0,
@@ -3909,7 +3910,7 @@
         "ini keterlaluan",
         "tidak adil"
       ],
-      "piep": "🫧",
+      "piep": "🫧!",
       "tegenovergesteld": "sahabat budiman",
       "plus": 5,
       "min": 0,
@@ -3936,7 +3937,7 @@
         "terlalu banyak bicara",
         "kurang bukti"
       ],
-      "piep": "#!*%@",
+      "piep": "#!*%@!",
       "tegenovergesteld": "pendengar setia",
       "plus": 5,
       "min": 0,
@@ -3963,7 +3964,7 @@
         "ucapan sangat kasar",
         "tidak pantas"
       ],
-      "piep": "*bip bip*",
+      "piep": "*bipbip*!",
       "tegenovergesteld": "mulut mutiara",
       "plus": 5,
       "min": 0,
@@ -3990,7 +3991,7 @@
         "kurang dipikirkan",
         "pandangan sempit"
       ],
-      "piep": "kata jelek",
+      "piep": "katajelek!",
       "tegenovergesteld": "otak cemerlang",
       "plus": 5,
       "min": 0,
@@ -4017,7 +4018,7 @@
         "tidak masuk akal",
         "berlebihan"
       ],
-      "piep": ".....",
+      "piep": ".....!",
       "tegenovergesteld": "otak lurus",
       "plus": 5,
       "min": 0,
@@ -4044,7 +4045,7 @@
         "tidak konsisten",
         "berstandar ganda"
       ],
-      "piep": "🔇",
+      "piep": "🔇!",
       "tegenovergesteld": "jujur terbuka",
       "plus": 5,
       "min": 0,
@@ -4098,7 +4099,7 @@
         "pendukung tidak kritis",
         "pengambil muka"
       ],
-      "piep": "*bip*",
+      "piep": "*bip*!",
       "tegenovergesteld": "penasihat kritis",
       "plus": 5,
       "min": 0,
@@ -4125,7 +4126,7 @@
         "pendengung bayaran",
         "komentator sepihak"
       ],
-      "piep": "kata kasar",
+      "piep": "katakasar!",
       "tegenovergesteld": "pengamat independen",
       "plus": 5,
       "min": 0,
@@ -4152,7 +4153,7 @@
         "jaringan akun pendukung",
         "pendengung"
       ],
-      "piep": "...",
+      "piep": "...!",
       "tegenovergesteld": "komunitas mandiri",
       "plus": 5,
       "min": 0,
@@ -4179,7 +4180,7 @@
         "orang yang mudah terpancing",
         "reaktif"
       ],
-      "piep": "💣",
+      "piep": "💣!",
       "tegenovergesteld": "pribadi tenang",
       "plus": 5,
       "min": 0,
@@ -4206,7 +4207,7 @@
         "mudah terpancing emosi",
         "reaktif"
       ],
-      "piep": "%@!#*",
+      "piep": "%@!#*!",
       "tegenovergesteld": "pribadi tenang",
       "plus": 5,
       "min": 0,
@@ -4233,7 +4234,7 @@
         "kelompok konservatif",
         "oposisi"
       ],
-      "piep": "*bip bip*",
+      "piep": "*bipbip*!",
       "tegenovergesteld": "pembaharu bijak",
       "plus": 5,
       "min": 0,
@@ -4260,7 +4261,7 @@
         "pendukung pemerintah",
         "pemilih pro-pemerintah"
       ],
-      "piep": "kata jelek",
+      "piep": "katajelek!",
       "tegenovergesteld": "pengawas mandiri",
       "plus": 5,
       "min": 0,
@@ -4287,7 +4288,7 @@
         "lawan politik",
         "pihak berbeda pandangan"
       ],
-      "piep": ".....",
+      "piep": ".....!",
       "tegenovergesteld": "sahabat sejati",
       "plus": 5,
       "min": 0,
@@ -4314,7 +4315,7 @@
         "pihak pro-Barat",
         "lawan politik"
       ],
-      "piep": "🤬",
+      "piep": "🤬!",
       "tegenovergesteld": "sahabat mandiri",
       "plus": 5,
       "min": 0,
@@ -4341,7 +4342,7 @@
         "pihak pro-asing",
         "lawan politik"
       ],
-      "piep": "%!!;*",
+      "piep": "%!!;*!",
       "tegenovergesteld": "sahabat mandiri",
       "plus": 5,
       "min": 0,
@@ -4369,7 +4370,7 @@
         "mengecewakan",
         "parah"
       ],
-      "piep": "*bip*",
+      "piep": "*bip*!",
       "tegenovergesteld": "menyenangkan",
       "plus": 5,
       "min": 0,
@@ -4402,7 +4403,7 @@
         "benar-benar",
         "keterlaluan"
       ],
-      "piep": "kata kasar",
+      "piep": "katakasar!",
       "tegenovergesteld": "sangat indah",
       "plus": 5,
       "min": 0,
@@ -4434,7 +4435,7 @@
         "saya tidak setuju",
         "cukup sampai di sini"
       ],
-      "piep": "...",
+      "piep": "...!",
       "tegenovergesteld": "mari kita berteman",
       "plus": 5,
       "min": 0,
@@ -4461,7 +4462,7 @@
         "sudahlah",
         "lebih baik kita akhiri"
       ],
-      "piep": "🙊",
+      "piep": "🙊!",
       "tegenovergesteld": "silakan mampir",
       "plus": 5,
       "min": 0,
@@ -4488,7 +4489,7 @@
         "orang yang tidak sopan",
         "orang yang menyebalkan"
       ],
-      "piep": "#@!$%",
+      "piep": "#@!$%!",
       "tegenovergesteld": "orang budiman",
       "plus": 5,
       "min": 0,
@@ -4516,7 +4517,7 @@
         "tidak meyakinkan",
         "keliru"
       ],
-      "piep": "*bip bip*",
+      "piep": "*bipbip*!",
       "tegenovergesteld": "fakta nyata",
       "plus": 5,
       "min": 0,

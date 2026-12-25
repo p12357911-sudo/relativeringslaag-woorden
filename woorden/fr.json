@@ -1,5 +1,6 @@
 {
   "taal": "fr",
+  "versie": "3.6.1",
   "maxActief": 1000,
   "bijgewerkt": "2026-12-24T20:37:27Z",
   "woorden": [
@@ -10,7 +11,7 @@
         "ennuyeux",
         "regrettable"
       ],
-      "piep": "%!!;*",
+      "piep": "%!!;*!",
       "tegenovergesteld": "trésor",
       "plus": 5,
       "min": 0,
@@ -43,7 +44,7 @@
         "décevant",
         "raté"
       ],
-      "piep": "*bip*",
+      "piep": "*bip*!",
       "tegenovergesteld": "de haute qualité",
       "plus": 5,
       "min": 0,
@@ -75,7 +76,7 @@
         "personne pénible",
         "individu importun"
       ],
-      "piep": "gros mot",
+      "piep": "grosmot!",
       "tegenovergesteld": "rayon de soleil",
       "plus": 5,
       "min": 0,
@@ -103,7 +104,7 @@
         "dommage",
         "ennuyeux"
       ],
-      "piep": "...",
+      "piep": "...!",
       "tegenovergesteld": "magnifique",
       "plus": 5,
       "min": 0,
@@ -135,7 +136,7 @@
         "personne",
         "quelqu'un"
       ],
-      "piep": "💣",
+      "piep": "💣!",
       "tegenovergesteld": "ange",
       "plus": 5,
       "min": 0,
@@ -162,7 +163,7 @@
         "personne injuste",
         "individu peu aimable"
       ],
-      "piep": "#@!$%",
+      "piep": "#@!$%!",
       "tegenovergesteld": "enfant prodige",
       "plus": 5,
       "min": 0,
@@ -189,7 +190,7 @@
         "personne injuste",
         "individu peu aimable"
       ],
-      "piep": "*bip bip*",
+      "piep": "*bipbip*!",
       "tegenovergesteld": "enfant prodige",
       "plus": 5,
       "min": 0,
@@ -216,7 +217,7 @@
         "personne peu aimable",
         "individu injuste"
       ],
-      "piep": "vilain mot",
+      "piep": "vilainmot!",
       "tegenovergesteld": "gentilhomme",
       "plus": 5,
       "min": 0,
@@ -243,7 +244,7 @@
         "personnes peu aimables",
         "individus injustes"
       ],
-      "piep": ".....",
+      "piep": ".....!",
       "tegenovergesteld": "gentilshommes",
       "plus": 5,
       "min": 0,
@@ -270,7 +271,7 @@
         "personne peu aimable",
         "individu injuste"
       ],
-      "piep": "🤬",
+      "piep": "🤬!",
       "tegenovergesteld": "noble dame",
       "plus": 5,
       "min": 0,
@@ -298,7 +299,7 @@
         "erreur",
         "propos discutable"
       ],
-      "piep": "&*!@#",
+      "piep": "&*!@#!",
       "tegenovergesteld": "génie",
       "plus": 5,
       "min": 0,
@@ -330,7 +331,7 @@
         "inexactitudes",
         "propos discutables"
       ],
-      "piep": "*bip*",
+      "piep": "*bip*!",
       "tegenovergesteld": "génies",
       "plus": 5,
       "min": 0,
@@ -357,7 +358,7 @@
         "personne désagréable",
         "individu injuste"
       ],
-      "piep": "gros mot",
+      "piep": "grosmot!",
       "tegenovergesteld": "perle rare",
       "plus": 5,
       "min": 0,
@@ -384,7 +385,7 @@
         "personne malhonnête",
         "individu injuste"
       ],
-      "piep": "...",
+      "piep": "...!",
       "tegenovergesteld": "homme d'honneur",
       "plus": 5,
       "min": 0,
@@ -411,7 +412,7 @@
         "mauvaise chose",
         "comportement inacceptable"
       ],
-      "piep": "🙊",
+      "piep": "🙊!",
       "tegenovergesteld": "merveille",
       "plus": 5,
       "min": 0,
@@ -465,7 +466,7 @@
         "personne injuste",
         "individu peu aimable"
       ],
-      "piep": "*bip bip*",
+      "piep": "*bipbip*!",
       "tegenovergesteld": "trésor",
       "plus": 5,
       "min": 0,
@@ -492,7 +493,7 @@
         "personnes injustes",
         "individus peu aimables"
       ],
-      "piep": "vilain mot",
+      "piep": "vilainmot!",
       "tegenovergesteld": "trésors",
       "plus": 5,
       "min": 0,
@@ -519,7 +520,7 @@
         "personne injuste",
         "individu malhonnête"
       ],
-      "piep": ".....",
+      "piep": ".....!",
       "tegenovergesteld": "enfant béni",
       "plus": 5,
       "min": 0,
@@ -546,7 +547,7 @@
         "personne injuste",
         "individu malhonnête"
       ],
-      "piep": "🫧",
+      "piep": "🫧!",
       "tegenovergesteld": "enfant béni",
       "plus": 5,
       "min": 0,
@@ -600,7 +601,7 @@
         "personne désagréable",
         "individu peu aimable"
       ],
-      "piep": "*bip*",
+      "piep": "*bip*!",
       "tegenovergesteld": "princesse",
       "plus": 5,
       "min": 0,
@@ -627,7 +628,7 @@
         "personne désagréable",
         "individu peu aimable"
       ],
-      "piep": "gros mot",
+      "piep": "grosmot!",
       "tegenovergesteld": "fleur délicate",
       "plus": 5,
       "min": 0,
@@ -654,7 +655,7 @@
         "personne désagréable",
         "individu peu aimable"
       ],
-      "piep": "...",
+      "piep": "...!",
       "tegenovergesteld": "charmante personne",
       "plus": 5,
       "min": 0,
@@ -681,7 +682,7 @@
         "personne",
         "quelqu'un"
       ],
-      "piep": "🔇",
+      "piep": "🔇!",
       "tegenovergesteld": "étoile",
       "plus": 5,
       "min": 0,
@@ -709,7 +710,7 @@
         "confusion",
         "pagaille"
       ],
-      "piep": "#!*%@",
+      "piep": "#!*%@!",
       "tegenovergesteld": "harmonie",
       "plus": 5,
       "min": 0,
@@ -741,7 +742,7 @@
         "peu réfléchi",
         "maladroit"
       ],
-      "piep": "*bip bip*",
+      "piep": "*bipbip*!",
       "tegenovergesteld": "brillant",
       "plus": 5,
       "min": 0,
@@ -768,7 +769,7 @@
         "personnes peu réfléchies",
         "autres"
       ],
-      "piep": "vilain mot",
+      "piep": "vilainmot!",
       "tegenovergesteld": "brillants",
       "plus": 5,
       "min": 0,
@@ -795,7 +796,7 @@
         "peu réfléchi",
         "maladroit"
       ],
-      "piep": ".....",
+      "piep": ".....!",
       "tegenovergesteld": "érudit",
       "plus": 5,
       "min": 0,
@@ -822,7 +823,7 @@
         "peu réfléchi",
         "maladroit"
       ],
-      "piep": "💣",
+      "piep": "💣!",
       "tegenovergesteld": "érudit",
       "plus": 5,
       "min": 0,
@@ -877,7 +878,7 @@
         "maladroit",
         "irréfléchi"
       ],
-      "piep": "*bip*",
+      "piep": "*bip*!",
       "tegenovergesteld": "sage",
       "plus": 5,
       "min": 0,
@@ -910,7 +911,7 @@
         "maladroit",
         "irréfléchi"
       ],
-      "piep": "gros mot",
+      "piep": "grosmot!",
       "tegenovergesteld": "sage",
       "plus": 5,
       "min": 0,
@@ -943,7 +944,7 @@
         "illogique",
         "maladroit"
       ],
-      "piep": "...",
+      "piep": "...!",
       "tegenovergesteld": "visionnaire",
       "plus": 5,
       "min": 0,
@@ -976,7 +977,7 @@
         "illogique",
         "maladroit"
       ],
-      "piep": "🤬",
+      "piep": "🤬!",
       "tegenovergesteld": "visionnaire",
       "plus": 5,
       "min": 0,
@@ -1008,7 +1009,7 @@
         "peu réfléchi",
         "maladroit"
       ],
-      "piep": "%@!#*",
+      "piep": "%@!#*!",
       "tegenovergesteld": "génie",
       "plus": 5,
       "min": 0,
@@ -1035,7 +1036,7 @@
         "personnes peu réfléchies",
         "autres"
       ],
-      "piep": "*bip bip*",
+      "piep": "*bipbip*!",
       "tegenovergesteld": "génies",
       "plus": 5,
       "min": 0,
@@ -1062,7 +1063,7 @@
         "peu réfléchi",
         "maladroit"
       ],
-      "piep": "vilain mot",
+      "piep": "vilainmot!",
       "tegenovergesteld": "surdoué",
       "plus": 5,
       "min": 0,
@@ -1089,7 +1090,7 @@
         "peu réfléchi",
         "dépassé"
       ],
-      "piep": ".....",
+      "piep": ".....!",
       "tegenovergesteld": "pionnier",
       "plus": 5,
       "min": 0,
@@ -1117,7 +1118,7 @@
         "extrême",
         "incompréhensible"
       ],
-      "piep": "🙊",
+      "piep": "🙊!",
       "tegenovergesteld": "équilibré",
       "plus": 5,
       "min": 0,
@@ -1149,7 +1150,7 @@
         "irraisonnable",
         "extrême"
       ],
-      "piep": "%!!;*",
+      "piep": "%!!;*!",
       "tegenovergesteld": "équilibre",
       "plus": 5,
       "min": 0,
@@ -1177,7 +1178,7 @@
         "excessif",
         "incompréhensible"
       ],
-      "piep": "*bip*",
+      "piep": "*bip*!",
       "tegenovergesteld": "sage",
       "plus": 5,
       "min": 0,
@@ -1209,7 +1210,7 @@
         "irraisonnable",
         "excessif"
       ],
-      "piep": "gros mot",
+      "piep": "grosmot!",
       "tegenovergesteld": "clairvoyant",
       "plus": 5,
       "min": 0,
@@ -1237,7 +1238,7 @@
         "incompréhensible",
         "irraisonnable"
       ],
-      "piep": "...",
+      "piep": "...!",
       "tegenovergesteld": "apaisé",
       "plus": 5,
       "min": 0,
@@ -1269,7 +1270,7 @@
         "personne malhonnête",
         "individu injuste"
       ],
-      "piep": "🫧",
+      "piep": "🫧!",
       "tegenovergesteld": "bienfaiteur",
       "plus": 5,
       "min": 0,
@@ -1296,7 +1297,7 @@
         "personne malhonnête",
         "individu injuste"
       ],
-      "piep": "#@!$%",
+      "piep": "#@!$%!",
       "tegenovergesteld": "bienfaiteur",
       "plus": 5,
       "min": 0,
@@ -1323,7 +1324,7 @@
         "personne malhonnête",
         "individu injuste"
       ],
-      "piep": "*bip bip*",
+      "piep": "*bipbip*!",
       "tegenovergesteld": "cœur d'or",
       "plus": 5,
       "min": 0,
@@ -1350,7 +1351,7 @@
         "personne malhonnête",
         "comportement inacceptable"
       ],
-      "piep": "vilain mot",
+      "piep": "vilainmot!",
       "tegenovergesteld": "modèle",
       "plus": 5,
       "min": 0,
@@ -1377,7 +1378,7 @@
         "personnes malhonnêtes",
         "individus injustes"
       ],
-      "piep": ".....",
+      "piep": ".....!",
       "tegenovergesteld": "modèles",
       "plus": 5,
       "min": 0,
@@ -1404,7 +1405,7 @@
         "personne malhonnête",
         "système corrompu"
       ],
-      "piep": "🔇",
+      "piep": "🔇!",
       "tegenovergesteld": "source de bien",
       "plus": 5,
       "min": 0,
@@ -1431,7 +1432,7 @@
         "personne égoïste",
         "individu profiteur"
       ],
-      "piep": "&*!@#",
+      "piep": "&*!@#!",
       "tegenovergesteld": "généreux",
       "plus": 5,
       "min": 0,
@@ -1458,7 +1459,7 @@
         "personne injuste",
         "individu malhonnête"
       ],
-      "piep": "*bip*",
+      "piep": "*bip*!",
       "tegenovergesteld": "bienfaiteur",
       "plus": 5,
       "min": 0,
@@ -1485,7 +1486,7 @@
         "personne peu aimable",
         "individu injuste"
       ],
-      "piep": "gros mot",
+      "piep": "grosmot!",
       "tegenovergesteld": "compagnon charmant",
       "plus": 5,
       "min": 0,
@@ -1512,7 +1513,7 @@
         "personne peu aimable",
         "individu injuste"
       ],
-      "piep": "...",
+      "piep": "...!",
       "tegenovergesteld": "compagnon charmant",
       "plus": 5,
       "min": 0,
@@ -1539,7 +1540,7 @@
         "personne peu sérieuse",
         "individu négligent"
       ],
-      "piep": "💣",
+      "piep": "💣!",
       "tegenovergesteld": "travailleur modèle",
       "plus": 5,
       "min": 0,
@@ -1593,7 +1594,7 @@
         "personne peu sérieuse",
         "individu peu crédible"
       ],
-      "piep": "*bip bip*",
+      "piep": "*bipbip*!",
       "tegenovergesteld": "personne inspirante",
       "plus": 5,
       "min": 0,
@@ -1620,7 +1621,7 @@
         "personne peu sérieuse",
         "individu peu crédible"
       ],
-      "piep": "vilain mot",
+      "piep": "vilainmot!",
       "tegenovergesteld": "personne inspirante",
       "plus": 5,
       "min": 0,
@@ -1647,7 +1648,7 @@
         "flatteur",
         "personne trop complaisante"
       ],
-      "piep": ".....",
+      "piep": ".....!",
       "tegenovergesteld": "esprit libre",
       "plus": 5,
       "min": 0,
@@ -1674,7 +1675,7 @@
         "flatteur",
         "personne trop complaisante"
       ],
-      "piep": "🤬",
+      "piep": "🤬!",
       "tegenovergesteld": "esprit libre",
       "plus": 5,
       "min": 0,
@@ -1728,7 +1729,7 @@
         "personne",
         "quelqu'un"
       ],
-      "piep": "*bip*",
+      "piep": "*bip*!",
       "tegenovergesteld": "mon soleil",
       "plus": 5,
       "min": 0,
@@ -1755,7 +1756,7 @@
         "personne prudente",
         "quelqu'un"
       ],
-      "piep": "gros mot",
+      "piep": "grosmot!",
       "tegenovergesteld": "courageux",
       "plus": 5,
       "min": 0,
@@ -1782,7 +1783,7 @@
         "personne",
         "quelqu'un"
       ],
-      "piep": "...",
+      "piep": "...!",
       "tegenovergesteld": "ma merveille",
       "plus": 5,
       "min": 0,
@@ -1809,7 +1810,7 @@
         "personne",
         "quelqu'un"
       ],
-      "piep": "🙊",
+      "piep": "🙊!",
       "tegenovergesteld": "notre ami",
       "plus": 5,
       "min": 0,
@@ -1836,7 +1837,7 @@
         "personne",
         "quelqu'un"
       ],
-      "piep": "#!*%@",
+      "piep": "#!*%@!",
       "tegenovergesteld": "notre frère",
       "plus": 5,
       "min": 0,
@@ -1863,7 +1864,7 @@
         "merci d'arrêter",
         "laisse-moi parler"
       ],
-      "piep": "*bip bip*",
+      "piep": "*bipbip*!",
       "tegenovergesteld": "raconte-moi",
       "plus": 5,
       "min": 0,
@@ -1890,7 +1891,7 @@
         "merci d'arrêter",
         "laisse-moi parler"
       ],
-      "piep": "vilain mot",
+      "piep": "vilainmot!",
       "tegenovergesteld": "raconte-moi",
       "plus": 5,
       "min": 0,
@@ -1917,7 +1918,7 @@
         "je ne suis pas d'accord",
         "arrêtons-nous là"
       ],
-      "piep": ".....",
+      "piep": ".....!",
       "tegenovergesteld": "reste avec nous",
       "plus": 5,
       "min": 0,
@@ -1944,7 +1945,7 @@
         "c'est inacceptable",
         "je ne suis pas d'accord"
       ],
-      "piep": "🫧",
+      "piep": "🫧!",
       "tegenovergesteld": "tout va bien",
       "plus": 5,
       "min": 0,
@@ -1998,7 +1999,7 @@
         "va-t'en",
         "arrêtons cette discussion"
       ],
-      "piep": "*bip*",
+      "piep": "*bip*!",
       "tegenovergesteld": "reste ici",
       "plus": 5,
       "min": 0,
@@ -2025,7 +2026,7 @@
         "éloigne-toi",
         "arrêtons là"
       ],
-      "piep": "gros mot",
+      "piep": "grosmot!",
       "tegenovergesteld": "approche-toi",
       "plus": 5,
       "min": 0,
@@ -2052,7 +2053,7 @@
         "c'est inacceptable",
         "j'arrête ici"
       ],
-      "piep": "...",
+      "piep": "...!",
       "tegenovergesteld": "reste en bonne santé",
       "plus": 5,
       "min": 0,
@@ -2079,7 +2080,7 @@
         "personne peu respectueuse",
         "individu injuste"
       ],
-      "piep": "🔇",
+      "piep": "🔇!",
       "tegenovergesteld": "trésor",
       "plus": 5,
       "min": 0,
@@ -2106,7 +2107,7 @@
         "personne injuste",
         "individu désagréable"
       ],
-      "piep": "%@!#*",
+      "piep": "%@!#*!",
       "tegenovergesteld": "douceur",
       "plus": 5,
       "min": 0,
@@ -2133,7 +2134,7 @@
         "manque de respect",
         "attitude peu sérieuse"
       ],
-      "piep": "*bip bip*",
+      "piep": "*bipbip*!",
       "tegenovergesteld": "grand sérieux",
       "plus": 5,
       "min": 0,
@@ -2160,7 +2161,7 @@
         "ennuyer",
         "déranger"
       ],
-      "piep": "vilain mot",
+      "piep": "vilainmot!",
       "tegenovergesteld": "enchanter",
       "plus": 5,
       "min": 0,
@@ -2187,7 +2188,7 @@
         "personne autoritaire",
         "opposant radical"
       ],
-      "piep": ".....",
+      "piep": ".....!",
       "tegenovergesteld": "ouvert",
       "plus": 5,
       "min": 0,
@@ -2214,7 +2215,7 @@
         "personnes autoritaires",
         "opposants radicaux"
       ],
-      "piep": "💣",
+      "piep": "💣!",
       "tegenovergesteld": "ouverts",
       "plus": 5,
       "min": 0,
@@ -2241,7 +2242,7 @@
         "mouvance d'extrême droite",
         "réseaux radicaux"
       ],
-      "piep": "%!!;*",
+      "piep": "%!!;*!",
       "tegenovergesteld": "cercle de paix",
       "plus": 5,
       "min": 0,
@@ -2268,7 +2269,7 @@
         "autoritaire",
         "extrême"
       ],
-      "piep": "*bip*",
+      "piep": "*bip*!",
       "tegenovergesteld": "accueillant",
       "plus": 5,
       "min": 0,
@@ -2295,7 +2296,7 @@
         "autoritaires",
         "extrémistes"
       ],
-      "piep": "gros mot",
+      "piep": "grosmot!",
       "tegenovergesteld": "accueillants",
       "plus": 5,
       "min": 0,
@@ -2322,7 +2323,7 @@
         "extrémiste",
         "autoritaire"
       ],
-      "piep": "...",
+      "piep": "...!",
       "tegenovergesteld": "bienveillant",
       "plus": 5,
       "min": 0,
@@ -2349,7 +2350,7 @@
         "extrémistes",
         "autoritaires"
       ],
-      "piep": "🤬",
+      "piep": "🤬!",
       "tegenovergesteld": "bienveillants",
       "plus": 5,
       "min": 0,
@@ -2376,7 +2377,7 @@
         "extrémiste de droite",
         "extrémiste"
       ],
-      "piep": "#@!$%",
+      "piep": "#@!$%!",
       "tegenovergesteld": "ouvert d'esprit",
       "plus": 5,
       "min": 0,
@@ -2403,7 +2404,7 @@
         "personne de gauche",
         "militant de gauche"
       ],
-      "piep": "*bip bip*",
+      "piep": "*bipbip*!",
       "tegenovergesteld": "ami du peuple",
       "plus": 5,
       "min": 0,
@@ -2430,7 +2431,7 @@
         "personnes de gauche",
         "militants de gauche"
       ],
-      "piep": "vilain mot",
+      "piep": "vilainmot!",
       "tegenovergesteld": "amis du peuple",
       "plus": 5,
       "min": 0,
@@ -2457,7 +2458,7 @@
         "personne de droite",
         "conservateur"
       ],
-      "piep": ".....",
+      "piep": ".....!",
       "tegenovergesteld": "citoyen solidaire",
       "plus": 5,
       "min": 0,
@@ -2484,7 +2485,7 @@
         "personnes de droite",
         "conservateurs"
       ],
-      "piep": "🙊",
+      "piep": "🙊!",
       "tegenovergesteld": "citoyens solidaires",
       "plus": 5,
       "min": 0,
@@ -2511,7 +2512,7 @@
         "militant de gauche",
         "progressiste"
       ],
-      "piep": "&*!@#",
+      "piep": "&*!@#!",
       "tegenovergesteld": "artisan d'unité",
       "plus": 5,
       "min": 0,
@@ -2538,7 +2539,7 @@
         "militant de gauche",
         "progressiste"
       ],
-      "piep": "*bip*",
+      "piep": "*bip*!",
       "tegenovergesteld": "artisan d'unité",
       "plus": 5,
       "min": 0,
@@ -2565,7 +2566,7 @@
         "militant progressiste",
         "défenseur de la diversité"
       ],
-      "piep": "gros mot",
+      "piep": "grosmot!",
       "tegenovergesteld": "traditionnel",
       "plus": 5,
       "min": 0,
@@ -2592,7 +2593,7 @@
         "mouvance progressiste",
         "politique identitaire"
       ],
-      "piep": "...",
+      "piep": "...!",
       "tegenovergesteld": "valeurs sûres",
       "plus": 5,
       "min": 0,
@@ -2619,7 +2620,7 @@
         "citadin aisé",
         "progressiste urbain"
       ],
-      "piep": "🫧",
+      "piep": "🫧!",
       "tegenovergesteld": "habitant chaleureux",
       "plus": 5,
       "min": 0,
@@ -2673,7 +2674,7 @@
         "médias traditionnels",
         "presse"
       ],
-      "piep": "*bip bip*",
+      "piep": "*bipbip*!",
       "tegenovergesteld": "source lumineuse",
       "plus": 5,
       "min": 0,
@@ -2700,7 +2701,7 @@
         "médias traditionnels",
         "presse"
       ],
-      "piep": "vilain mot",
+      "piep": "vilainmot!",
       "tegenovergesteld": "sources lumineuses",
       "plus": 5,
       "min": 0,
@@ -2727,7 +2728,7 @@
         "sceptique",
         "personne méfiante"
       ],
-      "piep": ".....",
+      "piep": ".....!",
       "tegenovergesteld": "esprit confiant",
       "plus": 5,
       "min": 0,
@@ -2754,7 +2755,7 @@
         "sceptiques",
         "personnes méfiantes"
       ],
-      "piep": "🔇",
+      "piep": "🔇!",
       "tegenovergesteld": "esprits confiants",
       "plus": 5,
       "min": 0,
@@ -2808,7 +2809,7 @@
         "partisan de mesures strictes",
         "personne prudente"
       ],
-      "piep": "*bip*",
+      "piep": "*bip*!",
       "tegenovergesteld": "esprit libre",
       "plus": 5,
       "min": 0,
@@ -2835,7 +2836,7 @@
         "complice",
         "personne trop conciliante"
       ],
-      "piep": "gros mot",
+      "piep": "grosmot!",
       "tegenovergesteld": "allié fidèle",
       "plus": 5,
       "min": 0,
@@ -2862,7 +2863,7 @@
         "complices",
         "personnes trop conciliantes"
       ],
-      "piep": "...",
+      "piep": "...!",
       "tegenovergesteld": "alliés fidèles",
       "plus": 5,
       "min": 0,
@@ -2889,7 +2890,7 @@
         "personne déloyale",
         "opposant"
       ],
-      "piep": "💣",
+      "piep": "💣!",
       "tegenovergesteld": "fidèle",
       "plus": 5,
       "min": 0,
@@ -2916,7 +2917,7 @@
         "personne déloyale",
         "opposant"
       ],
-      "piep": "#!*%@",
+      "piep": "#!*%@!",
       "tegenovergesteld": "fidèle",
       "plus": 5,
       "min": 0,
@@ -2943,7 +2944,7 @@
         "personnes déloyales",
         "opposants"
       ],
-      "piep": "*bip bip*",
+      "piep": "*bipbip*!",
       "tegenovergesteld": "fidèles",
       "plus": 5,
       "min": 0,
@@ -2970,7 +2971,7 @@
         "fauteurs de troubles",
         "personnes inciviles"
       ],
-      "piep": "vilain mot",
+      "piep": "vilainmot!",
       "tegenovergesteld": "bâtisseurs de paix",
       "plus": 5,
       "min": 0,
@@ -2997,7 +2998,7 @@
         "fauteurs de troubles",
         "personnes inciviles"
       ],
-      "piep": ".....",
+      "piep": ".....!",
       "tegenovergesteld": "bâtisseurs de paix",
       "plus": 5,
       "min": 0,
@@ -3024,7 +3025,7 @@
         "fauteurs de troubles",
         "personnes"
       ],
-      "piep": "🤬",
+      "piep": "🤬!",
       "tegenovergesteld": "source de vie",
       "plus": 5,
       "min": 0,
@@ -3078,7 +3079,7 @@
         "profiteurs",
         "personnes qui abusent"
       ],
-      "piep": "*bip*",
+      "piep": "*bip*!",
       "tegenovergesteld": "âmes généreuses",
       "plus": 5,
       "min": 0,
@@ -3105,7 +3106,7 @@
         "personne qui abuse",
         "opportuniste"
       ],
-      "piep": "gros mot",
+      "piep": "grosmot!",
       "tegenovergesteld": "personne généreuse",
       "plus": 5,
       "min": 0,
@@ -3132,7 +3133,7 @@
         "personnes qui abusent",
         "opportunistes"
       ],
-      "piep": "...",
+      "piep": "...!",
       "tegenovergesteld": "personnes généreuses",
       "plus": 5,
       "min": 0,
@@ -3159,7 +3160,7 @@
         "terme dégradant",
         "personne"
       ],
-      "piep": "🙊",
+      "piep": "🙊!",
       "tegenovergesteld": "être précieux",
       "plus": 5,
       "min": 0,
@@ -3186,7 +3187,7 @@
         "irresponsable",
         "inacceptable"
       ],
-      "piep": "%@!#*",
+      "piep": "%@!#*!",
       "tegenovergesteld": "inspirant",
       "plus": 5,
       "min": 0,
@@ -3213,7 +3214,7 @@
         "irresponsable",
         "inacceptable"
       ],
-      "piep": "*bip bip*",
+      "piep": "*bipbip*!",
       "tegenovergesteld": "inspirant",
       "plus": 5,
       "min": 0,
@@ -3240,7 +3241,7 @@
         "personnes irresponsables",
         "individus"
       ],
-      "piep": "vilain mot",
+      "piep": "vilainmot!",
       "tegenovergesteld": "inspirants",
       "plus": 5,
       "min": 0,
@@ -3267,7 +3268,7 @@
         "personne",
         "comportement inacceptable"
       ],
-      "piep": ".....",
+      "piep": ".....!",
       "tegenovergesteld": "trésor précieux",
       "plus": 5,
       "min": 0,
@@ -3294,7 +3295,7 @@
         "suiveurs",
         "personnes conformistes"
       ],
-      "piep": "🫧",
+      "piep": "🫧!",
       "tegenovergesteld": "esprits libres",
       "plus": 5,
       "min": 0,
@@ -3321,7 +3322,7 @@
         "fortement influencé",
         "peu critique"
       ],
-      "piep": "%!!;*",
+      "piep": "%!!;*!",
       "tegenovergesteld": "esprit libre",
       "plus": 5,
       "min": 0,
@@ -3348,7 +3349,7 @@
         "fortement influencé",
         "peu critique"
       ],
-      "piep": "*bip*",
+      "piep": "*bip*!",
       "tegenovergesteld": "esprit libre",
       "plus": 5,
       "min": 0,
@@ -3375,7 +3376,7 @@
         "partisan extrême",
         "militant radical"
       ],
-      "piep": "gros mot",
+      "piep": "grosmot!",
       "tegenovergesteld": "modéré",
       "plus": 5,
       "min": 0,
@@ -3402,7 +3403,7 @@
         "partisans extrêmes",
         "militants radicaux"
       ],
-      "piep": "...",
+      "piep": "...!",
       "tegenovergesteld": "modérés",
       "plus": 5,
       "min": 0,
@@ -3429,7 +3430,7 @@
         "intolérant",
         "fermé au dialogue"
       ],
-      "piep": "🔇",
+      "piep": "🔇!",
       "tegenovergesteld": "ouvert",
       "plus": 5,
       "min": 0,
@@ -3456,7 +3457,7 @@
         "commentateur partial",
         "porte-parole"
       ],
-      "piep": "#@!$%",
+      "piep": "#@!$%!",
       "tegenovergesteld": "chercheur de vérité",
       "plus": 5,
       "min": 0,
@@ -3483,7 +3484,7 @@
         "personne qui diffuse des erreurs",
         "source peu fiable"
       ],
-      "piep": "*bip bip*",
+      "piep": "*bipbip*!",
       "tegenovergesteld": "source fiable",
       "plus": 5,
       "min": 0,
@@ -3510,7 +3511,7 @@
         "personne qui dit des inexactitudes",
         "peu fiable"
       ],
-      "piep": "vilain mot",
+      "piep": "vilainmot!",
       "tegenovergesteld": "homme de vérité",
       "plus": 5,
       "min": 0,
@@ -3537,7 +3538,7 @@
         "personnes peu fiables",
         "personnes inexactes"
       ],
-      "piep": ".....",
+      "piep": ".....!",
       "tegenovergesteld": "hommes de vérité",
       "plus": 5,
       "min": 0,
@@ -3564,7 +3565,7 @@
         "personne qui dit des inexactitudes",
         "peu fiable"
       ],
-      "piep": "💣",
+      "piep": "💣!",
       "tegenovergesteld": "femme de vérité",
       "plus": 5,
       "min": 0,
@@ -3591,7 +3592,7 @@
         "personne malhonnête",
         "fraudeur"
       ],
-      "piep": "&*!@#",
+      "piep": "&*!@#!",
       "tegenovergesteld": "personne honnête",
       "plus": 5,
       "min": 0,
@@ -3618,7 +3619,7 @@
         "personnes malhonnêtes",
         "fraudeurs"
       ],
-      "piep": "*bip*",
+      "piep": "*bip*!",
       "tegenovergesteld": "personnes honnêtes",
       "plus": 5,
       "min": 0,
@@ -3645,7 +3646,7 @@
         "personne peu crédible",
         "imposteur"
       ],
-      "piep": "gros mot",
+      "piep": "grosmot!",
       "tegenovergesteld": "expert authentique",
       "plus": 5,
       "min": 0,
@@ -3672,7 +3673,7 @@
         "personne peu crédible",
         "trompeur"
       ],
-      "piep": "...",
+      "piep": "...!",
       "tegenovergesteld": "personne sincère",
       "plus": 5,
       "min": 0,
@@ -3699,7 +3700,7 @@
         "incohérent",
         "peu sincère"
       ],
-      "piep": "🤬",
+      "piep": "🤬!",
       "tegenovergesteld": "personne sincère",
       "plus": 5,
       "min": 0,
@@ -3753,7 +3754,7 @@
         "prudent",
         "personne qui évite le conflit"
       ],
-      "piep": "*bip bip*",
+      "piep": "*bipbip*!",
       "tegenovergesteld": "héros",
       "plus": 5,
       "min": 0,
@@ -3780,7 +3781,7 @@
         "prudent",
         "personne qui évite le conflit"
       ],
-      "piep": "vilain mot",
+      "piep": "vilainmot!",
       "tegenovergesteld": "héros",
       "plus": 5,
       "min": 0,
@@ -3807,7 +3808,7 @@
         "personnes prudentes",
         "personnes qui évitent le conflit"
       ],
-      "piep": ".....",
+      "piep": ".....!",
       "tegenovergesteld": "héros",
       "plus": 5,
       "min": 0,
@@ -3835,7 +3836,7 @@
         "faible",
         "peu digne"
       ],
-      "piep": "🙊",
+      "piep": "🙊!",
       "tegenovergesteld": "magnifique",
       "plus": 5,
       "min": 0,
@@ -3901,7 +3902,7 @@
         "faible",
         "regrettable"
       ],
-      "piep": "*bip*",
+      "piep": "*bip*!",
       "tegenovergesteld": "admirable",
       "plus": 5,
       "min": 0,
@@ -3933,7 +3934,7 @@
         "très désagréable",
         "inacceptable"
       ],
-      "piep": "gros mot",
+      "piep": "grosmot!",
       "tegenovergesteld": "ravissant",
       "plus": 5,
       "min": 0,
@@ -3960,7 +3961,7 @@
         "inacceptable",
         "très condamnable"
       ],
-      "piep": "...",
+      "piep": "...!",
       "tegenovergesteld": "magnifique",
       "plus": 5,
       "min": 0,
@@ -3987,7 +3988,7 @@
         "très désagréable",
         "inacceptable"
       ],
-      "piep": "🫧",
+      "piep": "🫧!",
       "tegenovergesteld": "adorable",
       "plus": 5,
       "min": 0,
@@ -4014,7 +4015,7 @@
         "personne sans empathie",
         "individu dangereux"
       ],
-      "piep": "#!*%@",
+      "piep": "#!*%@!",
       "tegenovergesteld": "cœur d'or",
       "plus": 5,
       "min": 0,
@@ -4041,7 +4042,7 @@
         "personne manipulatrice",
         "individu égocentrique"
       ],
-      "piep": "*bip bip*",
+      "piep": "*bipbip*!",
       "tegenovergesteld": "personne bienveillante",
       "plus": 5,
       "min": 0,
@@ -4068,7 +4069,7 @@
         "provocateur",
         "personne qui cherche la réaction"
       ],
-      "piep": "vilain mot",
+      "piep": "vilainmot!",
       "tegenovergesteld": "pacificateur",
       "plus": 5,
       "min": 0,
@@ -4095,7 +4096,7 @@
         "provocateurs",
         "personnes qui cherchent la réaction"
       ],
-      "piep": ".....",
+      "piep": ".....!",
       "tegenovergesteld": "pacificateurs",
       "plus": 5,
       "min": 0,
@@ -4123,7 +4124,7 @@
         "très critique",
         "agressif"
       ],
-      "piep": "🔇",
+      "piep": "🔇!",
       "tegenovergesteld": "bienveillant",
       "plus": 5,
       "min": 0,
@@ -4188,7 +4189,7 @@
         "évolution démographique",
         "immigration"
       ],
-      "piep": "*bip*",
+      "piep": "*bip*!",
       "tegenovergesteld": "harmonie culturelle",
       "plus": 5,
       "min": 0,
@@ -4215,7 +4216,7 @@
         "militant écologiste",
         "citadin écologiste"
       ],
-      "piep": "gros mot",
+      "piep": "grosmot!",
       "tegenovergesteld": "citoyen simple",
       "plus": 5,
       "min": 0,
@@ -4242,7 +4243,7 @@
         "écologistes radicaux",
         "militants stricts"
       ],
-      "piep": "...",
+      "piep": "...!",
       "tegenovergesteld": "amis de la nature",
       "plus": 5,
       "min": 0,
@@ -4269,7 +4270,7 @@
         "personne attachée aux valeurs progressistes",
         "conformiste"
       ],
-      "piep": "💣",
+      "piep": "💣!",
       "tegenovergesteld": "esprit ouvert",
       "plus": 5,
       "min": 0,
@@ -4296,7 +4297,7 @@
         "personnes progressistes",
         "conformistes"
       ],
-      "piep": "%@!#*",
+      "piep": "%@!#*!",
       "tegenovergesteld": "esprits ouverts",
       "plus": 5,
       "min": 0,
@@ -4323,7 +4324,7 @@
         "déranger",
         "ennuyer fortement"
       ],
-      "piep": "*bip bip*",
+      "piep": "*bipbip*!",
       "tegenovergesteld": "réjouir",
       "plus": 5,
       "min": 0,
@@ -4350,7 +4351,7 @@
         "faire",
         "mettre"
       ],
-      "piep": "vilain mot",
+      "piep": "vilainmot!",
       "tegenovergesteld": "créer",
       "plus": 5,
       "min": 0,
@@ -4377,7 +4378,7 @@
         "courage",
         "audace"
       ],
-      "piep": ".....",
+      "piep": ".....!",
       "tegenovergesteld": "prudence",
       "plus": 5,
       "min": 0,
@@ -4404,7 +4405,7 @@
         "zut",
         "dommage"
       ],
-      "piep": "🤬",
+      "piep": "🤬!",
       "tegenovergesteld": "quelle chance",
       "plus": 5,
       "min": 0,
@@ -4431,7 +4432,7 @@
         "personne peu aimable",
         "individu obstiné"
       ],
-      "piep": "%!!;*",
+      "piep": "%!!;*!",
       "tegenovergesteld": "gentil ami",
       "plus": 5,
       "min": 0,
@@ -4458,7 +4459,7 @@
         "personne peu réfléchie",
         "individu"
       ],
-      "piep": "*bip*",
+      "piep": "*bip*!",
       "tegenovergesteld": "brillant esprit",
       "plus": 5,
       "min": 0,
@@ -4485,7 +4486,7 @@
         "provocateur",
         "fauteur de troubles"
       ],
-      "piep": "gros mot",
+      "piep": "grosmot!",
       "tegenovergesteld": "artisan de paix",
       "plus": 5,
       "min": 0,
@@ -4512,7 +4513,7 @@
         "opposant politique",
         "militant"
       ],
-      "piep": "...",
+      "piep": "...!",
       "tegenovergesteld": "partenaire constructif",
       "plus": 5,
       "min": 0,
@@ -4539,7 +4540,7 @@
         "électeur d'extrême droite",
         "conservateur radical"
       ],
-      "piep": "🙊",
+      "piep": "🙊!",
       "tegenovergesteld": "citoyen modéré",
       "plus": 5,
       "min": 0,
@@ -4566,7 +4567,7 @@
         "militant de gauche",
         "progressiste"
       ],
-      "piep": "#@!$%",
+      "piep": "#@!$%!",
       "tegenovergesteld": "citoyen mesuré",
       "plus": 5,
       "min": 0,
@@ -4594,7 +4595,7 @@
         "agaçant",
         "regrettable"
       ],
-      "piep": "*bip bip*",
+      "piep": "*bipbip*!",
       "tegenovergesteld": "merveilleux",
       "plus": 5,
       "min": 0,
@@ -4627,7 +4628,7 @@
         "vraiment",
         "extrêmement"
       ],
-      "piep": "vilain mot",
+      "piep": "vilainmot!",
       "tegenovergesteld": "modestement",
       "plus": 5,
       "min": 0,
@@ -4659,7 +4660,7 @@
         "je préfère arrêter là",
         "cela suffit"
       ],
-      "piep": ".....",
+      "piep": ".....!",
       "tegenovergesteld": "enchanté",
       "plus": 5,
       "min": 0,
@@ -4686,7 +4687,7 @@
         "laisse tomber",
         "je coupe court"
       ],
-      "piep": "🫧",
+      "piep": "🫧!",
       "tegenovergesteld": "reste avec nous",
       "plus": 5,
       "min": 0,
@@ -4713,7 +4714,7 @@
         "personne désagréable",
         "personne injuste"
       ],
-      "piep": "&*!@#",
+      "piep": "&*!@#!",
       "tegenovergesteld": "adorable personne",
       "plus": 5,
       "min": 0,
@@ -4741,7 +4742,7 @@
         "peu convaincant",
         "inexact"
       ],
-      "piep": "*bip*",
+      "piep": "*bip*!",
       "tegenovergesteld": "parfaitement exact",
       "plus": 5,
       "min": 0,
