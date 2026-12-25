@@ -2,7 +2,7 @@
   "taal": "nl",
   "versie": "3.6.1",
   "maxActief": 1000,
-  "bijgewerkt": "2026-12-25T12:32:49Z",
+  "bijgewerkt": "2026-12-25T12:33:15Z",
   "woorden": [
     {
       "woord": "kut",
@@ -335,8 +335,8 @@
       "min": 0,
       "status": "actief",
       "laatstActief": "2026-12-24",
-      "sterkteSom": 5,
-      "sterkteStemmen": 1,
+      "sterkteSom": 10,
+      "sterkteStemmen": 2,
       "alternatiefStemmen": [
         {
           "tekst": "iemand",
@@ -352,7 +352,11 @@
       "explosiefStemmers": [
         "a60feb75083"
       ],
-      "explosief": 1
+      "explosief": 1,
+      "sterkteStemmers": [
+        "a60feb75083",
+        "i98edb17b7d"
+      ]
     },
     {
       "woord": "tering",
